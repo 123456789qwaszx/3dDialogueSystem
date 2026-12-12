@@ -2515,7 +2515,7 @@
         "x": 11080,
         "y": 2655,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 188
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -2575,8 +2575,8 @@
       "kind": "dialogue",
       "name": "dsn_alt_anim",
       "layout": {
-        "x": 11520,
-        "y": 1403,
+        "x": 11529.62,
+        "y": 1419.03,
         "width": 400,
         "fitHeight": true
       },
@@ -2638,8 +2638,8 @@
       "kind": "dialogue",
       "name": "dsn_alt_camera",
       "layout": {
-        "x": 11520,
-        "y": 1919,
+        "x": 11529.62,
+        "y": 1935.03,
         "width": 400,
         "fitHeight": true
       },
@@ -2701,8 +2701,8 @@
       "kind": "dialogue",
       "name": "dsn_alt_structure",
       "layout": {
-        "x": 11520,
-        "y": 2391,
+        "x": 11529.62,
+        "y": 2407.03,
         "width": 400,
         "fitHeight": true
       },
@@ -2767,7 +2767,7 @@
         "x": 11960,
         "y": 1403,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 270
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -2838,7 +2838,7 @@
         "x": 11960,
         "y": 1963,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 240
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -2909,7 +2909,7 @@
         "x": 11960,
         "y": 2501,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 278
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -2988,7 +2988,7 @@
         "x": 11960,
         "y": 3083,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 216
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -3059,7 +3059,7 @@
         "x": 11960,
         "y": 3555,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 225
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -3130,7 +3130,7 @@
         "x": 12400,
         "y": 1403,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 244
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -3217,7 +3217,7 @@
         "x": 12400,
         "y": 1897,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 167
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -3280,7 +3280,7 @@
         "x": 12400,
         "y": 2281,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 137
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -3387,10 +3387,10 @@
       "kind": "dialogue",
       "name": "dsn_ms_1",
       "layout": {
-        "x": 12840,
-        "y": 1677,
+        "x": 12845.47,
+        "y": 1665.15,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 194
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -3547,7 +3547,7 @@
         "x": 13280,
         "y": 1403,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 181
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -3618,7 +3618,7 @@
         "x": 13280,
         "y": 1809,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 202
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -3697,7 +3697,7 @@
         "x": 13280,
         "y": 2215,
         "width": 400,
-        "fitHeight": true
+        "writingHeight": 166
       },
       "script": {
         "primaryLocale": "ko-KR",
