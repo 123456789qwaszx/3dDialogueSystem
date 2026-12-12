@@ -1,0 +1,38 @@
+// 장면: 만드는 쪽 — 툴 (tools)
+
+// 에피소드: 만드는 쪽 — 개요
+title: sys_tools
+---
+뜻: 게임 밖에서 대본 · 연출 · 에셋을 만들고 데이터로 낸다 #line:ln_d2pts02y
+셋: 대본 · 진행 툴, 연출 편집 툴, 에셋 제작 — 선택지로 각 카드 #line:ln_f0biqumv
+===
+
+// 에피소드: 대본 · 진행 — Story Director
+title: sys_tool_story
+---
+하는 일: 대본(줄 · 화자 · 줄 ID)과 진행(챕터 · 장면 · 에피소드 · 선택지 · 조건)을 쓰고 Yarn과 진행 JSON으로 낸다 #line:ln_iyz2z8e3
+지금: 쓰고 있다 — 이 SystemMap도 이 툴이다 #line:ln_iqkqnree
+3D에 필요: 대본과 진행은 2D와 같아 보인다 #line:ln_t7s7164u
+검토할 것: 3D 대본에 화자 · 캐릭터 키 말고 더 필요한 칸이 있나 #line:ln_e7jreswk
+결정: 검토 전 #line:ln_6xb5mr6s
+===
+
+// 에피소드: 연출 편집 — ked-story-tools
+title: sys_tool_staging
+---
+하는 일: 대본의 줄마다 연출 명령을 붙이고 고친다 — 대사 층과 연출 층을 따로 둔다 #line:ln_akzcmcs6
+runtime에: 2D 명령의 종류 · 명세 표만 안다 #line:ln_kxbkj1b4
+3D에 필요: 3D 명령의 종류 · 명세 표 · 3D 미리 보기 #line:ln_qknjup82
+검토할 것: 같은 툴에 3D를 더할지, M1에서는 대본을 손으로 쓸지 #line:ln_m29ipf5j
+결정: 검토 전 #line:ln_f2ctabwm
+===
+
+// 에피소드: 에셋 제작 — Maya에서 Unity로
+title: sys_tool_asset
+---
+하는 일: 캐릭터 모델 · 리그 · 클립 · 표정 · 세트 · 스테이지를 만들고 규격에 맞춰 들인다 #line:ln_x182h4d5
+runtime에: 없다 — 2D 그림만 다룬다 #line:ln_zszi7mr0
+3D에 필요: 스켈레톤 · 이름 · 내보내기 규격(파이프라인 명세), 들일 때 규격 검사 #line:ln_03gf8jns
+제안: M1은 유니티짱을 받은 그대로 — 규격 작업은 M2 #line:ln_1j376pu1
+결정: 검토 전 #line:ln_0gfjxv6f
+===

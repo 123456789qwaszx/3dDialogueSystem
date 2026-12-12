@@ -1,0 +1,33 @@
+// 장면: 게임 안 흐름 — 진행 · 러너 · 디렉터 (flow)
+
+// 에피소드: 진행 — 무엇을 틀지
+title: sys_progression
+---
+하는 일: 챕터 · 장면 · 에피소드의 순서, 선택지 · 조건 · 스탯, 저장의 진행 부분 #line:ln_ekfwz3k4
+runtime에: Ked.Progression(Core 40 · Save 16 · 엔진 참조 없음)과 견본의 진행 호스트(ProgressionHost 13 — 장면 실행 · 선택지 화면 · 저장 흐름) #line:ln_hhhpaahk
+3D에 필요: 같아 보인다 — 장면 경계는 세트를 바꾸는 때로도 쓴다 #line:ln_aswqf9z1
+검토할 것: 진행 호스트가 2D의 그림 · 소리 폴더에 기대는 곳(ProgressionLauncher) · 선택지 화면을 누가 그리나 #line:ln_ide2jy4b
+결정: 검토 전 #line:ln_s7hkijth
+===
+
+// 에피소드: 대화 러너 — 줄을 넘긴다
+title: sys_runner
+---
+하는 일: 줄 열기 · 글 찍기 · 전진 · 자동 · 스킵 · 한 줄 되감기 · 지금 줄 다시 · 백로그와 갈라지기 · 저장할 자리 기억 #line:ln_cc8ukgbr
+runtime에: Playback의 Host(PlaybackUnit · ScenePresentation) · Memory(되감기 기록 · 백로그) · FeatureController(전진 · 자동 · 스킵) · Script(대본 목록) #line:ln_4ux61e9u
+2D 전제: 무대의 장면 수명이 2D 시스템을 직접 부른다(ScenePresentation) · Playback에서 2D 무대를 쓰는 파일 33(오탐 다섯 포함) #line:ln_zmx8b7a3
+3D에 필요: 기능은 모두 필요해 보인다 — 무대와 끊는 자리가 필요하다 #line:ln_fm00vbmu
+검토할 것: 어디까지가 러너인가 · 되감기를 루트부터 압축 재실행으로 하는 방식이 3D 무대에도 맞나 #line:ln_8b1d74w7
+결정: 검토 전 #line:ln_qs6zfyak
+===
+
+// 에피소드: 디렉터 — 줄의 시간축
+title: sys_director
+---
+하는 일: 한 줄 안에서 언제 무엇을 — 카메라 컷 · 모션 시작 · 표정 · 소리, 넘기면 마무리 #line:ln_rqak0pnr
+runtime에: 줄의 앵커(in · start · beat · end — LineBeatSchedule · InlineCommandTrack) + 명령 표(CommandBridge — 2D 명령 87) + 실행기(명령 = 코루틴과 트윈, 압축이면 끝 값) #line:ln_tr6tk0a3
+3D에서 다른 점: 몸 애니메이션은 줄 시간으로 그래프를 평가한다 — 「명령 = 트윈」 모델과 맞물리나 #line:ln_xew6g9ee
+견줄 것: 업계의 Timeline · Sequencer(트랙 위 클립) — 대량의 대화는 규칙으로 만들고 공들인 장면은 시퀀서로(설계서 8절) #line:ln_ni20qjvp
+검토할 것: 앵커 꼴을 그대로 쓸 만한가 · 실행기를 3D 명령에도 쓸지 · Timeline 덮어쓰기와의 관계 #line:ln_apsqeb9k
+결정: 검토 전 #line:ln_k585eqk3
+===

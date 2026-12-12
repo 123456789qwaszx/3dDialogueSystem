@@ -1,0 +1,74 @@
+// 장면: 3D 무대 — 새로 만든다 (stage)
+
+// 에피소드: 3D 무대 — 개요
+title: sys_stage
+---
+뜻: 디렉터가 놓은 목표 상태와 줄 안 시간으로 화면을 그린다(설계서 계약 3) #line:ln_9xfurpbu
+runtime에: 없다 — 2D Stage(166파일)는 쓸 수 없고 개념만 참고한다(슬롯 · 샷 응답 · 덮는 화면) #line:ln_s2sv53nw
+지금까지의 결정: 애니메이션 방식 · 카메라 · 공간 규약과 배우 · 캐릭터 — 모두 이 상자들에 대한 것(ch02) #line:ln_nrscwsgb
+검토할 것: 하위 시스템 사이의 차례(그리기 차례)와 경계 #line:ln_dz97cq6b
+===
+
+// 에피소드: 세트 로딩
+title: sys_set
+---
+하는 일: 세트 씬을 Additive로 열고 닫는다 — 장면 경계에서 #line:ln_1mmwt2c2
+정한 것: ch02_space_set · set_open(12-13) #line:ln_jfejfvic
+남은 것: 여는 동안의 대기 — 스파이크 3(결과 전) #line:ln_adppiqaw
+===
+
+// 에피소드: 캐스팅 · 마크
+title: sys_cast
+---
+하는 일: 배우를 세우고 마크에 놓는다 — 화자 이름 · 캐릭터 키 · 배우 이름 #line:ln_dvmy57wr
+정한 것: ch02_actor_names · ch02_actor_cast · ch02_actor_rules · ch02_space_coords #line:ln_gnkspuq3
+남은 것: 등장 · 퇴장 · 이동(M1 뒤) #line:ln_cejmw7cs
+===
+
+// 에피소드: 몸 애니메이션
+title: sys_body
+---
+하는 일: 포즈 · 전환 · 몸짓 층을 줄 시간으로 평가한다 #line:ln_d3q86q6t
+정한 것: ch02_anim_drive · ch02_anim_kinds · ch02_anim_time(Playables 직접 · Generic · 위상 줄마다 0) · 스파이크 1 통과 #line:ln_e61x01kd
+남은 것: 체형 그룹 · 클립 찾기 · Timeline 덮어쓰기 #line:ln_ksizemvk
+===
+
+// 에피소드: 얼굴 · 립싱크
+title: sys_face
+---
+하는 일: 표정 세트(블렌드셰이프) · 눈 깜빡임 · 입 모양 #line:ln_i04n2w83
+정한 것: 얼굴 단계(M3)로 미뤘다 #line:ln_3f69j3ua
+남은 것: 표정 이름 · 셰이더 · 립싱크 도구 #line:ln_si4ac976
+===
+
+// 에피소드: 시선
+title: sys_look
+---
+하는 일: 고개 · 눈이 대상 배우를 본다 #line:ln_qbw0bb7k
+정한 것: 고개와 눈만 · 대상은 배우 이름(ch02_space_coords) · M1 뒤 #line:ln_p5sg1bw1
+남은 것: 방식 — LateUpdate에서 직접 또는 Animation Rigging #line:ln_20xu4wpa
+===
+
+// 에피소드: 카메라 · 초점
+title: sys_camera
+---
+하는 일: 카메라 자리로 컷 · 블렌드 · 줄 안 이동, 피사계 심도 #line:ln_jx9ny01e
+정한 것: ch02_cam_stage · ch02_cam_values · ch02_cam_transition · ch02_cam_seek · 스파이크 4 통과 #line:ln_0yegtffr
+남은 것: 조정값의 꼴 #line:ln_41i7w5id
+===
+
+// 에피소드: 조명 · 포스트
+title: sys_light
+---
+하는 일: 세트 조명 · 캐릭터 조명 · 분위기 Volume · 툰 셰이딩 #line:ln_88dcr1ie
+정한 것: 세트 씬이 조명과 분위기를 가진다(ch02_space_set) #line:ln_4p9p4259
+남은 것: 캐릭터 조명(림 · 얼굴광)을 컷마다 다룰지 — 아직 이야기하지 않았다 #line:ln_ketyf0ye
+===
+
+// 에피소드: 화면 덮개
+title: sys_cover
+---
+하는 일: 페이드 · 검은 화면 · 전환 #line:ln_rkqxbgdb
+정한 것: UI 덮개로 #line:ln_ifbnkuhq
+남은 것: 명령 이름 #line:ln_22f05rd2
+===

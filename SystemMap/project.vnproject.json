@@ -9,6 +9,11 @@
       "path": "story/sf_8a7mncbh.vnstory.json"
     },
     {
+      "id": "sf_xgv4uz0s",
+      "name": "system",
+      "path": "story/sf_xgv4uz0s.vnstory.json"
+    },
+    {
       "id": "sf_57tzbuf0",
       "name": "design",
       "path": "story/sf_57tzbuf0.vnstory.json"
@@ -135,6 +140,333 @@
         {
           "sceneId": "guide",
           "name": "읽는 법"
+        }
+      ]
+    },
+    {
+      "chapterId": "system",
+      "displayName": "시스템 지도 — 전체 구조",
+      "episodes": [
+        {
+          "episodeId": "sys_start",
+          "x": 0,
+          "y": 0,
+          "title": "시스템 지도 — 읽는 법",
+          "sceneId": "guide"
+        },
+        {
+          "episodeId": "sys_review",
+          "x": 240,
+          "y": 0,
+          "title": "검토 차례 (제안)",
+          "sceneId": "guide"
+        },
+        {
+          "episodeId": "sys_tools",
+          "x": 0,
+          "y": 160,
+          "title": "만드는 쪽 — 개요",
+          "sceneId": "tools"
+        },
+        {
+          "episodeId": "sys_tool_story",
+          "x": 240,
+          "y": 160,
+          "title": "대본 · 진행 — Story Director",
+          "sceneId": "tools"
+        },
+        {
+          "episodeId": "sys_tool_staging",
+          "x": 480,
+          "y": 160,
+          "title": "연출 편집 — ked-story-tools",
+          "sceneId": "tools"
+        },
+        {
+          "episodeId": "sys_tool_asset",
+          "x": 720,
+          "y": 160,
+          "title": "에셋 제작 — Maya에서 Unity로",
+          "sceneId": "tools"
+        },
+        {
+          "episodeId": "sys_data",
+          "x": 240,
+          "y": 320,
+          "title": "데이터 — 시스템 사이의 계약",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "sys_progression",
+          "x": 0,
+          "y": 480,
+          "title": "진행 — 무엇을 틀지",
+          "sceneId": "flow"
+        },
+        {
+          "episodeId": "sys_runner",
+          "x": 240,
+          "y": 480,
+          "title": "대화 러너 — 줄을 넘긴다",
+          "sceneId": "flow"
+        },
+        {
+          "episodeId": "sys_director",
+          "x": 480,
+          "y": 480,
+          "title": "디렉터 — 줄의 시간축",
+          "sceneId": "flow"
+        },
+        {
+          "episodeId": "sys_stage",
+          "x": 0,
+          "y": 640,
+          "title": "3D 무대 — 개요",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "sys_set",
+          "x": 240,
+          "y": 640,
+          "title": "세트 로딩",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "sys_cast",
+          "x": 480,
+          "y": 640,
+          "title": "캐스팅 · 마크",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "sys_body",
+          "x": 720,
+          "y": 640,
+          "title": "몸 애니메이션",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "sys_face",
+          "x": 960,
+          "y": 640,
+          "title": "얼굴 · 립싱크",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "sys_look",
+          "x": 240,
+          "y": 800,
+          "title": "시선",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "sys_camera",
+          "x": 480,
+          "y": 800,
+          "title": "카메라 · 초점",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "sys_light",
+          "x": 720,
+          "y": 800,
+          "title": "조명 · 포스트",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "sys_cover",
+          "x": 960,
+          "y": 800,
+          "title": "화면 덮개",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "sys_shared",
+          "x": 0,
+          "y": 960,
+          "title": "공용 — 개요",
+          "sceneId": "shared"
+        },
+        {
+          "episodeId": "sys_ui",
+          "x": 240,
+          "y": 960,
+          "title": "대사창 UI",
+          "sceneId": "shared"
+        },
+        {
+          "episodeId": "sys_audio",
+          "x": 480,
+          "y": 960,
+          "title": "오디오",
+          "sceneId": "shared"
+        },
+        {
+          "episodeId": "sys_clock",
+          "x": 720,
+          "y": 960,
+          "title": "재생 시계",
+          "sceneId": "shared"
+        },
+        {
+          "episodeId": "sys_input",
+          "x": 960,
+          "y": 960,
+          "title": "입력",
+          "sceneId": "shared"
+        }
+      ],
+      "edges": [
+        {
+          "from": "sys_start",
+          "to": "sys_tools",
+          "optionLabel": "만드는 쪽부터"
+        },
+        {
+          "from": "sys_start",
+          "to": "sys_review",
+          "optionLabel": "검토 차례"
+        },
+        {
+          "from": "sys_tools",
+          "to": "sys_tool_story",
+          "optionLabel": "대본 · 진행"
+        },
+        {
+          "from": "sys_tools",
+          "to": "sys_tool_staging",
+          "optionLabel": "연출 편집"
+        },
+        {
+          "from": "sys_tools",
+          "to": "sys_tool_asset",
+          "optionLabel": "에셋 제작"
+        },
+        {
+          "from": "sys_tool_story",
+          "to": "sys_data",
+          "auto": true
+        },
+        {
+          "from": "sys_tool_staging",
+          "to": "sys_data",
+          "auto": true
+        },
+        {
+          "from": "sys_tool_asset",
+          "to": "sys_data",
+          "auto": true
+        },
+        {
+          "from": "sys_data",
+          "to": "sys_progression",
+          "auto": true
+        },
+        {
+          "from": "sys_progression",
+          "to": "sys_runner",
+          "auto": true
+        },
+        {
+          "from": "sys_runner",
+          "to": "sys_director",
+          "optionLabel": "다음 — 디렉터"
+        },
+        {
+          "from": "sys_runner",
+          "to": "sys_shared",
+          "optionLabel": "관련 — 공용"
+        },
+        {
+          "from": "sys_director",
+          "to": "sys_stage",
+          "auto": true
+        },
+        {
+          "from": "sys_stage",
+          "to": "sys_set",
+          "optionLabel": "세트 로딩"
+        },
+        {
+          "from": "sys_stage",
+          "to": "sys_cast",
+          "optionLabel": "캐스팅 · 마크"
+        },
+        {
+          "from": "sys_stage",
+          "to": "sys_body",
+          "optionLabel": "몸 애니메이션"
+        },
+        {
+          "from": "sys_stage",
+          "to": "sys_face",
+          "optionLabel": "얼굴 · 립싱크"
+        },
+        {
+          "from": "sys_stage",
+          "to": "sys_look",
+          "optionLabel": "시선"
+        },
+        {
+          "from": "sys_stage",
+          "to": "sys_camera",
+          "optionLabel": "카메라 · 초점"
+        },
+        {
+          "from": "sys_stage",
+          "to": "sys_light",
+          "optionLabel": "조명 · 포스트"
+        },
+        {
+          "from": "sys_stage",
+          "to": "sys_cover",
+          "optionLabel": "화면 덮개"
+        },
+        {
+          "from": "sys_shared",
+          "to": "sys_ui",
+          "optionLabel": "대사창 UI"
+        },
+        {
+          "from": "sys_shared",
+          "to": "sys_audio",
+          "optionLabel": "오디오"
+        },
+        {
+          "from": "sys_shared",
+          "to": "sys_clock",
+          "optionLabel": "재생 시계"
+        },
+        {
+          "from": "sys_shared",
+          "to": "sys_input",
+          "optionLabel": "입력"
+        }
+      ],
+      "sceneNotes": [
+        {
+          "sceneId": "guide",
+          "name": "읽는 법"
+        },
+        {
+          "sceneId": "tools",
+          "name": "만드는 쪽 — 툴"
+        },
+        {
+          "sceneId": "data",
+          "name": "데이터 — 시스템 사이의 계약"
+        },
+        {
+          "sceneId": "flow",
+          "name": "게임 안 흐름 — 진행 · 러너 · 디렉터"
+        },
+        {
+          "sceneId": "stage",
+          "name": "3D 무대 — 새로 만든다"
+        },
+        {
+          "sceneId": "shared",
+          "name": "공용 — 재생과 무대가 함께 쓴다"
         }
       ]
     },
@@ -904,7 +1236,7 @@
           "episodeId": "imp_m_how",
           "x": 240,
           "y": 160,
-          "title": "방법 (정함 12-13)",
+          "title": "방법 (다시 엶 12-13)",
           "sceneId": "method"
         },
         {
@@ -2217,7 +2549,7 @@
     }
   ],
   "board": {
-    "width": 15000,
+    "width": 18000,
     "height": 15000
   }
 }

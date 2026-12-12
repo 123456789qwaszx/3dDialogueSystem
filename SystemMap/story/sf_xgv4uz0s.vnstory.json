@@ -1,0 +1,1543 @@
+{
+  "formatVersion": 3,
+  "fileId": "sf_xgv4uz0s",
+  "name": "system",
+  "nodes": [
+    {
+      "id": "nd_wyii7vrr",
+      "kind": "dialogue",
+      "name": "sys_start",
+      "layout": {
+        "x": 14280,
+        "y": 445,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_1nkdckg4",
+            "revision": 1
+          },
+          {
+            "id": "ln_vvquqxd1",
+            "revision": 1
+          },
+          {
+            "id": "ln_3eatkze6",
+            "revision": 1
+          },
+          {
+            "id": "ln_bqypwy8n",
+            "revision": 1
+          },
+          {
+            "id": "ln_e5c5q07q",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_1nkdckg4": {
+                "speaker": "뜻",
+                "text": "3D 대화 시스템을 이루는 시스템 전부와 그 관계 — 총괄 디렉터가 화이트보드에 그리는 전체 구조"
+              },
+              "ln_vvquqxd1": {
+                "speaker": "읽는 법",
+                "text": "위에서 아래로 — 만드는 쪽 → 데이터 → 게임 안 흐름 → 3D 무대 → 공용, 선택지가 곧 흐름의 화살표"
+              },
+              "ln_3eatkze6": {
+                "speaker": "runtime에",
+                "text": "카드마다 이 줄이 있다 — 비슷한 것이 있으면 검토 대상, 없으면 새로 만든다"
+              },
+              "ln_bqypwy8n": {
+                "speaker": "결정",
+                "text": "카드마다 이 줄이 있다 — 그대로 · 고쳐서 · 참고만 · 안 씀 · 새로, 검토 전이면 「검토 전」"
+              },
+              "ln_e5c5q07q": {
+                "speaker": "반입",
+                "text": "반입은 이 지도의 결정을 모은 결과다 — 먼저 정하지 않는다(12-13 소유자)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_start",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_7ju7nt8w",
+      "kind": "dialogue",
+      "name": "sys_review",
+      "layout": {
+        "x": 14740,
+        "y": 445,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_ag64n3xg",
+            "revision": 1
+          },
+          {
+            "id": "ln_wjxnc1u6",
+            "revision": 1
+          },
+          {
+            "id": "ln_dgxr19x0",
+            "revision": 1
+          },
+          {
+            "id": "ln_570pct08",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_ag64n3xg": {
+                "speaker": "차례",
+                "text": "디렉터 → 대화 러너 → 대사창 UI → 진행 → 오디오 · 시계 · 입력 → 툴"
+              },
+              "ln_wjxnc1u6": {
+                "speaker": "까닭",
+                "text": "3D와 가장 어긋날 수 있는 곳을 먼저 — 그래야 나머지 판단이 흔들리지 않는다"
+              },
+              "ln_dgxr19x0": {
+                "speaker": "방법",
+                "text": "카드마다 runtime 코드를 읽어 하는 일 · 2D 전제가 박힌 곳 · 3D에 필요한 것을 보이고, 소유자가 결정 줄을 채운다"
+              },
+              "ln_570pct08": {
+                "speaker": "다시 엶",
+                "text": "「통째로 반입」(12-13)은 검토 없이 정한 편의였다 — 이 검토의 결과로 다시 정한다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_review",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_rbvgyesi",
+      "kind": "dialogue",
+      "name": "sys_tools",
+      "layout": {
+        "x": 14280,
+        "y": 1019,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_d2pts02y",
+            "revision": 1
+          },
+          {
+            "id": "ln_f0biqumv",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_d2pts02y": {
+                "speaker": "뜻",
+                "text": "게임 밖에서 대본 · 연출 · 에셋을 만들고 데이터로 낸다"
+              },
+              "ln_f0biqumv": {
+                "speaker": "셋",
+                "text": "대본 · 진행 툴, 연출 편집 툴, 에셋 제작 — 선택지로 각 카드"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_tools",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_th09j28i",
+      "kind": "dialogue",
+      "name": "sys_tool_story",
+      "layout": {
+        "x": 14740,
+        "y": 1019,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_iyz2z8e3",
+            "revision": 1
+          },
+          {
+            "id": "ln_iqkqnree",
+            "revision": 1
+          },
+          {
+            "id": "ln_t7s7164u",
+            "revision": 1
+          },
+          {
+            "id": "ln_e7jreswk",
+            "revision": 1
+          },
+          {
+            "id": "ln_6xb5mr6s",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_iyz2z8e3": {
+                "speaker": "하는 일",
+                "text": "대본(줄 · 화자 · 줄 ID)과 진행(챕터 · 장면 · 에피소드 · 선택지 · 조건)을 쓰고 Yarn과 진행 JSON으로 낸다"
+              },
+              "ln_iqkqnree": {
+                "speaker": "지금",
+                "text": "쓰고 있다 — 이 SystemMap도 이 툴이다"
+              },
+              "ln_t7s7164u": {
+                "speaker": "3D에 필요",
+                "text": "대본과 진행은 2D와 같아 보인다"
+              },
+              "ln_e7jreswk": {
+                "speaker": "검토할 것",
+                "text": "3D 대본에 화자 · 캐릭터 키 말고 더 필요한 칸이 있나"
+              },
+              "ln_6xb5mr6s": {
+                "speaker": "결정",
+                "text": "검토 전"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_tool_story",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_xh39q24i",
+      "kind": "dialogue",
+      "name": "sys_tool_staging",
+      "layout": {
+        "x": 15200,
+        "y": 1019,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_akzcmcs6",
+            "revision": 1
+          },
+          {
+            "id": "ln_kxbkj1b4",
+            "revision": 1
+          },
+          {
+            "id": "ln_qknjup82",
+            "revision": 1
+          },
+          {
+            "id": "ln_m29ipf5j",
+            "revision": 1
+          },
+          {
+            "id": "ln_f2ctabwm",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_akzcmcs6": {
+                "speaker": "하는 일",
+                "text": "대본의 줄마다 연출 명령을 붙이고 고친다 — 대사 층과 연출 층을 따로 둔다"
+              },
+              "ln_kxbkj1b4": {
+                "speaker": "runtime에",
+                "text": "2D 명령의 종류 · 명세 표만 안다"
+              },
+              "ln_qknjup82": {
+                "speaker": "3D에 필요",
+                "text": "3D 명령의 종류 · 명세 표 · 3D 미리 보기"
+              },
+              "ln_m29ipf5j": {
+                "speaker": "검토할 것",
+                "text": "같은 툴에 3D를 더할지, M1에서는 대본을 손으로 쓸지"
+              },
+              "ln_f2ctabwm": {
+                "speaker": "결정",
+                "text": "검토 전"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_tool_staging",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_sgqkhzwk",
+      "kind": "dialogue",
+      "name": "sys_tool_asset",
+      "layout": {
+        "x": 15660,
+        "y": 1019,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_x182h4d5",
+            "revision": 1
+          },
+          {
+            "id": "ln_zszi7mr0",
+            "revision": 1
+          },
+          {
+            "id": "ln_03gf8jns",
+            "revision": 1
+          },
+          {
+            "id": "ln_1j376pu1",
+            "revision": 1
+          },
+          {
+            "id": "ln_0gfjxv6f",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_x182h4d5": {
+                "speaker": "하는 일",
+                "text": "캐릭터 모델 · 리그 · 클립 · 표정 · 세트 · 스테이지를 만들고 규격에 맞춰 들인다"
+              },
+              "ln_zszi7mr0": {
+                "speaker": "runtime에",
+                "text": "없다 — 2D 그림만 다룬다"
+              },
+              "ln_03gf8jns": {
+                "speaker": "3D에 필요",
+                "text": "스켈레톤 · 이름 · 내보내기 규격(파이프라인 명세), 들일 때 규격 검사"
+              },
+              "ln_1j376pu1": {
+                "speaker": "제안",
+                "text": "M1은 유니티짱을 받은 그대로 — 규격 작업은 M2"
+              },
+              "ln_0gfjxv6f": {
+                "speaker": "결정",
+                "text": "검토 전"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_tool_asset",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_5cvwgq4r",
+      "kind": "dialogue",
+      "name": "sys_data",
+      "layout": {
+        "x": 14740,
+        "y": 1499,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_qyzcxjb2",
+            "revision": 1
+          },
+          {
+            "id": "ln_dsqt9zr3",
+            "revision": 1
+          },
+          {
+            "id": "ln_5hrvssxd",
+            "revision": 1
+          },
+          {
+            "id": "ln_j85rf7rs",
+            "revision": 1
+          },
+          {
+            "id": "ln_b56tp94c",
+            "revision": 1
+          },
+          {
+            "id": "ln_5t0fn474",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_qyzcxjb2": {
+                "speaker": "진행 JSON",
+                "text": "진행이 읽는다 — Story Director가 낸다"
+              },
+              "ln_dsqt9zr3": {
+                "speaker": "대본",
+                "text": "줄 · 화자 · 줄 ID와 줄마다 at 앵커의 연출 명령 — 대화 러너와 디렉터가 읽는다"
+              },
+              "ln_5hrvssxd": {
+                "speaker": "인물 정의",
+                "text": "캐릭터 키 → 체형 그룹 · 옷마다 모델 · 표정 세트 · 눈높이(설계서 6절)"
+              },
+              "ln_j85rf7rs": {
+                "speaker": "스테이지 · 세트",
+                "text": "세트 씬과 스테이지 프리팹(마크 · 카메라 자리)"
+              },
+              "ln_b56tp94c": {
+                "speaker": "클립",
+                "text": "이름 규칙과 찾기 순서(파이프라인 명세 4절)"
+              },
+              "ln_5t0fn474": {
+                "speaker": "결정",
+                "text": "꼴은 설계서 6절 — 시스템 검토가 끝나면 다시 맞춘다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_data",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_f9mf0z19",
+      "kind": "dialogue",
+      "name": "sys_progression",
+      "layout": {
+        "x": 14280,
+        "y": 2045,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_ekfwz3k4",
+            "revision": 1
+          },
+          {
+            "id": "ln_hhhpaahk",
+            "revision": 1
+          },
+          {
+            "id": "ln_aswqf9z1",
+            "revision": 1
+          },
+          {
+            "id": "ln_ide2jy4b",
+            "revision": 1
+          },
+          {
+            "id": "ln_s7hkijth",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_ekfwz3k4": {
+                "speaker": "하는 일",
+                "text": "챕터 · 장면 · 에피소드의 순서, 선택지 · 조건 · 스탯, 저장의 진행 부분"
+              },
+              "ln_hhhpaahk": {
+                "speaker": "runtime에",
+                "text": "Ked.Progression(Core 40 · Save 16 · 엔진 참조 없음)과 견본의 진행 호스트(ProgressionHost 13 — 장면 실행 · 선택지 화면 · 저장 흐름)"
+              },
+              "ln_aswqf9z1": {
+                "speaker": "3D에 필요",
+                "text": "같아 보인다 — 장면 경계는 세트를 바꾸는 때로도 쓴다"
+              },
+              "ln_ide2jy4b": {
+                "speaker": "검토할 것",
+                "text": "진행 호스트가 2D의 그림 · 소리 폴더에 기대는 곳(ProgressionLauncher) · 선택지 화면을 누가 그리나"
+              },
+              "ln_s7hkijth": {
+                "speaker": "결정",
+                "text": "검토 전"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_progression",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_7setiar6",
+      "kind": "dialogue",
+      "name": "sys_runner",
+      "layout": {
+        "x": 14740,
+        "y": 2045,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_cc8ukgbr",
+            "revision": 1
+          },
+          {
+            "id": "ln_4ux61e9u",
+            "revision": 1
+          },
+          {
+            "id": "ln_zmx8b7a3",
+            "revision": 1
+          },
+          {
+            "id": "ln_fm00vbmu",
+            "revision": 1
+          },
+          {
+            "id": "ln_8b1d74w7",
+            "revision": 1
+          },
+          {
+            "id": "ln_qs6zfyak",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_cc8ukgbr": {
+                "speaker": "하는 일",
+                "text": "줄 열기 · 글 찍기 · 전진 · 자동 · 스킵 · 한 줄 되감기 · 지금 줄 다시 · 백로그와 갈라지기 · 저장할 자리 기억"
+              },
+              "ln_4ux61e9u": {
+                "speaker": "runtime에",
+                "text": "Playback의 Host(PlaybackUnit · ScenePresentation) · Memory(되감기 기록 · 백로그) · FeatureController(전진 · 자동 · 스킵) · Script(대본 목록)"
+              },
+              "ln_zmx8b7a3": {
+                "speaker": "2D 전제",
+                "text": "무대의 장면 수명이 2D 시스템을 직접 부른다(ScenePresentation) · Playback에서 2D 무대를 쓰는 파일 33(오탐 다섯 포함)"
+              },
+              "ln_fm00vbmu": {
+                "speaker": "3D에 필요",
+                "text": "기능은 모두 필요해 보인다 — 무대와 끊는 자리가 필요하다"
+              },
+              "ln_8b1d74w7": {
+                "speaker": "검토할 것",
+                "text": "어디까지가 러너인가 · 되감기를 루트부터 압축 재실행으로 하는 방식이 3D 무대에도 맞나"
+              },
+              "ln_qs6zfyak": {
+                "speaker": "결정",
+                "text": "검토 전"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_runner",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_9tvrjmht",
+      "kind": "dialogue",
+      "name": "sys_director",
+      "layout": {
+        "x": 15200,
+        "y": 2045,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_e2maq0yq",
+            "revision": 1
+          },
+          {
+            "id": "ln_gbq9x5ia",
+            "revision": 1
+          },
+          {
+            "id": "ln_y1cfqgxh",
+            "revision": 1
+          },
+          {
+            "id": "ln_ui7i44v1",
+            "revision": 1
+          },
+          {
+            "id": "ln_i23bbrr0",
+            "revision": 1
+          },
+          {
+            "id": "ln_4y8d5jjx",
+            "revision": 1
+          },
+          {
+            "id": "ln_i4s6hxaf",
+            "revision": 1
+          },
+          {
+            "id": "ln_b284dam0",
+            "revision": 1
+          },
+          {
+            "id": "ln_cmu3004i",
+            "revision": 1
+          },
+          {
+            "id": "ln_30tmvktk",
+            "revision": 1
+          },
+          {
+            "id": "ln_56cqm4d0",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_e2maq0yq": {
+                "speaker": "하는 일",
+                "text": "한 줄 안에서 언제 무엇을 — 카메라 컷 · 모션 시작 · 표정 · 소리, 넘기면 마무리"
+              },
+              "ln_gbq9x5ia": {
+                "speaker": "구성",
+                "text": "① 앵커 — Core LineBeatSchedule, 엔진 없는 순수 코드 ② 앵커 재생 — InlineCommandTrack · StageStepFlow ③ 명령 입구 — StageCommandBridge, 2D 명령 87 ④ 실행기 — Ked.CommandExecutor"
+              },
+              "ln_y1cfqgxh": {
+                "speaker": "시간의 기준",
+                "text": "초가 아니라 글자 — 타자기가 그 글자에 닿을 때 앵커가 열리고, 다음 앵커는 기다리는 명령(pause · screen_cover)이 끝나고 gap이 지나야 열린다"
+              },
+              "ln_ui7i44v1": {
+                "speaker": "실행",
+                "text": "줄 하나 = 스텝 하나, 명령 = 코루틴과 트윈(대상 잡기 → 트윈 → 확정), 압축이면 바로 끝 값, 다음 줄이 열리면 앞 줄의 남은 트윈을 30배로 마무리, 같은 대상을 새 명령이 잡으면 앞 트윈은 끝 값으로 확정"
+              },
+              "ln_i23bbrr0": {
+                "speaker": "2D 전제",
+                "text": "명령 입구(2D 표 · CommandRoleGate)뿐 — 앵커와 실행기는 2D를 모른다, 앵커 재생은 TMP 타자기에 묶인다"
+              },
+              "ln_4y8d5jjx": {
+                "speaker": "3D와 맞는 것",
+                "text": "한 번 하고 끝나는 연출 — 카메라 블렌드 · 초점 · 페이드 · 몸짓 · 전환 클립, 2D의 motion 명령이 이미 이 꼴(클립 길이만큼 돌고 넘기면 끝 값)"
+              },
+              "ln_i4s6hxaf": {
+                "speaker": "3D와 안 맞는 것",
+                "text": "포즈 루프처럼 끝이 없는 상태 — 명령은 상태만 바꾸고 바로 확정하고, 그리기는 배우가 매 프레임 한다"
+              },
+              "ln_b284dam0": {
+                "speaker": "설계서 고칠 것",
+                "text": "계약 3의 「줄 안 시간의 함수」는 틀리다 — 앵커가 열린 시각이 타자기 속도 · 서두르기 · 자동에 따라 달라, 「명령이 남긴 상태(열린 시각 포함) + 지금 시각」이 맞다"
+              },
+              "ln_cmu3004i": {
+                "speaker": "선택지",
+                "text": "A 그대로 — 앵커와 실행기를 쓰고 명령 입구만 계약으로 바꿔 3D 표를 꽂는다 · B 실행기만 쓰고 앵커를 초 기준으로 바꾼다 · C Timeline 중심으로 새로 만든다"
+              },
+              "ln_30tmvktk": {
+                "speaker": "추천",
+                "text": "A — 대본 꼴 · 툴 · 2D가 같은 길을 쓴다, 공들인 장면은 Timeline 덮어쓰기(ch02_anim_drive)로 채운다"
+              },
+              "ln_56cqm4d0": {
+                "speaker": "결정",
+                "text": "검토 전 — 소유자가 정한다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_director",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_btyr3u2u",
+      "kind": "dialogue",
+      "name": "sys_stage",
+      "layout": {
+        "x": 14280,
+        "y": 2751,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_9xfurpbu",
+            "revision": 1
+          },
+          {
+            "id": "ln_s2sv53nw",
+            "revision": 1
+          },
+          {
+            "id": "ln_nrscwsgb",
+            "revision": 1
+          },
+          {
+            "id": "ln_dz97cq6b",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_9xfurpbu": {
+                "speaker": "뜻",
+                "text": "디렉터가 놓은 목표 상태와 줄 안 시간으로 화면을 그린다(설계서 계약 3)"
+              },
+              "ln_s2sv53nw": {
+                "speaker": "runtime에",
+                "text": "없다 — 2D Stage(166파일)는 쓸 수 없고 개념만 참고한다(슬롯 · 샷 응답 · 덮는 화면)"
+              },
+              "ln_nrscwsgb": {
+                "speaker": "지금까지의 결정",
+                "text": "애니메이션 방식 · 카메라 · 공간 규약과 배우 · 캐릭터 — 모두 이 상자들에 대한 것(ch02)"
+              },
+              "ln_dz97cq6b": {
+                "speaker": "검토할 것",
+                "text": "하위 시스템 사이의 차례(그리기 차례)와 경계"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_stage",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_mq7aruwe",
+      "kind": "dialogue",
+      "name": "sys_set",
+      "layout": {
+        "x": 14740,
+        "y": 2751,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_1mmwt2c2",
+            "revision": 1
+          },
+          {
+            "id": "ln_jfejfvic",
+            "revision": 1
+          },
+          {
+            "id": "ln_adppiqaw",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_1mmwt2c2": {
+                "speaker": "하는 일",
+                "text": "세트 씬을 Additive로 열고 닫는다 — 장면 경계에서"
+              },
+              "ln_jfejfvic": {
+                "speaker": "정한 것",
+                "text": "ch02_space_set · set_open(12-13)"
+              },
+              "ln_adppiqaw": {
+                "speaker": "남은 것",
+                "text": "여는 동안의 대기 — 스파이크 3(결과 전)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_set",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_6ewvtqsw",
+      "kind": "dialogue",
+      "name": "sys_cast",
+      "layout": {
+        "x": 15200,
+        "y": 2751,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_dvmy57wr",
+            "revision": 1
+          },
+          {
+            "id": "ln_gnkspuq3",
+            "revision": 1
+          },
+          {
+            "id": "ln_cejmw7cs",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_dvmy57wr": {
+                "speaker": "하는 일",
+                "text": "배우를 세우고 마크에 놓는다 — 화자 이름 · 캐릭터 키 · 배우 이름"
+              },
+              "ln_gnkspuq3": {
+                "speaker": "정한 것",
+                "text": "ch02_actor_names · ch02_actor_cast · ch02_actor_rules · ch02_space_coords"
+              },
+              "ln_cejmw7cs": {
+                "speaker": "남은 것",
+                "text": "등장 · 퇴장 · 이동(M1 뒤)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_cast",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_49gm2b6u",
+      "kind": "dialogue",
+      "name": "sys_body",
+      "layout": {
+        "x": 15660,
+        "y": 2751,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_d3q86q6t",
+            "revision": 1
+          },
+          {
+            "id": "ln_e61x01kd",
+            "revision": 1
+          },
+          {
+            "id": "ln_ksizemvk",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_d3q86q6t": {
+                "speaker": "하는 일",
+                "text": "포즈 · 전환 · 몸짓 층을 줄 시간으로 평가한다"
+              },
+              "ln_e61x01kd": {
+                "speaker": "정한 것",
+                "text": "ch02_anim_drive · ch02_anim_kinds · ch02_anim_time(Playables 직접 · Generic · 위상 줄마다 0) · 스파이크 1 통과"
+              },
+              "ln_ksizemvk": {
+                "speaker": "남은 것",
+                "text": "체형 그룹 · 클립 찾기 · Timeline 덮어쓰기"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_body",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_bb0dm0qb",
+      "kind": "dialogue",
+      "name": "sys_face",
+      "layout": {
+        "x": 16120,
+        "y": 2751,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_i04n2w83",
+            "revision": 1
+          },
+          {
+            "id": "ln_3f69j3ua",
+            "revision": 1
+          },
+          {
+            "id": "ln_si4ac976",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_i04n2w83": {
+                "speaker": "하는 일",
+                "text": "표정 세트(블렌드셰이프) · 눈 깜빡임 · 입 모양"
+              },
+              "ln_3f69j3ua": {
+                "speaker": "정한 것",
+                "text": "얼굴 단계(M3)로 미뤘다"
+              },
+              "ln_si4ac976": {
+                "speaker": "남은 것",
+                "text": "표정 이름 · 셰이더 · 립싱크 도구"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_face",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ucfg2mb9",
+      "kind": "dialogue",
+      "name": "sys_look",
+      "layout": {
+        "x": 14740,
+        "y": 3405,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_qbw0bb7k",
+            "revision": 1
+          },
+          {
+            "id": "ln_p5sg1bw1",
+            "revision": 1
+          },
+          {
+            "id": "ln_20xu4wpa",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_qbw0bb7k": {
+                "speaker": "하는 일",
+                "text": "고개 · 눈이 대상 배우를 본다"
+              },
+              "ln_p5sg1bw1": {
+                "speaker": "정한 것",
+                "text": "고개와 눈만 · 대상은 배우 이름(ch02_space_coords) · M1 뒤"
+              },
+              "ln_20xu4wpa": {
+                "speaker": "남은 것",
+                "text": "방식 — LateUpdate에서 직접 또는 Animation Rigging"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_look",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_51y1xjce",
+      "kind": "dialogue",
+      "name": "sys_camera",
+      "layout": {
+        "x": 15200,
+        "y": 3405,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_jx9ny01e",
+            "revision": 1
+          },
+          {
+            "id": "ln_0yegtffr",
+            "revision": 1
+          },
+          {
+            "id": "ln_41i7w5id",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_jx9ny01e": {
+                "speaker": "하는 일",
+                "text": "카메라 자리로 컷 · 블렌드 · 줄 안 이동, 피사계 심도"
+              },
+              "ln_0yegtffr": {
+                "speaker": "정한 것",
+                "text": "ch02_cam_stage · ch02_cam_values · ch02_cam_transition · ch02_cam_seek · 스파이크 4 통과"
+              },
+              "ln_41i7w5id": {
+                "speaker": "남은 것",
+                "text": "조정값의 꼴"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_camera",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_vzzdk3ee",
+      "kind": "dialogue",
+      "name": "sys_light",
+      "layout": {
+        "x": 15660,
+        "y": 3405,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_88dcr1ie",
+            "revision": 1
+          },
+          {
+            "id": "ln_4p9p4259",
+            "revision": 1
+          },
+          {
+            "id": "ln_ketyf0ye",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_88dcr1ie": {
+                "speaker": "하는 일",
+                "text": "세트 조명 · 캐릭터 조명 · 분위기 Volume · 툰 셰이딩"
+              },
+              "ln_4p9p4259": {
+                "speaker": "정한 것",
+                "text": "세트 씬이 조명과 분위기를 가진다(ch02_space_set)"
+              },
+              "ln_ketyf0ye": {
+                "speaker": "남은 것",
+                "text": "캐릭터 조명(림 · 얼굴광)을 컷마다 다룰지 — 아직 이야기하지 않았다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_light",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_08fem6py",
+      "kind": "dialogue",
+      "name": "sys_cover",
+      "layout": {
+        "x": 16120,
+        "y": 3405,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_rkqxbgdb",
+            "revision": 1
+          },
+          {
+            "id": "ln_ifbnkuhq",
+            "revision": 1
+          },
+          {
+            "id": "ln_22f05rd2",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_rkqxbgdb": {
+                "speaker": "하는 일",
+                "text": "페이드 · 검은 화면 · 전환"
+              },
+              "ln_ifbnkuhq": {
+                "speaker": "정한 것",
+                "text": "UI 덮개로"
+              },
+              "ln_22f05rd2": {
+                "speaker": "남은 것",
+                "text": "명령 이름"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_cover",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ftp0u8vx",
+      "kind": "dialogue",
+      "name": "sys_shared",
+      "layout": {
+        "x": 14280,
+        "y": 3769,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_vitw8cbk",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_vitw8cbk": {
+                "speaker": "뜻",
+                "text": "재생과 무대가 함께 쓰는 것 — 대사창 UI · 오디오 · 재생 시계 · 입력"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_shared",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_kj80zq9p",
+      "kind": "dialogue",
+      "name": "sys_ui",
+      "layout": {
+        "x": 14740,
+        "y": 3769,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_p25wi9e4",
+            "revision": 1
+          },
+          {
+            "id": "ln_sre0uyey",
+            "revision": 1
+          },
+          {
+            "id": "ln_z5zfscxu",
+            "revision": 1
+          },
+          {
+            "id": "ln_jjntz701",
+            "revision": 1
+          },
+          {
+            "id": "ln_7hrud0es",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_p25wi9e4": {
+                "speaker": "하는 일",
+                "text": "이름 · 대사 · 진행 표시 · 단추(숨기기 · 기록 · AUTO · SKIP) · 백로그 · 선택지 상자"
+              },
+              "ln_sre0uyey": {
+                "speaker": "runtime에",
+                "text": "Playback의 대사창(Box 20 · Parser 4 · Line 20) — VN 대사창이라 판 배치 · 메신저 · 초상이 들어 있다, 선택지 상자는 견본 UI 묶음(UIPresentationFlow 위)"
+              },
+              "ln_z5zfscxu": {
+                "speaker": "3D에 필요",
+                "text": "판 없는 가운데 이름과 두 줄(ch01_ui_text) · 백로그 · 선택지"
+              },
+              "ln_jjntz701": {
+                "speaker": "검토할 것",
+                "text": "글 찍기 · 백로그는 쓰고 화면은 새로 그릴지"
+              },
+              "ln_7hrud0es": {
+                "speaker": "결정",
+                "text": "검토 전"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_ui",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_q78hkdi6",
+      "kind": "dialogue",
+      "name": "sys_audio",
+      "layout": {
+        "x": 15200,
+        "y": 3769,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_cjfup8p2",
+            "revision": 1
+          },
+          {
+            "id": "ln_gadrr2zv",
+            "revision": 1
+          },
+          {
+            "id": "ln_725270c1",
+            "revision": 1
+          },
+          {
+            "id": "ln_jzv7te3p",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_cjfup8p2": {
+                "speaker": "하는 일",
+                "text": "BGM · 효과음 · 음성"
+              },
+              "ln_gadrr2zv": {
+                "speaker": "runtime에",
+                "text": "Stage/Audio 14 — 프로젝트 폴더의 WAV를 읽는 플레이어 방식"
+              },
+              "ln_725270c1": {
+                "speaker": "검토할 것",
+                "text": "소리를 Unity 에셋으로 둘지 폴더에서 읽을지"
+              },
+              "ln_jzv7te3p": {
+                "speaker": "결정",
+                "text": "검토 전"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_audio",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_y7mqqxrk",
+      "kind": "dialogue",
+      "name": "sys_clock",
+      "layout": {
+        "x": 15660,
+        "y": 3769,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_9t0m2c0w",
+            "revision": 1
+          },
+          {
+            "id": "ln_0xhwtagy",
+            "revision": 1
+          },
+          {
+            "id": "ln_0y1piu0x",
+            "revision": 1
+          },
+          {
+            "id": "ln_7c6q1u8h",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_9t0m2c0w": {
+                "speaker": "하는 일",
+                "text": "느린 배속을 연출 전체에 같이 건다 — Unity의 Time.timeScale과 떨어져 있다"
+              },
+              "ln_0xhwtagy": {
+                "speaker": "runtime에",
+                "text": "PlaybackClock 하나"
+              },
+              "ln_0y1piu0x": {
+                "speaker": "3D에 필요",
+                "text": "몸 그래프 평가 · 카메라 블렌드도 이 시계로(스파이크 1)"
+              },
+              "ln_7c6q1u8h": {
+                "speaker": "결정",
+                "text": "검토 전"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_clock",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_dbxeq553",
+      "kind": "dialogue",
+      "name": "sys_input",
+      "layout": {
+        "x": 16120,
+        "y": 3769,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_u2cvnyk9",
+            "revision": 1
+          },
+          {
+            "id": "ln_046jyyxf",
+            "revision": 1
+          },
+          {
+            "id": "ln_hexga9cv",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_u2cvnyk9": {
+                "speaker": "하는 일",
+                "text": "전진 · 스킵 · 백로그 · 숨기기"
+              },
+              "ln_046jyyxf": {
+                "speaker": "runtime에",
+                "text": "옛 Input.GetKey(AdvanceInputBindings) — 프로젝트를 Both로 둔다"
+              },
+              "ln_hexga9cv": {
+                "speaker": "결정",
+                "text": "정함(12-13) Both — Input System으로 옮기기는 나중"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "sys_input",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    }
+  ]
+}

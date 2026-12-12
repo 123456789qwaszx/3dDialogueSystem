@@ -81,23 +81,27 @@
         "sourceRevision": 0,
         "lines": [
           {
-            "id": "ln_jeicreta",
+            "id": "ln_kw49bfad",
             "revision": 1
           },
           {
-            "id": "ln_qja2xyyx",
+            "id": "ln_y72fuy0h",
             "revision": 1
           },
           {
-            "id": "ln_kdfpf2d4",
+            "id": "ln_wp73hs0v",
             "revision": 1
           },
           {
-            "id": "ln_xumctukf",
+            "id": "ln_nynz8je3",
             "revision": 1
           },
           {
-            "id": "ln_5bjiegpe",
+            "id": "ln_9rs5dafv",
+            "revision": 1
+          },
+          {
+            "id": "ln_aszu2gph",
             "revision": 1
           }
         ],
@@ -105,23 +109,27 @@
           {
             "locale": "ko-KR",
             "entries": {
-              "ln_jeicreta": {
+              "ln_kw49bfad": {
+                "speaker": "0",
+                "text": "시스템 지도 — 전체 구조와 시스템마다의 검토, 먼저 본다(12-13)"
+              },
+              "ln_y72fuy0h": {
                 "speaker": "1",
                 "text": "설계서 — 무엇을 왜 만드나, 계약과 데이터 꼴"
               },
-              "ln_qja2xyyx": {
+              "ln_wp73hs0v": {
                 "speaker": "2",
                 "text": "결정 기록 — 설계서가 가리키는 결정의 까닭(ch02 애니메이션 방식 · 카메라 · 공간 규약과 배우 · 캐릭터 · 이음매)"
               },
-              "ln_kdfpf2d4": {
+              "ln_nynz8je3": {
                 "speaker": "3",
-                "text": "반입 명세 — runtime에서 무엇을 가져와 어디를 고치나"
+                "text": "반입 명세 — runtime에서 무엇을 가져와 어디를 고치나(시스템 지도의 검토 뒤에 다시 맞춘다)"
               },
-              "ln_xumctukf": {
+              "ln_9rs5dafv": {
                 "speaker": "4",
                 "text": "파이프라인 명세 — 모델 · 클립 · 표정 · 스테이지를 만드는 규칙"
               },
-              "ln_5bjiegpe": {
+              "ln_aszu2gph": {
                 "speaker": "5",
                 "text": "준비 · 화면 · 확인(ch00 · ch01 · ch03) — 세팅 목록 · 보고 싶은 화면 · 확인 목록"
               }
@@ -474,7 +482,7 @@
               },
               "ln_pp0zzmdp": {
                 "speaker": "다음",
-                "text": "스파이크 1 · 4 통과(12-13) — 남은 것 3 세트 대기 → 2 모델 들이기(유니티짱), 그 결과로 계약 확정 → 반입 시작"
+                "text": "시스템 지도의 카드를 하나씩 검토(12-13) — 디렉터부터, 그 결과가 반입과 3D 무대 계약을 정한다 · 스파이크 3 결과 전 · 2는 M2로"
               },
               "ln_rrnx9v50": {
                 "speaker": "옛 메모",

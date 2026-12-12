@@ -1,0 +1,43 @@
+// 장면: 공용 — 재생과 무대가 함께 쓴다 (shared)
+
+// 에피소드: 공용 — 개요
+title: sys_shared
+---
+뜻: 재생과 무대가 함께 쓰는 것 — 대사창 UI · 오디오 · 재생 시계 · 입력 #line:ln_vitw8cbk
+===
+
+// 에피소드: 대사창 UI
+title: sys_ui
+---
+하는 일: 이름 · 대사 · 진행 표시 · 단추(숨기기 · 기록 · AUTO · SKIP) · 백로그 · 선택지 상자 #line:ln_p25wi9e4
+runtime에: Playback의 대사창(Box 20 · Parser 4 · Line 20) — VN 대사창이라 판 배치 · 메신저 · 초상이 들어 있다, 선택지 상자는 견본 UI 묶음(UIPresentationFlow 위) #line:ln_sre0uyey
+3D에 필요: 판 없는 가운데 이름과 두 줄(ch01_ui_text) · 백로그 · 선택지 #line:ln_z5zfscxu
+검토할 것: 글 찍기 · 백로그는 쓰고 화면은 새로 그릴지 #line:ln_jjntz701
+결정: 검토 전 #line:ln_7hrud0es
+===
+
+// 에피소드: 오디오
+title: sys_audio
+---
+하는 일: BGM · 효과음 · 음성 #line:ln_cjfup8p2
+runtime에: Stage/Audio 14 — 프로젝트 폴더의 WAV를 읽는 플레이어 방식 #line:ln_gadrr2zv
+검토할 것: 소리를 Unity 에셋으로 둘지 폴더에서 읽을지 #line:ln_725270c1
+결정: 검토 전 #line:ln_jzv7te3p
+===
+
+// 에피소드: 재생 시계
+title: sys_clock
+---
+하는 일: 느린 배속을 연출 전체에 같이 건다 — Unity의 Time.timeScale과 떨어져 있다 #line:ln_9t0m2c0w
+runtime에: PlaybackClock 하나 #line:ln_0xhwtagy
+3D에 필요: 몸 그래프 평가 · 카메라 블렌드도 이 시계로(스파이크 1) #line:ln_0y1piu0x
+결정: 검토 전 #line:ln_7c6q1u8h
+===
+
+// 에피소드: 입력
+title: sys_input
+---
+하는 일: 전진 · 스킵 · 백로그 · 숨기기 #line:ln_u2cvnyk9
+runtime에: 옛 Input.GetKey(AdvanceInputBindings) — 프로젝트를 Both로 둔다 #line:ln_046jyyxf
+결정: 정함(12-13) Both — Input System으로 옮기기는 나중 #line:ln_hexga9cv
+===

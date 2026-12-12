@@ -1,0 +1,604 @@
+{
+  "ChapterId": "system",
+  "DisplayName": "시스템 지도 — 전체 구조",
+  "StartEpisodeId": "sys_start",
+  "Stats": [],
+  "Nodes": [
+    {
+      "EpisodeId": "sys_start",
+      "Title": "시스템 지도 — 읽는 법",
+      "IndexText": "",
+      "DialogueEntryId": "sys_start",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_tools",
+          "ChoiceLabel": "만드는 쪽부터",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_review",
+          "ChoiceLabel": "검토 차례",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "guide",
+      "Position": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "sys_review",
+      "Title": "검토 차례 (제안)",
+      "IndexText": "",
+      "DialogueEntryId": "sys_review",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "guide",
+      "Position": {
+        "X": 240,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "sys_tools",
+      "Title": "만드는 쪽 — 개요",
+      "IndexText": "",
+      "DialogueEntryId": "sys_tools",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_tool_story",
+          "ChoiceLabel": "대본 · 진행",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_tool_staging",
+          "ChoiceLabel": "연출 편집",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_tool_asset",
+          "ChoiceLabel": "에셋 제작",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "tools",
+      "Position": {
+        "X": 0,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "sys_tool_story",
+      "Title": "대본 · 진행 — Story Director",
+      "IndexText": "",
+      "DialogueEntryId": "sys_tool_story",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_data",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "tools",
+      "Position": {
+        "X": 240,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "sys_tool_staging",
+      "Title": "연출 편집 — ked-story-tools",
+      "IndexText": "",
+      "DialogueEntryId": "sys_tool_staging",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_data",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "tools",
+      "Position": {
+        "X": 480,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "sys_tool_asset",
+      "Title": "에셋 제작 — Maya에서 Unity로",
+      "IndexText": "",
+      "DialogueEntryId": "sys_tool_asset",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_data",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "tools",
+      "Position": {
+        "X": 720,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "sys_data",
+      "Title": "데이터 — 시스템 사이의 계약",
+      "IndexText": "",
+      "DialogueEntryId": "sys_data",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_progression",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 240,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "sys_progression",
+      "Title": "진행 — 무엇을 틀지",
+      "IndexText": "",
+      "DialogueEntryId": "sys_progression",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_runner",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "flow",
+      "Position": {
+        "X": 0,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "sys_runner",
+      "Title": "대화 러너 — 줄을 넘긴다",
+      "IndexText": "",
+      "DialogueEntryId": "sys_runner",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_director",
+          "ChoiceLabel": "다음 — 디렉터",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_shared",
+          "ChoiceLabel": "관련 — 공용",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "flow",
+      "Position": {
+        "X": 240,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "sys_director",
+      "Title": "디렉터 — 줄의 시간축",
+      "IndexText": "",
+      "DialogueEntryId": "sys_director",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_stage",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "flow",
+      "Position": {
+        "X": 480,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "sys_stage",
+      "Title": "3D 무대 — 개요",
+      "IndexText": "",
+      "DialogueEntryId": "sys_stage",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_set",
+          "ChoiceLabel": "세트 로딩",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_cast",
+          "ChoiceLabel": "캐스팅 · 마크",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_body",
+          "ChoiceLabel": "몸 애니메이션",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_face",
+          "ChoiceLabel": "얼굴 · 립싱크",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_look",
+          "ChoiceLabel": "시선",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_camera",
+          "ChoiceLabel": "카메라 · 초점",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_light",
+          "ChoiceLabel": "조명 · 포스트",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_cover",
+          "ChoiceLabel": "화면 덮개",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 0,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "sys_set",
+      "Title": "세트 로딩",
+      "IndexText": "",
+      "DialogueEntryId": "sys_set",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 240,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "sys_cast",
+      "Title": "캐스팅 · 마크",
+      "IndexText": "",
+      "DialogueEntryId": "sys_cast",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 480,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "sys_body",
+      "Title": "몸 애니메이션",
+      "IndexText": "",
+      "DialogueEntryId": "sys_body",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 720,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "sys_face",
+      "Title": "얼굴 · 립싱크",
+      "IndexText": "",
+      "DialogueEntryId": "sys_face",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 960,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "sys_look",
+      "Title": "시선",
+      "IndexText": "",
+      "DialogueEntryId": "sys_look",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 240,
+        "Y": 800
+      }
+    },
+    {
+      "EpisodeId": "sys_camera",
+      "Title": "카메라 · 초점",
+      "IndexText": "",
+      "DialogueEntryId": "sys_camera",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 480,
+        "Y": 800
+      }
+    },
+    {
+      "EpisodeId": "sys_light",
+      "Title": "조명 · 포스트",
+      "IndexText": "",
+      "DialogueEntryId": "sys_light",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 720,
+        "Y": 800
+      }
+    },
+    {
+      "EpisodeId": "sys_cover",
+      "Title": "화면 덮개",
+      "IndexText": "",
+      "DialogueEntryId": "sys_cover",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 960,
+        "Y": 800
+      }
+    },
+    {
+      "EpisodeId": "sys_shared",
+      "Title": "공용 — 개요",
+      "IndexText": "",
+      "DialogueEntryId": "sys_shared",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "sys_ui",
+          "ChoiceLabel": "대사창 UI",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_audio",
+          "ChoiceLabel": "오디오",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_clock",
+          "ChoiceLabel": "재생 시계",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "sys_input",
+          "ChoiceLabel": "입력",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "shared",
+      "Position": {
+        "X": 0,
+        "Y": 960
+      }
+    },
+    {
+      "EpisodeId": "sys_ui",
+      "Title": "대사창 UI",
+      "IndexText": "",
+      "DialogueEntryId": "sys_ui",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "shared",
+      "Position": {
+        "X": 240,
+        "Y": 960
+      }
+    },
+    {
+      "EpisodeId": "sys_audio",
+      "Title": "오디오",
+      "IndexText": "",
+      "DialogueEntryId": "sys_audio",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "shared",
+      "Position": {
+        "X": 480,
+        "Y": 960
+      }
+    },
+    {
+      "EpisodeId": "sys_clock",
+      "Title": "재생 시계",
+      "IndexText": "",
+      "DialogueEntryId": "sys_clock",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "shared",
+      "Position": {
+        "X": 720,
+        "Y": 960
+      }
+    },
+    {
+      "EpisodeId": "sys_input",
+      "Title": "입력",
+      "IndexText": "",
+      "DialogueEntryId": "sys_input",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "shared",
+      "Position": {
+        "X": 960,
+        "Y": 960
+      }
+    }
+  ]
+}
