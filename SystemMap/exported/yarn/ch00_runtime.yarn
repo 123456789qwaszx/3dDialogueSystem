@@ -1,0 +1,15 @@
+// 장면: runtime 들이기 (runtime)
+
+// 에피소드: 어셈블리가 기대는 것
+title: ch00_rt_assembly
+---
+Core · 실행기 · 진행: 참조 없음 — 엔진 참조 없는 순수 코드 #line:ln_7twqu7yz
+Playback: Core · Stage · 실행기 · TextMeshPro · UI를 참조 — Stage(2D) 참조는 이음매 작업에서 끊는다(ch02) #line:ln_snq400vk
+Stage(2D): Core · 실행기만 참조 — 이 프로젝트에는 들이지 않는다 #line:ln_4k1g8e0s
+===
+
+// 에피소드: 들이는 법
+title: ch00_rt_vendor
+---
+방식: 복사 반입 + 판 기록(vendoring.md) — 다른 툴과 같은 길 #line:ln_twrbtwu9
+===

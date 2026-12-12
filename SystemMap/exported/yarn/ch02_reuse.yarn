@@ -1,0 +1,11 @@
+// 장면: 가져오는 것 (reuse)
+
+// 에피소드: ked-presentation-runtime에서
+title: ch02_reuse_runtime
+---
+진행: Ked.Progression — 챕터 · 장면 · 에피소드, 엔진 참조 없는 순수 코드 #line:ln_mymb58j5
+실행기: Ked.CommandExecutor — 커맨드 수명 · 압축 여부(ICommandPacePolicy) #line:ln_zc0qwb6s
+대본 읽기: Core/Script(EpisodeScriptReader) · Core/Tokens · Ease #line:ln_fppahc5t
+재생: Playback — 줄 루프 · 앵커 · 전진 · 스킵 · 되감기 · 백로그 · 대사창 #line:ln_f329pjs1
+들이지 않는 것: 2D Stage · Core/Reduce(2D 정지 프레임) #line:ln_30c0t2uq
+===

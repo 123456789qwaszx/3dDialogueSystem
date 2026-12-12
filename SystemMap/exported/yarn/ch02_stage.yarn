@@ -1,0 +1,33 @@
+// 장면: 3D 무대 (stage)
+
+// 에피소드: 세트와 마크
+title: ch02_stage_set
+---
+세트: 장면마다 씬 또는 프리팹 하나 #line:ln_8we3a8zj
+마크: 이름 붙은 자리(Transform) — 대본은 마크 이름만 쓴다 #line:ln_uwgwbacp
+===
+
+// 에피소드: 배우
+title: ch02_stage_actor
+---
+리그: Generic + 표준 스켈레톤(애니메이션 방식 장면) #line:ln_veacau7c
+몸: PlayableGraph — 포즈 · 전환 · 몸짓 · 표정 레이어 #line:ln_kib4s5xp
+시간: 가중치 · 클립 시간은 줄 안 시간의 함수 #line:ln_9qnti582
+나중: 표정(블렌드셰이프) · 시선 · 립싱크 #line:ln_miu3jwjt
+===
+
+// 에피소드: 카메라
+title: ch02_stage_camera
+---
+값: 마크 기준의 적힌 값(위치 · 회전 · 렌즈) — 무대를 읽지 않는다 #line:ln_jpagjvpt
+의도: 「어깨 너머」 같은 것은 툴의 보조 버튼이 계산해 적는다(place와 같은 결정) #line:ln_2z2jbghj
+전환: 컷 · 블렌드 #line:ln_hyih2gch
+심도: 초점 거리를 적힌 값으로 #line:ln_j7r9qyb9
+===
+
+// 에피소드: 화면과 소리
+title: ch02_stage_screen
+---
+화면: 페이드 · 어둡게 — UI 덮개 #line:ln_8x77gzwk
+소리: runtime의 Audio를 옮긴다 #line:ln_u5rhpiz2
+===

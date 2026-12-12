@@ -8,10 +8,14 @@
       "kind": "dialogue",
       "name": "ch02_reuse_runtime",
       "layout": {
-        "x": 850,
-        "y": 260,
+        "x": 5267.59,
+        "y": 770.69,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 262,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -44,7 +48,7 @@
             "entries": {
               "ln_mymb58j5": {
                 "speaker": "진행",
-                "text": "Ked.Progression — 챕터 · 장면 · 에피소드, 순수 C#"
+                "text": "Ked.Progression — 챕터 · 장면 · 에피소드, 엔진 참조 없는 순수 코드"
               },
               "ln_zc0qwb6s": {
                 "speaker": "실행기",
@@ -79,10 +83,14 @@
       "kind": "dialogue",
       "name": "ch02_seam_stage",
       "layout": {
-        "x": 850,
-        "y": 550,
+        "x": 5267.59,
+        "y": 1269.69,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 178,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -134,10 +142,14 @@
       "kind": "dialogue",
       "name": "ch02_seam_bridge",
       "layout": {
-        "x": 850,
-        "y": 724,
+        "x": 5267.59,
+        "y": 1684.69,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 115,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -181,10 +193,14 @@
       "kind": "dialogue",
       "name": "ch02_stage_set",
       "layout": {
-        "x": 850,
-        "y": 930,
+        "x": 5677.59,
+        "y": 2036.69,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 94,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -228,10 +244,14 @@
       "kind": "dialogue",
       "name": "ch02_stage_actor",
       "layout": {
-        "x": 850,
-        "y": 1076,
+        "x": 5267.59,
+        "y": 2367.69,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 115,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -260,11 +280,11 @@
             "entries": {
               "ln_veacau7c": {
                 "speaker": "리그",
-                "text": "Humanoid"
+                "text": "Generic + 표준 스켈레톤(애니메이션 방식 장면)"
               },
               "ln_kib4s5xp": {
                 "speaker": "몸",
-                "text": "PlayableGraph — 시작 클립에서 루프로"
+                "text": "PlayableGraph — 포즈 · 전환 · 몸짓 · 표정 레이어"
               },
               "ln_9qnti582": {
                 "speaker": "시간",
@@ -291,10 +311,14 @@
       "kind": "dialogue",
       "name": "ch02_stage_camera",
       "layout": {
-        "x": 850,
-        "y": 1278,
+        "x": 5677.59,
+        "y": 2367.69,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -354,10 +378,13 @@
       "kind": "dialogue",
       "name": "ch02_stage_screen",
       "layout": {
-        "x": 850,
-        "y": 1480,
+        "x": 6087.59,
+        "y": 2367.69,
         "width": 320,
-        "fitHeight": true
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -401,10 +428,14 @@
       "kind": "dialogue",
       "name": "ch02_command_vocab",
       "layout": {
-        "x": 850,
-        "y": 1686,
+        "x": 5267.59,
+        "y": 2761.69,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -456,10 +487,14 @@
       "kind": "dialogue",
       "name": "ch02_seek_compress",
       "layout": {
-        "x": 850,
-        "y": 1920,
+        "x": 5267.59,
+        "y": 3155.69,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 199,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -535,10 +570,14 @@
       "kind": "dialogue",
       "name": "ch02_ui_dialogue",
       "layout": {
-        "x": 850,
-        "y": 2238,
+        "x": 5267.59,
+        "y": 3591.69,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -586,6 +625,605 @@
         ]
       },
       "episodeMark": "ch02_ui_dialogue",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_f1x913d3",
+      "kind": "dialogue",
+      "name": "ch02_anim_drive",
+      "layout": {
+        "x": 5267.59,
+        "y": 3908.69,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_akpqq2i7",
+            "revision": 1
+          },
+          {
+            "id": "ln_psxym737",
+            "revision": 1
+          },
+          {
+            "id": "ln_2bzvccqd",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_akpqq2i7": {
+                "speaker": "방식",
+                "text": "Playables 직접 — 상태는 줄 번호와 줄 안 시간뿐"
+              },
+              "ln_psxym737": {
+                "speaker": "덮어쓰기",
+                "text": "공들일 줄만 Timeline으로 — 그 줄 동안 Timeline이 배우를 잡는다"
+              },
+              "ln_2bzvccqd": {
+                "speaker": "쓰지 않는 것",
+                "text": "Animator Controller 상태 머신 — 전이의 내부 상태 때문에 줄 시크가 번거롭다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_anim_drive",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_xd2g2g0x",
+      "kind": "dialogue",
+      "name": "ch02_anim_rig",
+      "layout": {
+        "x": 5267.59,
+        "y": 4122.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_e31398gw",
+            "revision": 1
+          },
+          {
+            "id": "ln_ggqfcag8",
+            "revision": 1
+          },
+          {
+            "id": "ln_bksikbb0",
+            "revision": 1
+          },
+          {
+            "id": "ln_nc1z7mxq",
+            "revision": 1
+          },
+          {
+            "id": "ln_4da75ibk",
+            "revision": 1
+          },
+          {
+            "id": "ln_0pb3fqun",
+            "revision": 1
+          },
+          {
+            "id": "ln_8ff84qac",
+            "revision": 1
+          },
+          {
+            "id": "ln_ce3pyfr1",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_e31398gw": {
+                "speaker": "형식",
+                "text": "Generic — Unity Humanoid 리타깃은 쓰지 않는다"
+              },
+              "ln_ggqfcag8": {
+                "speaker": "까닭",
+                "text": "체형 차가 크면 허리에 손 · 팔짱 같은 접촉이 어긋난다"
+              },
+              "ln_bksikbb0": {
+                "speaker": "리타깃",
+                "text": "필요하면 Maya(HumanIK)에서 체형 그룹으로 옮기고 다듬어 굽는다"
+              },
+              "ln_nc1z7mxq": {
+                "speaker": "표준 스켈레톤",
+                "text": "조인트 이름 · 계층 · 로컬 축을 전 캐릭터가 같게, 뼈 길이만 다르게"
+              },
+              "ln_4da75ibk": {
+                "speaker": "공용 범위",
+                "text": "몸통 · 팔 · 다리 · 손가락 · 머리 · 눈 — 흔들림 본은 캐릭터마다 자유"
+              },
+              "ln_0pb3fqun": {
+                "speaker": "바인드 포즈",
+                "text": "T 포즈와 A 포즈 중 하나로 통일(정할 것)"
+              },
+              "ln_8ff84qac": {
+                "speaker": "원점과 방향",
+                "text": "루트는 발 사이 바닥, 정면 +Z"
+              },
+              "ln_ce3pyfr1": {
+                "speaker": "단위",
+                "text": "Maya는 cm, Unity 임포트에서 m로 · 스케일 키 없음"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_anim_rig",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ba7chn91",
+      "kind": "dialogue",
+      "name": "ch02_anim_bodytype",
+      "layout": {
+        "x": 5267.59,
+        "y": 4476.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_chb03wy7",
+            "revision": 1
+          },
+          {
+            "id": "ln_bdm55wm9",
+            "revision": 1
+          },
+          {
+            "id": "ln_61wpqqgz",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_chb03wy7": {
+                "speaker": "묶음",
+                "text": "키와 체형으로 3 ~ 4개 — 예: 큰 남 · 큰 여 · 중간 여 · 작은 여(캐스트를 보고 정할 것)"
+              },
+              "ln_bdm55wm9": {
+                "speaker": "공유",
+                "text": "같은 그룹 캐릭터끼리 공용 클립을 나눠 쓴다"
+              },
+              "ln_61wpqqgz": {
+                "speaker": "전용",
+                "text": "캐릭터의 개성이 드러나는 동작만 그 캐릭터 것으로"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_anim_bodytype",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_1eshhkbm",
+      "kind": "dialogue",
+      "name": "ch02_anim_select",
+      "layout": {
+        "x": 5267.59,
+        "y": 4690.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_wvtfp2rm",
+            "revision": 1
+          },
+          {
+            "id": "ln_kj8gzf7w",
+            "revision": 1
+          },
+          {
+            "id": "ln_29y78i02",
+            "revision": 1
+          },
+          {
+            "id": "ln_m13hssqv",
+            "revision": 1
+          },
+          {
+            "id": "ln_nwmy3v29",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_wvtfp2rm": {
+                "speaker": "대본",
+                "text": "모션 이름만 쓴다 — 예: act miti pose_hands_hip"
+              },
+              "ln_kj8gzf7w": {
+                "speaker": "첫째",
+                "text": "그 캐릭터 전용 클립"
+              },
+              "ln_29y78i02": {
+                "speaker": "둘째",
+                "text": "없으면 그 캐릭터의 체형 그룹 클립"
+              },
+              "ln_m13hssqv": {
+                "speaker": "셋째",
+                "text": "그것도 없으면 오류 — 다른 체형 클립으로 대신 틀지 않는다"
+              },
+              "ln_nwmy3v29": {
+                "speaker": "까닭",
+                "text": "캐릭터를 바꾸거나 전용 동작을 더해도 대본은 그대로"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_anim_select",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_tfi5h94h",
+      "kind": "dialogue",
+      "name": "ch02_anim_kinds",
+      "layout": {
+        "x": 5267.59,
+        "y": 4960.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_4k7wird4",
+            "revision": 1
+          },
+          {
+            "id": "ln_ffksrfxj",
+            "revision": 1
+          },
+          {
+            "id": "ln_1rutasm3",
+            "revision": 1
+          },
+          {
+            "id": "ln_kn0e37mn",
+            "revision": 1
+          },
+          {
+            "id": "ln_kmavf0e6",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_4k7wird4": {
+                "speaker": "포즈",
+                "text": "기본 자세 루프 — 다음 줄까지 남는다"
+              },
+              "ln_ffksrfxj": {
+                "speaker": "전환",
+                "text": "포즈 A에서 B로 한 번 — 끝 프레임이 B 루프의 첫 프레임"
+              },
+              "ln_1rutasm3": {
+                "speaker": "몸짓",
+                "text": "지금 포즈 위에 얹는 Additive 한 번 — 제자리로 돌아온다"
+              },
+              "ln_kn0e37mn": {
+                "speaker": "표정",
+                "text": "얼굴 블렌드셰이프 — 남는다"
+              },
+              "ln_kmavf0e6": {
+                "speaker": "쌓는 차례",
+                "text": "포즈(전환) → 몸짓 → 표정 → 코드로 시선 → 흔들림"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_anim_kinds",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_3upzkc8u",
+      "kind": "dialogue",
+      "name": "ch02_anim_time",
+      "layout": {
+        "x": 5267.59,
+        "y": 5230.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_usd6wgjz",
+            "revision": 1
+          },
+          {
+            "id": "ln_ajj3nmis",
+            "revision": 1
+          },
+          {
+            "id": "ln_pgkzscjw",
+            "revision": 1
+          },
+          {
+            "id": "ln_3k6c8qdq",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_usd6wgjz": {
+                "speaker": "프레임",
+                "text": "30fps — runtime 대본의 Nfr과 같다"
+              },
+              "ln_ajj3nmis": {
+                "speaker": "시크",
+                "text": "도착한 줄의 0초부터 · 블렌드 끔 · 포즈 루프 위상 0"
+              },
+              "ln_pgkzscjw": {
+                "speaker": "줄 사이",
+                "text": "컷이 있으면 블렌딩 없음, 없으면 0.2초 안팎"
+              },
+              "ln_3k6c8qdq": {
+                "speaker": "압축",
+                "text": "처음엔 Off — 클립이 쌓이면 오차 허용값을 정해 줄인다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_anim_time",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_3zv4qwwb",
+      "kind": "dialogue",
+      "name": "ch02_anim_secondary",
+      "layout": {
+        "x": 5267.59,
+        "y": 5472.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_kzusdakm",
+            "revision": 1
+          },
+          {
+            "id": "ln_miehfcy8",
+            "revision": 1
+          },
+          {
+            "id": "ln_dbzwh90e",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_kzusdakm": {
+                "speaker": "대상",
+                "text": "머리카락 · 치마 · 날개"
+              },
+              "ln_miehfcy8": {
+                "speaker": "방식",
+                "text": "키를 넣지 않고 물리로"
+              },
+              "ln_dbzwh90e": {
+                "speaker": "M1",
+                "text": "끈다 — 켤 때 시크 · 컷 리셋 규칙을 같이 정한다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_anim_secondary",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_jdvtxwei",
+      "kind": "dialogue",
+      "name": "ch02_anim_export",
+      "layout": {
+        "x": 5267.59,
+        "y": 5686.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_b7rciimk",
+            "revision": 1
+          },
+          {
+            "id": "ln_wdkmrmpu",
+            "revision": 1
+          },
+          {
+            "id": "ln_v8hhq3us",
+            "revision": 1
+          },
+          {
+            "id": "ln_895ih8sd",
+            "revision": 1
+          },
+          {
+            "id": "ln_46fcrgu8",
+            "revision": 1
+          },
+          {
+            "id": "ln_rvyf09jh",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_b7rciimk": {
+                "speaker": "캐릭터 FBX",
+                "text": "메시 + 스켈레톤 + 블렌드셰이프, 캐릭터마다 하나"
+              },
+              "ln_wdkmrmpu": {
+                "speaker": "애니메이션 FBX",
+                "text": "스켈레톤 + 구운 키, 클립 하나에 파일 하나"
+              },
+              "ln_v8hhq3us": {
+                "speaker": "블렌드셰이프",
+                "text": "전 캐릭터가 같은 이름 집합"
+              },
+              "ln_895ih8sd": {
+                "speaker": "클립 이름",
+                "text": "pose_ · trans_ · gest_ 머리말로 종류를 드러낸다"
+              },
+              "ln_46fcrgu8": {
+                "speaker": "포즈 루프",
+                "text": "첫 프레임과 끝 프레임이 같다"
+              },
+              "ln_rvyf09jh": {
+                "speaker": "몸짓",
+                "text": "기준 포즈를 정하고 그 차이만 — 임포트에서 기준 프레임을 지정"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_anim_export",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_3kd1kir6",
+      "kind": "dialogue",
+      "name": "ch02_anim_m1",
+      "layout": {
+        "x": 5267.59,
+        "y": 5984.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_zz3r5641",
+            "revision": 1
+          },
+          {
+            "id": "ln_ipd2iyj9",
+            "revision": 1
+          },
+          {
+            "id": "ln_g4qg6fya",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_zz3r5641": {
+                "speaker": "범위",
+                "text": "체형 그룹 하나 · 캐릭터 둘"
+              },
+              "ln_ipd2iyj9": {
+                "speaker": "클립",
+                "text": "pose_stand_loop · pose_talk_loop · trans_stand_to_hands_hip · pose_hands_hip_loop · gest_nod_add"
+              },
+              "ln_g4qg6fya": {
+                "speaker": "다음",
+                "text": "두 번째 체형을 넣으며 고르기 규칙(A10)을 확인"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_anim_m1",
       "lines": [],
       "writerBase": {
         "font": "",

@@ -1,0 +1,263 @@
+{
+  "ChapterId": "ch00",
+  "DisplayName": "준비 — 패키지와 세팅",
+  "StartEpisodeId": "ch00_now_done",
+  "Stats": [],
+  "Nodes": [
+    {
+      "EpisodeId": "ch00_now_done",
+      "Title": "이미 된 것 (파일로 확인)",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_now_done",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "now",
+      "Position": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_now_fix",
+      "Title": "바꿀 것",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_now_fix",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "now",
+      "Position": {
+        "X": 220,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_pkg_cinemachine",
+      "Title": "Cinemachine 3.1",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_pkg_cinemachine",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "package",
+      "Position": {
+        "X": 440,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_pkg_rigging",
+      "Title": "Animation Rigging (나중)",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_pkg_rigging",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "package",
+      "Position": {
+        "X": 660,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_pkg_shader",
+      "Title": "툰 셰이더 (고를 것)",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_pkg_shader",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "package",
+      "Position": {
+        "X": 880,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_pkg_model",
+      "Title": "캐릭터 형식 (고를 것)",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_pkg_model",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "package",
+      "Position": {
+        "X": 1100,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_pkg_later",
+      "Title": "재생 뒤에",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_pkg_later",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "package",
+      "Position": {
+        "X": 1320,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_rt_assembly",
+      "Title": "어셈블리가 기대는 것",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_rt_assembly",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "runtime",
+      "Position": {
+        "X": 1540,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_rt_vendor",
+      "Title": "들이는 법",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_rt_vendor",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "runtime",
+      "Position": {
+        "X": 1760,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_render_camera",
+      "Title": "카메라 컴포넌트",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_render_camera",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "render",
+      "Position": {
+        "X": 1980,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_render_volume",
+      "Title": "볼륨",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_render_volume",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "render",
+      "Position": {
+        "X": 2200,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_render_aa",
+      "Title": "안티에일리어싱",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_render_aa",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "render",
+      "Position": {
+        "X": 2420,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_anim_import",
+      "Title": "클립 임포트",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_anim_import",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 2640,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_anim_animator",
+      "Title": "Animator 컴포넌트",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_anim_animator",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 2860,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_anim_mesh",
+      "Title": "메시",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_anim_mesh",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 3080,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_proj_folder",
+      "Title": "폴더와 어셈블리",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_proj_folder",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "project",
+      "Position": {
+        "X": 3300,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch00_proj_git",
+      "Title": "Git",
+      "IndexText": "",
+      "DialogueEntryId": "ch00_proj_git",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "project",
+      "Position": {
+        "X": 3520,
+        "Y": 0
+      }
+    }
+  ]
+}

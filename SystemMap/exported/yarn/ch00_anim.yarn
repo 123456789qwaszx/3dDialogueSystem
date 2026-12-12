@@ -1,0 +1,25 @@
+// 장면: 애니메이션 (anim)
+
+// 에피소드: 클립 임포트
+title: ch00_anim_import
+---
+리그: Generic — Avatar는 Create From This Model, 루트는 표준 스켈레톤의 루트(ch02 애니메이션 방식) #line:ln_yx2v5u2a
+루트 모션: Root Transform 셋 모두 Bake Into Pose #line:ln_7rud574k
+루프: Loop Time · Loop Pose — 루프 일치 표시가 초록인지 #line:ln_u75gytdi
+===
+
+// 에피소드: Animator 컴포넌트
+title: ch00_anim_animator
+---
+Controller: 비운다 — PlayableGraph가 직접 구동 #line:ln_pm452xe6
+Culling Mode: Always Animate — 화면 밖(어깨 너머로 잘린 사람)에서 멈추면 같은 화면이 깨진다 #line:ln_4qy4mvkp
+Apply Root Motion: 끈다 #line:ln_8z7yzrg1
+그래프: DirectorUpdateMode.Manual — 디렉터가 Evaluate(dt)를 부른다 #line:ln_xx8rkxm2
+===
+
+// 에피소드: 메시
+title: ch00_anim_mesh
+---
+Update When Offscreen: 켠다 — 화면 가장자리에 걸린 몸이 경계 상자 때문에 사라지지 않게 #line:ln_kv6nbfvr
+블렌드셰이프: 표정 · 입 모양 이름 표를 만든다(얼굴 단계) #line:ln_mjajrwx0
+===

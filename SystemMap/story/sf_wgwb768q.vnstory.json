@@ -8,10 +8,14 @@
       "kind": "dialogue",
       "name": "ch03_sample_story",
       "layout": {
-        "x": 1450,
-        "y": 260,
+        "x": 6473.88,
+        "y": 444.9,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -63,10 +67,13 @@
       "kind": "dialogue",
       "name": "ch03_test_edit",
       "layout": {
-        "x": 1450,
-        "y": 494,
+        "x": 6473.88,
+        "y": 838.9,
         "width": 320,
-        "fitHeight": true
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -102,10 +109,14 @@
       "kind": "dialogue",
       "name": "ch03_test_play",
       "layout": {
-        "x": 1450,
-        "y": 612,
+        "x": 6473.88,
+        "y": 1163.9,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 115,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -149,10 +160,14 @@
       "kind": "dialogue",
       "name": "ch03_later_list",
       "layout": {
-        "x": 1450,
-        "y": 818,
+        "x": 6473.88,
+        "y": 1515.9,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 115,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",

@@ -1,0 +1,10 @@
+// 장면: 대화 UI (ui)
+
+// 에피소드: 대사창
+title: ch02_ui_dialogue
+---
+가져오기: DialoguePresenter(UGUI)를 3D 카메라 위 덮개로 #line:ln_ru02xmw2
+꼴: 판 없는 가운데 이름 · 대사(ch01 대화 UI) #line:ln_yn2xm70i
+단추: UI 숨기기 · 기록 · AUTO · SKIP — 재생에 있는 것과 잇는다 #line:ln_675xikqn
+뺀다: 대사창 초상은 처음엔 쓰지 않는다 #line:ln_59gpevq5
+===

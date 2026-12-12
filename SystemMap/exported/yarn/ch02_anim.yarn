@@ -1,0 +1,86 @@
+// 장면: 애니메이션 방식 (정함 12-13) (anim)
+
+// 에피소드: 구동 (A1)
+title: ch02_anim_drive
+---
+방식: Playables 직접 — 상태는 줄 번호와 줄 안 시간뿐 #line:ln_akpqq2i7
+덮어쓰기: 공들일 줄만 Timeline으로 — 그 줄 동안 Timeline이 배우를 잡는다 #line:ln_psxym737
+쓰지 않는 것: Animator Controller 상태 머신 — 전이의 내부 상태 때문에 줄 시크가 번거롭다 #line:ln_2bzvccqd
+===
+
+// 에피소드: 리그와 표준 스켈레톤 (A2 · A8)
+title: ch02_anim_rig
+---
+형식: Generic — Unity Humanoid 리타깃은 쓰지 않는다 #line:ln_e31398gw
+까닭: 체형 차가 크면 허리에 손 · 팔짱 같은 접촉이 어긋난다 #line:ln_ggqfcag8
+리타깃: 필요하면 Maya(HumanIK)에서 체형 그룹으로 옮기고 다듬어 굽는다 #line:ln_bksikbb0
+표준 스켈레톤: 조인트 이름 · 계층 · 로컬 축을 전 캐릭터가 같게, 뼈 길이만 다르게 #line:ln_nc1z7mxq
+공용 범위: 몸통 · 팔 · 다리 · 손가락 · 머리 · 눈 — 흔들림 본은 캐릭터마다 자유 #line:ln_4da75ibk
+바인드 포즈: T 포즈와 A 포즈 중 하나로 통일(정할 것) #line:ln_0pb3fqun
+원점과 방향: 루트는 발 사이 바닥, 정면 +Z #line:ln_8ff84qac
+단위: Maya는 cm, Unity 임포트에서 m로 · 스케일 키 없음 #line:ln_ce3pyfr1
+===
+
+// 에피소드: 체형 그룹 (A9)
+title: ch02_anim_bodytype
+---
+묶음: 키와 체형으로 3 ~ 4개 — 예: 큰 남 · 큰 여 · 중간 여 · 작은 여(캐스트를 보고 정할 것) #line:ln_chb03wy7
+공유: 같은 그룹 캐릭터끼리 공용 클립을 나눠 쓴다 #line:ln_bdm55wm9
+전용: 캐릭터의 개성이 드러나는 동작만 그 캐릭터 것으로 #line:ln_61wpqqgz
+===
+
+// 에피소드: 모션 고르기 (A10)
+title: ch02_anim_select
+---
+대본: 모션 이름만 쓴다 — 예: act miti pose_hands_hip #line:ln_wvtfp2rm
+첫째: 그 캐릭터 전용 클립 #line:ln_kj8gzf7w
+둘째: 없으면 그 캐릭터의 체형 그룹 클립 #line:ln_29y78i02
+셋째: 그것도 없으면 오류 — 다른 체형 클립으로 대신 틀지 않는다 #line:ln_m13hssqv
+까닭: 캐릭터를 바꾸거나 전용 동작을 더해도 대본은 그대로 #line:ln_nwmy3v29
+===
+
+// 에피소드: 모션 종류 (A3)
+title: ch02_anim_kinds
+---
+포즈: 기본 자세 루프 — 다음 줄까지 남는다 #line:ln_4k7wird4
+전환: 포즈 A에서 B로 한 번 — 끝 프레임이 B 루프의 첫 프레임 #line:ln_ffksrfxj
+몸짓: 지금 포즈 위에 얹는 Additive 한 번 — 제자리로 돌아온다 #line:ln_1rutasm3
+표정: 얼굴 블렌드셰이프 — 남는다 #line:ln_kn0e37mn
+쌓는 차례: 포즈(전환) → 몸짓 → 표정 → 코드로 시선 → 흔들림 #line:ln_kmavf0e6
+===
+
+// 에피소드: 시간 · 시크 · 블렌딩 (A4 · A5 · A6)
+title: ch02_anim_time
+---
+프레임: 30fps — runtime 대본의 Nfr과 같다 #line:ln_usd6wgjz
+시크: 도착한 줄의 0초부터 · 블렌드 끔 · 포즈 루프 위상 0 #line:ln_ajj3nmis
+줄 사이: 컷이 있으면 블렌딩 없음, 없으면 0.2초 안팎 #line:ln_pgkzscjw
+압축: 처음엔 Off — 클립이 쌓이면 오차 허용값을 정해 줄인다 #line:ln_3k6c8qdq
+===
+
+// 에피소드: 흔들림 본 (A7)
+title: ch02_anim_secondary
+---
+대상: 머리카락 · 치마 · 날개 #line:ln_kzusdakm
+방식: 키를 넣지 않고 물리로 #line:ln_miehfcy8
+M1: 끈다 — 켤 때 시크 · 컷 리셋 규칙을 같이 정한다 #line:ln_dbzwh90e
+===
+
+// 에피소드: Maya 내보내기
+title: ch02_anim_export
+---
+캐릭터 FBX: 메시 + 스켈레톤 + 블렌드셰이프, 캐릭터마다 하나 #line:ln_b7rciimk
+애니메이션 FBX: 스켈레톤 + 구운 키, 클립 하나에 파일 하나 #line:ln_wdkmrmpu
+블렌드셰이프: 전 캐릭터가 같은 이름 집합 #line:ln_v8hhq3us
+클립 이름: pose_ · trans_ · gest_ 머리말로 종류를 드러낸다 #line:ln_895ih8sd
+포즈 루프: 첫 프레임과 끝 프레임이 같다 #line:ln_46fcrgu8
+몸짓: 기준 포즈를 정하고 그 차이만 — 임포트에서 기준 프레임을 지정 #line:ln_rvyf09jh
+===
+
+// 에피소드: M1 최소 클립
+title: ch02_anim_m1
+---
+범위: 체형 그룹 하나 · 캐릭터 둘 #line:ln_zz3r5641
+클립: pose_stand_loop · pose_talk_loop · trans_stand_to_hands_hip · pose_hands_hip_loop · gest_nod_add #line:ln_ipd2iyj9
+다음: 두 번째 체형을 넣으며 고르기 규칙(A10)을 확인 #line:ln_g4qg6fya
+===

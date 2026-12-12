@@ -1,0 +1,18 @@
+// 장면: 지금 프로젝트 (now)
+
+// 에피소드: 이미 된 것 (파일로 확인)
+title: ch00_now_done
+---
+Unity: 6000.3.16f1 — ked-presentation-runtime과 같은 판 #line:ln_k1mstb1z
+렌더: URP 17.3 · Forward+ · HDR 켬 · 깊이 텍스처 켬(피사계 심도에 쓴다) #line:ln_ti80rfgy
+패키지: Timeline 1.8.12 · Test Framework 1.6.0 · uGUI 2.0(TextMeshPro 포함) · Input System 1.19 #line:ln_jfcicjka
+색 공간: Linear #line:ln_e9r3cz8d
+직렬화: Force Text #line:ln_6fr2eujp
+===
+
+// 에피소드: 바꿀 것
+title: ch00_now_fix
+---
+입력: Active Input Handling이 Input System만 — runtime의 진행 입력(AdvanceInputBindings)은 옛 Input.GetKey를 쓴다 → Both로(runtime과 같게) #line:ln_9giy78kv
+플레이 모드: Enter Play Mode 옵션이 켜져 있다 — 도메인 리로드를 끄는 값이면 static 상태를 매번 비운다(확인할 것) #line:ln_2zd1tz8b
+===

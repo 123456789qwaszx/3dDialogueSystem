@@ -8,10 +8,14 @@
       "kind": "dialogue",
       "name": "ch00_now_done",
       "layout": {
-        "x": -350,
-        "y": 260,
+        "x": 812.26,
+        "y": 788.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 220,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -79,10 +83,14 @@
       "kind": "dialogue",
       "name": "ch00_now_fix",
       "layout": {
-        "x": -350,
-        "y": 490,
+        "x": 812.26,
+        "y": 1245.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 199,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -126,10 +134,14 @@
       "kind": "dialogue",
       "name": "ch00_pkg_cinemachine",
       "layout": {
-        "x": -350,
-        "y": 696,
+        "x": 1427.26,
+        "y": 1681.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 178,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -181,10 +193,14 @@
       "kind": "dialogue",
       "name": "ch00_pkg_rigging",
       "layout": {
-        "x": -350,
-        "y": 870,
+        "x": 812.26,
+        "y": 2096.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 115,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -228,10 +244,14 @@
       "kind": "dialogue",
       "name": "ch00_pkg_shader",
       "layout": {
-        "x": -350,
-        "y": 1016,
+        "x": 1222.26,
+        "y": 2096.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 178,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -283,10 +303,14 @@
       "kind": "dialogue",
       "name": "ch00_pkg_model",
       "layout": {
-        "x": -350,
-        "y": 1190,
+        "x": 1632.26,
+        "y": 2096.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 115,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -307,11 +331,11 @@
             "entries": {
               "ln_rhmca092": {
                 "speaker": "VRM",
-                "text": "UniVRM(UPM Git URL 또는 unitypackage) — 표정 · 시선 · MToon이 함께 온다"
+                "text": "UniVRM — 모델마다 뼈 구조가 달라 표준 스켈레톤 규칙에 맞을 때만 쓴다"
               },
               "ln_wd7pgxen": {
                 "speaker": "FBX",
-                "text": "Mixamo 등 — Humanoid로 임포트"
+                "text": "Maya에서 표준 스켈레톤으로 만든다 — Generic으로 임포트(ch02 애니메이션 방식)"
               }
             }
           }
@@ -330,10 +354,13 @@
       "kind": "dialogue",
       "name": "ch00_pkg_later",
       "layout": {
-        "x": -350,
-        "y": 1336,
+        "x": 2042.26,
+        "y": 2096.3,
         "width": 320,
-        "fitHeight": true
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -369,10 +396,14 @@
       "kind": "dialogue",
       "name": "ch00_rt_assembly",
       "layout": {
-        "x": -350,
-        "y": 1514,
+        "x": 812.26,
+        "y": 2511.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -397,7 +428,7 @@
             "entries": {
               "ln_7twqu7yz": {
                 "speaker": "Core · 실행기 · 진행",
-                "text": "참조 없음 — 순수 C#"
+                "text": "참조 없음 — 엔진 참조 없는 순수 코드"
               },
               "ln_snq400vk": {
                 "speaker": "Playback",
@@ -424,10 +455,13 @@
       "kind": "dialogue",
       "name": "ch00_rt_vendor",
       "layout": {
-        "x": -350,
-        "y": 1688,
+        "x": 812.26,
+        "y": 2905.3,
         "width": 320,
-        "fitHeight": true
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -463,10 +497,14 @@
       "kind": "dialogue",
       "name": "ch00_render_camera",
       "layout": {
-        "x": -350,
-        "y": 1866,
+        "x": 1017.26,
+        "y": 3230.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 136,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -518,10 +556,14 @@
       "kind": "dialogue",
       "name": "ch00_render_volume",
       "layout": {
-        "x": -350,
-        "y": 2040,
+        "x": 812.26,
+        "y": 3603.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 94,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -565,10 +607,13 @@
       "kind": "dialogue",
       "name": "ch00_render_aa",
       "layout": {
-        "x": -350,
-        "y": 2186,
+        "x": 1222.26,
+        "y": 3603.3,
         "width": 320,
-        "fitHeight": true
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -604,10 +649,14 @@
       "kind": "dialogue",
       "name": "ch00_anim_import",
       "layout": {
-        "x": -350,
-        "y": 2364,
+        "x": 1017.26,
+        "y": 3934.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 136,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -632,7 +681,7 @@
             "entries": {
               "ln_yx2v5u2a": {
                 "speaker": "리그",
-                "text": "Humanoid"
+                "text": "Generic — Avatar는 Create From This Model, 루트는 표준 스켈레톤의 루트(ch02 애니메이션 방식)"
               },
               "ln_7rud574k": {
                 "speaker": "루트 모션",
@@ -659,10 +708,14 @@
       "kind": "dialogue",
       "name": "ch00_anim_animator",
       "layout": {
-        "x": -350,
-        "y": 2538,
+        "x": 812.26,
+        "y": 4307.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 199,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -722,10 +775,14 @@
       "kind": "dialogue",
       "name": "ch00_anim_mesh",
       "layout": {
-        "x": -350,
-        "y": 2740,
+        "x": 1222.26,
+        "y": 4307.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 136,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -769,10 +826,14 @@
       "kind": "dialogue",
       "name": "ch00_proj_folder",
       "layout": {
-        "x": -350,
-        "y": 2946,
+        "x": 812.26,
+        "y": 4743.3,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 136,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -816,10 +877,13 @@
       "kind": "dialogue",
       "name": "ch00_proj_git",
       "layout": {
-        "x": -350,
-        "y": 3092,
+        "x": 812.26,
+        "y": 5116.3,
         "width": 320,
-        "fitHeight": true
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",

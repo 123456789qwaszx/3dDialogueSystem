@@ -1,52 +1,292 @@
 {
   "ChapterId": "ch02",
-  "DisplayName": "새 챕터",
-  "StartEpisodeId": "ch02_scene01_new01",
+  "DisplayName": "재생 — 3D로 대본을 튼다",
+  "StartEpisodeId": "ch02_reuse_runtime",
   "Stats": [],
   "Nodes": [
     {
-      "EpisodeId": "ch02_scene01_new01",
-      "Title": "새 에피소드",
+      "EpisodeId": "ch02_reuse_runtime",
+      "Title": "ked-presentation-runtime에서",
       "IndexText": "",
-      "DialogueEntryId": "ch02_scene01_new01",
+      "DialogueEntryId": "ch02_reuse_runtime",
       "VisibleConditions": [],
       "UnlockConditions": [],
       "NextOptions": [],
       "EventKey": "",
-      "SceneId": "scene01",
+      "SceneId": "reuse",
       "Position": {
         "X": 0,
         "Y": 0
       }
     },
     {
-      "EpisodeId": "ch02_scene01_new02",
-      "Title": "새 에피소드",
+      "EpisodeId": "ch02_seam_stage",
+      "Title": "무대 계약",
       "IndexText": "",
-      "DialogueEntryId": "ch02_scene01_new02",
+      "DialogueEntryId": "ch02_seam_stage",
       "VisibleConditions": [],
       "UnlockConditions": [],
       "NextOptions": [],
       "EventKey": "",
-      "SceneId": "scene01",
+      "SceneId": "seam",
       "Position": {
         "X": 220,
-        "Y": 72.25
+        "Y": 0
       }
     },
     {
-      "EpisodeId": "ch02_scene02_new01",
-      "Title": "새 에피소드",
+      "EpisodeId": "ch02_seam_bridge",
+      "Title": "커맨드 표",
       "IndexText": "",
-      "DialogueEntryId": "ch02_scene02_new01",
+      "DialogueEntryId": "ch02_seam_bridge",
       "VisibleConditions": [],
       "UnlockConditions": [],
       "NextOptions": [],
       "EventKey": "",
-      "SceneId": "scene02",
+      "SceneId": "seam",
       "Position": {
         "X": 440,
-        "Y": 132.18
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_stage_set",
+      "Title": "세트와 마크",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_stage_set",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 660,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_stage_actor",
+      "Title": "배우",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_stage_actor",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 880,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_stage_camera",
+      "Title": "카메라",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_stage_camera",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 1100,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_stage_screen",
+      "Title": "화면과 소리",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_stage_screen",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 1320,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_command_vocab",
+      "Title": "어휘와 명세 표",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_command_vocab",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "command",
+      "Position": {
+        "X": 1540,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seek_compress",
+      "Title": "압축 실행",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seek_compress",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seek",
+      "Position": {
+        "X": 1760,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_ui_dialogue",
+      "Title": "대사창",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_ui_dialogue",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "ui",
+      "Position": {
+        "X": 1980,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_anim_drive",
+      "Title": "구동 (A1)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_anim_drive",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 2200,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_anim_rig",
+      "Title": "리그와 표준 스켈레톤 (A2 · A8)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_anim_rig",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 2420,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_anim_bodytype",
+      "Title": "체형 그룹 (A9)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_anim_bodytype",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 2640,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_anim_select",
+      "Title": "모션 고르기 (A10)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_anim_select",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 2860,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_anim_kinds",
+      "Title": "모션 종류 (A3)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_anim_kinds",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 3080,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_anim_time",
+      "Title": "시간 · 시크 · 블렌딩 (A4 · A5 · A6)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_anim_time",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 3300,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_anim_secondary",
+      "Title": "흔들림 본 (A7)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_anim_secondary",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 3520,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_anim_export",
+      "Title": "Maya 내보내기",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_anim_export",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 3740,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_anim_m1",
+      "Title": "M1 최소 클립",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_anim_m1",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "anim",
+      "Position": {
+        "X": 3960,
+        "Y": 0
       }
     }
   ]

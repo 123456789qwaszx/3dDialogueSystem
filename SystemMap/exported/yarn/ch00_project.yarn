@@ -1,0 +1,14 @@
+// 장면: 폴더 · 저장소 (project)
+
+// 에피소드: 폴더와 어셈블리
+title: ch00_proj_folder
+---
+폴더: Assets/_Project — Runtime · Editor · Tests/PlayMode · Samples #line:ln_669xne97
+어셈블리: Stage3D.Runtime · Stage3D.Editor(에디터만) · Stage3D.Tests.PlayMode #line:ln_0f258kvv
+===
+
+// 에피소드: Git
+title: ch00_proj_git
+---
+LFS: FBX · 텍스처 · 음성을 LFS로 — .gitattributes 확인 #line:ln_1u07vjew
+===

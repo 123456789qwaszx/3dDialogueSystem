@@ -1,0 +1,16 @@
+// 장면: 재생과 무대의 이음매 (seam)
+
+// 에피소드: 무대 계약
+title: ch02_seam_stage
+---
+지금: ScenePresentation이 2D 시스템을 직접 받는다 — 샷 응답 · 화면 효과 · 무대 리그 · 어둡게 · 무대 틀 · PresentationStage #line:ln_2a9girct
+할 일: 무대 계약 하나로 묶는다 — 장면 열기 · 다시 달리기 전 중립 · 정지 정리 #line:ln_arpnup55
+정할 것: 원본(runtime)에서 끊나, 이 프로젝트에서만 고치나 #line:ln_uaryrcvi
+===
+
+// 에피소드: 커맨드 표
+title: ch02_seam_bridge
+---
+지금: CommandBridge 표에 재생 명령(box_* · surface_*)과 무대 명령이 섞여 있다 #line:ln_egr7jtzf
+할 일: 재생 명령 표와 무대 명령 표를 가르고, 무대 표는 무대가 꽂는다 #line:ln_5wdgp3gs
+===

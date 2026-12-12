@@ -318,6 +318,69 @@
           "y": 0,
           "title": "대사창",
           "sceneId": "ui"
+        },
+        {
+          "episodeId": "ch02_anim_drive",
+          "x": 2200,
+          "y": 0,
+          "title": "구동 (A1)",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch02_anim_rig",
+          "x": 2420,
+          "y": 0,
+          "title": "리그와 표준 스켈레톤 (A2 · A8)",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch02_anim_bodytype",
+          "x": 2640,
+          "y": 0,
+          "title": "체형 그룹 (A9)",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch02_anim_select",
+          "x": 2860,
+          "y": 0,
+          "title": "모션 고르기 (A10)",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch02_anim_kinds",
+          "x": 3080,
+          "y": 0,
+          "title": "모션 종류 (A3)",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch02_anim_time",
+          "x": 3300,
+          "y": 0,
+          "title": "시간 · 시크 · 블렌딩 (A4 · A5 · A6)",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch02_anim_secondary",
+          "x": 3520,
+          "y": 0,
+          "title": "흔들림 본 (A7)",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch02_anim_export",
+          "x": 3740,
+          "y": 0,
+          "title": "Maya 내보내기",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch02_anim_m1",
+          "x": 3960,
+          "y": 0,
+          "title": "M1 최소 클립",
+          "sceneId": "anim"
         }
       ],
       "sceneNotes": [
@@ -344,6 +407,10 @@
         {
           "sceneId": "ui",
           "name": "대화 UI"
+        },
+        {
+          "sceneId": "anim",
+          "name": "애니메이션 방식 (정함 12-13)"
         }
       ]
     },

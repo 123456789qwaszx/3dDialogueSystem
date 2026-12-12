@@ -1,0 +1,12 @@
+// 장면: 되감기 · 스킵 (seek)
+
+// 에피소드: 압축 실행
+title: ch02_seek_compress
+---
+방식: 되감기는 단위의 루트부터 압축 실행으로 다시 달린다(PrepareReplay → 표적 줄까지 시크) #line:ln_yqn2jxh9
+카메라: 끝 값으로 바로 #line:ln_5dm9bpkz
+이동: 끝 마크에 바로 #line:ln_yatt52t5
+연기: 시작 클립을 건너뛰고 루프의 정한 위상에 #line:ln_tpm726uw
+블렌드: 시크 중에는 끈다 #line:ln_dusj3xuc
+중립: 다시 달리기 전에 무엇을 비우나 정한다 #line:ln_r6wjm6f3
+===

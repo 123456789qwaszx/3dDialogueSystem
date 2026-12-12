@@ -8,10 +8,14 @@
       "kind": "dialogue",
       "name": "ch01_shot_two",
       "layout": {
-        "x": 250,
-        "y": 260,
+        "x": 3593.29,
+        "y": 691.44,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -63,10 +67,14 @@
       "kind": "dialogue",
       "name": "ch01_shot_ots",
       "layout": {
-        "x": 250,
-        "y": 434,
+        "x": 3388.29,
+        "y": 1085.44,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -118,10 +126,14 @@
       "kind": "dialogue",
       "name": "ch01_shot_cut",
       "layout": {
-        "x": 250,
-        "y": 608,
+        "x": 3798.29,
+        "y": 1085.44,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 94,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -165,10 +177,14 @@
       "kind": "dialogue",
       "name": "ch01_ui_text",
       "layout": {
-        "x": 250,
-        "y": 814,
+        "x": 3388.29,
+        "y": 1479.44,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 136,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -228,10 +244,14 @@
       "kind": "dialogue",
       "name": "ch01_ui_buttons",
       "layout": {
-        "x": 250,
-        "y": 1016,
+        "x": 3388.29,
+        "y": 1852.44,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 94,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -275,10 +295,14 @@
       "kind": "dialogue",
       "name": "ch01_actor_body",
       "layout": {
-        "x": 250,
-        "y": 1222,
+        "x": 3388.29,
+        "y": 2183.44,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 115,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -330,10 +354,14 @@
       "kind": "dialogue",
       "name": "ch01_actor_set",
       "layout": {
-        "x": 250,
-        "y": 1396,
+        "x": 3388.29,
+        "y": 2535.44,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 94,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
