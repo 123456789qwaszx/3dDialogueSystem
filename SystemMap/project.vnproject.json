@@ -47,7 +47,7 @@
           "episodeId": "ch00_pkg_cinemachine",
           "x": 440,
           "y": 0,
-          "title": "Cinemachine 3.1",
+          "title": "Cinemachine 3.1 (M1에서는 쓰지 않음)",
           "sceneId": "package"
         },
         {
@@ -381,6 +381,55 @@
           "y": 0,
           "title": "M1 최소 클립",
           "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch02_cam_stage",
+          "x": 4180,
+          "y": 0,
+          "title": "스테이지 프리팹 (C1)",
+          "sceneId": "camera"
+        },
+        {
+          "episodeId": "ch02_cam_names",
+          "x": 4400,
+          "y": 0,
+          "title": "카메라 자리 이름",
+          "sceneId": "camera"
+        },
+        {
+          "episodeId": "ch02_cam_values",
+          "x": 4620,
+          "y": 0,
+          "title": "값과 단위 (C2 · C3 · C4)",
+          "sceneId": "camera"
+        },
+        {
+          "episodeId": "ch02_cam_transition",
+          "x": 4840,
+          "y": 0,
+          "title": "전환 (C5)",
+          "sceneId": "camera"
+        },
+        {
+          "episodeId": "ch02_cam_seek",
+          "x": 5060,
+          "y": 0,
+          "title": "시크 · 결정성 (C6)",
+          "sceneId": "camera"
+        },
+        {
+          "episodeId": "ch02_cam_aspect",
+          "x": 5280,
+          "y": 0,
+          "title": "화면비 (C7)",
+          "sceneId": "camera"
+        },
+        {
+          "episodeId": "ch02_cam_drive",
+          "x": 5500,
+          "y": 0,
+          "title": "구동 · 나중 (C8 · C9)",
+          "sceneId": "camera"
         }
       ],
       "sceneNotes": [
@@ -411,6 +460,10 @@
         {
           "sceneId": "anim",
           "name": "애니메이션 방식 (정함 12-13)"
+        },
+        {
+          "sceneId": "camera",
+          "name": "카메라 (정함 12-13)"
         }
       ]
     },

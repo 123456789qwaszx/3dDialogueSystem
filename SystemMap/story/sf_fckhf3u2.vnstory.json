@@ -166,7 +166,7 @@
             "entries": {
               "ln_ua758u02": {
                 "speaker": "쓰는 곳",
-                "text": "카메라 — 적힌 값을 CinemachineCamera 하나에 넣고, Brain의 기본 블렌드는 Cut"
+                "text": "M1에서는 쓰지 않는다 — 카메라는 StageCamera가 직접(카메라 장면 C8). 노이즈 · 임펄스가 필요할 때 다시 본다"
               },
               "ln_ujagcgx6": {
                 "speaker": "주의",
@@ -537,7 +537,7 @@
               },
               "ln_597cfig7": {
                 "speaker": "해상도",
-                "text": "기준 화면비를 정한다(확인할 것)"
+                "text": "16:9 기준 · Gate Fit 세로(카메라 장면 C7)"
               }
             }
           }

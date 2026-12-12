@@ -1,9 +1,9 @@
 // 장면: 더할 패키지 (package)
 
-// 에피소드: Cinemachine 3.1
+// 에피소드: Cinemachine 3.1 (M1에서는 쓰지 않음)
 title: ch00_pkg_cinemachine
 ---
-쓰는 곳: 카메라 — 적힌 값을 CinemachineCamera 하나에 넣고, Brain의 기본 블렌드는 Cut #line:ln_ua758u02
+쓰는 곳: M1에서는 쓰지 않는다 — 카메라는 StageCamera가 직접(카메라 장면 C8). 노이즈 · 임펄스가 필요할 때 다시 본다 #line:ln_ua758u02
 주의: Unity 6.3의 패키지 관리자가 2.10을 먼저 보일 수 있다 — 3.1.x를 골라 넣는다 #line:ln_ujagcgx6
 이름공간: Unity.Cinemachine — 2.x의 Cinemachine과 다르다 #line:ln_3cn8m2je
 ===

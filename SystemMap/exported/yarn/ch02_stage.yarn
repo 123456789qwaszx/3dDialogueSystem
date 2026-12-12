@@ -4,7 +4,7 @@
 title: ch02_stage_set
 ---
 세트: 장면마다 씬 또는 프리팹 하나 #line:ln_8we3a8zj
-마크: 이름 붙은 자리(Transform) — 대본은 마크 이름만 쓴다 #line:ln_uwgwbacp
+마크: 스테이지 프리팹 안의 이름 붙은 자리 — 대본은 마크 이름만 쓴다(카메라 장면 C1) #line:ln_uwgwbacp
 ===
 
 // 에피소드: 배우
@@ -19,8 +19,8 @@ title: ch02_stage_actor
 // 에피소드: 카메라
 title: ch02_stage_camera
 ---
-값: 마크 기준의 적힌 값(위치 · 회전 · 렌즈) — 무대를 읽지 않는다 #line:ln_jpagjvpt
-의도: 「어깨 너머」 같은 것은 툴의 보조 버튼이 계산해 적는다(place와 같은 결정) #line:ln_2z2jbghj
+값: 스테이지 프리팹의 카메라 자리 — 대본에는 이름과 선택적 조정값(카메라 장면) #line:ln_jpagjvpt
+의도: 「어깨 너머」 같은 의도는 툴의 자동 채우기 · 보조 버튼이 카메라 자리를 고르거나 만든다 #line:ln_2z2jbghj
 전환: 컷 · 블렌드 #line:ln_hyih2gch
 심도: 초점 거리를 적힌 값으로 #line:ln_j7r9qyb9
 ===

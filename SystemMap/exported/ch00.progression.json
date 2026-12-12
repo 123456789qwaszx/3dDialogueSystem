@@ -36,7 +36,7 @@
     },
     {
       "EpisodeId": "ch00_pkg_cinemachine",
-      "Title": "Cinemachine 3.1",
+      "Title": "Cinemachine 3.1 (M1에서는 쓰지 않음)",
       "IndexText": "",
       "DialogueEntryId": "ch00_pkg_cinemachine",
       "VisibleConditions": [],

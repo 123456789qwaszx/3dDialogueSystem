@@ -1,0 +1,63 @@
+// 장면: 카메라 (정함 12-13) (camera)
+
+// 에피소드: 스테이지 프리팹 (C1)
+title: ch02_cam_stage
+---
+묶음: 배우 자리(마크)와 카메라 자리를 프리팹 하나에 — 세트 안에 놓고 옮기고 돌린다 #line:ln_zjkjq30i
+기준: 카메라 값은 스테이지 기준 — 세트 원점도 배우도 아니다 #line:ln_6x652wn4
+대본: 카메라 자리 이름만, 필요하면 조정값(옆으로 조금 · 렌즈만 바꾸기) #line:ln_t7abj1p3
+까닭: 무대를 읽지 않는다 — 배우가 어디 있든 카메라 값은 그대로 #line:ln_6igmzphm
+사례: Dragon Age의 스테이지 · Mass Effect의 BioStage와 같은 방식 #line:ln_gutzpuk4
+===
+
+// 에피소드: 카메라 자리 이름
+title: ch02_cam_names
+---
+크기별: 배우 자리마다 close · default · wide — 예: miti.close #line:ln_kc6fjhaw
+관계: two_shot · ots_miti처럼 두 사람을 묶는 것 #line:ln_t9xppq84
+수: 대화 장면 하나에 대여섯 개면 대개 충분 #line:ln_974fu09w
+===
+
+// 에피소드: 값과 단위 (C2 · C3 · C4)
+title: ch02_cam_values
+---
+위치: m, 스테이지 기준 #line:ln_x3vt1f9i
+회전: 도 — 회전으로 저장, 조준점 편집은 툴이 돕는다 #line:ln_bygm031e
+렌즈: Physical Camera · Focal Length mm · Sensor 36×24 프로젝트 고정 #line:ln_svih8cy8
+초점: Focus Distance m · Aperture f값 — 카메라 자리에 두고 줄에서 덮어쓸 수 있다 #line:ln_3r6a17fv
+롤: 도 — 기울인 앵글이 필요할 때 #line:ln_q4gadavn
+===
+
+// 에피소드: 전환 (C5)
+title: ch02_cam_transition
+---
+컷: 기본 — 줄이 바뀌면 다음 카메라 자리로 바로 #line:ln_kchts6f3
+블렌드: 길이(프레임) + 이징(Core/Ease 이름) — 위치는 직선, 회전은 구면 보간, 렌즈 · 초점도 함께 #line:ln_cqwxyiut
+줄 안 이동: 말 도중 앵커에서 A 자리 → B 자리, 프레임 + 이징 #line:ln_4q8vn3zp
+꼴: at start cam ots_miti · at start cam two_shot blend 20fr inout · at a cam_move miti.close 45fr out #line:ln_0565bns5
+===
+
+// 에피소드: 시크 · 결정성 (C6)
+title: ch02_cam_seek
+---
+상태: 줄과 줄 안 시간만으로 계산 #line:ln_mje0uzvg
+블렌드 출발점: 앞 줄의 끝 카메라 값 — 화면에 있던 중간값이 아니다 #line:ln_zsjetjaw
+넘기기: 블렌드 도중에 넘기면 끝 값으로 마무리(2D의 줄 도착 마무리와 같다) #line:ln_1jd6tt2j
+시크: 블렌드를 끄고 그 줄의 0초 값 #line:ln_qj10a6p8
+===
+
+// 에피소드: 화면비 (C7)
+title: ch02_cam_aspect
+---
+기준: 16:9 · 안전 영역을 정한다 #line:ln_hey6wf0y
+Gate Fit: 세로 화각 유지 — 넓은 화면에서는 옆이 더 보이고 얼굴은 잘리지 않는다 #line:ln_f53bgv4d
+===
+
+// 에피소드: 구동 · 나중 (C8 · C9)
+title: ch02_cam_drive
+---
+구동: 일반 Camera를 StageCamera가 직접 — M1에서 Cinemachine은 쓰지 않는다 #line:ln_2brkjmgh
+노이즈: 나중 — 줄 번호 시드 #line:ln_6q6rvgb8
+자동 채우기: 나중 툴 — 화자 → 그 자리의 default 같은 규칙으로 채우고 사람이 고친다 #line:ln_zbt4uhmi
+우선순위: Timeline 덮어쓰기 → 대본의 카메라 자리 → 자동 대비책 #line:ln_u1p0r6gz
+===

@@ -225,7 +225,7 @@
               },
               "ln_uwgwbacp": {
                 "speaker": "마크",
-                "text": "이름 붙은 자리(Transform) — 대본은 마크 이름만 쓴다"
+                "text": "스테이지 프리팹 안의 이름 붙은 자리 — 대본은 마크 이름만 쓴다(카메라 장면 C1)"
               }
             }
           }
@@ -347,11 +347,11 @@
             "entries": {
               "ln_jpagjvpt": {
                 "speaker": "값",
-                "text": "마크 기준의 적힌 값(위치 · 회전 · 렌즈) — 무대를 읽지 않는다"
+                "text": "스테이지 프리팹의 카메라 자리 — 대본에는 이름과 선택적 조정값(카메라 장면)"
               },
               "ln_2z2jbghj": {
                 "speaker": "의도",
-                "text": "「어깨 너머」 같은 것은 툴의 보조 버튼이 계산해 적는다(place와 같은 결정)"
+                "text": "「어깨 너머」 같은 의도는 툴의 자동 채우기 · 보조 버튼이 카메라 자리를 고르거나 만든다"
               },
               "ln_hyih2gch": {
                 "speaker": "전환",
@@ -1224,6 +1224,439 @@
         ]
       },
       "episodeMark": "ch02_anim_m1",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_0vnx8mje",
+      "kind": "dialogue",
+      "name": "ch02_cam_stage",
+      "layout": {
+        "x": 5267.59,
+        "y": 6344.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_zjkjq30i",
+            "revision": 1
+          },
+          {
+            "id": "ln_6x652wn4",
+            "revision": 1
+          },
+          {
+            "id": "ln_t7abj1p3",
+            "revision": 1
+          },
+          {
+            "id": "ln_6igmzphm",
+            "revision": 1
+          },
+          {
+            "id": "ln_gutzpuk4",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_zjkjq30i": {
+                "speaker": "묶음",
+                "text": "배우 자리(마크)와 카메라 자리를 프리팹 하나에 — 세트 안에 놓고 옮기고 돌린다"
+              },
+              "ln_6x652wn4": {
+                "speaker": "기준",
+                "text": "카메라 값은 스테이지 기준 — 세트 원점도 배우도 아니다"
+              },
+              "ln_t7abj1p3": {
+                "speaker": "대본",
+                "text": "카메라 자리 이름만, 필요하면 조정값(옆으로 조금 · 렌즈만 바꾸기)"
+              },
+              "ln_6igmzphm": {
+                "speaker": "까닭",
+                "text": "무대를 읽지 않는다 — 배우가 어디 있든 카메라 값은 그대로"
+              },
+              "ln_gutzpuk4": {
+                "speaker": "사례",
+                "text": "Dragon Age의 스테이지 · Mass Effect의 BioStage와 같은 방식"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_cam_stage",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_uz0crr36",
+      "kind": "dialogue",
+      "name": "ch02_cam_names",
+      "layout": {
+        "x": 5267.59,
+        "y": 6614.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_kc6fjhaw",
+            "revision": 1
+          },
+          {
+            "id": "ln_t9xppq84",
+            "revision": 1
+          },
+          {
+            "id": "ln_974fu09w",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_kc6fjhaw": {
+                "speaker": "크기별",
+                "text": "배우 자리마다 close · default · wide — 예: miti.close"
+              },
+              "ln_t9xppq84": {
+                "speaker": "관계",
+                "text": "two_shot · ots_miti처럼 두 사람을 묶는 것"
+              },
+              "ln_974fu09w": {
+                "speaker": "수",
+                "text": "대화 장면 하나에 대여섯 개면 대개 충분"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_cam_names",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_5i3tnn18",
+      "kind": "dialogue",
+      "name": "ch02_cam_values",
+      "layout": {
+        "x": 5267.59,
+        "y": 6828.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_x3vt1f9i",
+            "revision": 1
+          },
+          {
+            "id": "ln_bygm031e",
+            "revision": 1
+          },
+          {
+            "id": "ln_svih8cy8",
+            "revision": 1
+          },
+          {
+            "id": "ln_3r6a17fv",
+            "revision": 1
+          },
+          {
+            "id": "ln_q4gadavn",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_x3vt1f9i": {
+                "speaker": "위치",
+                "text": "m, 스테이지 기준"
+              },
+              "ln_bygm031e": {
+                "speaker": "회전",
+                "text": "도 — 회전으로 저장, 조준점 편집은 툴이 돕는다"
+              },
+              "ln_svih8cy8": {
+                "speaker": "렌즈",
+                "text": "Physical Camera · Focal Length mm · Sensor 36×24 프로젝트 고정"
+              },
+              "ln_3r6a17fv": {
+                "speaker": "초점",
+                "text": "Focus Distance m · Aperture f값 — 카메라 자리에 두고 줄에서 덮어쓸 수 있다"
+              },
+              "ln_q4gadavn": {
+                "speaker": "롤",
+                "text": "도 — 기울인 앵글이 필요할 때"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_cam_values",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_sbm5y7bm",
+      "kind": "dialogue",
+      "name": "ch02_cam_transition",
+      "layout": {
+        "x": 5267.59,
+        "y": 7098.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_kchts6f3",
+            "revision": 1
+          },
+          {
+            "id": "ln_cqwxyiut",
+            "revision": 1
+          },
+          {
+            "id": "ln_4q8vn3zp",
+            "revision": 1
+          },
+          {
+            "id": "ln_0565bns5",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_kchts6f3": {
+                "speaker": "컷",
+                "text": "기본 — 줄이 바뀌면 다음 카메라 자리로 바로"
+              },
+              "ln_cqwxyiut": {
+                "speaker": "블렌드",
+                "text": "길이(프레임) + 이징(Core/Ease 이름) — 위치는 직선, 회전은 구면 보간, 렌즈 · 초점도 함께"
+              },
+              "ln_4q8vn3zp": {
+                "speaker": "줄 안 이동",
+                "text": "말 도중 앵커에서 A 자리 → B 자리, 프레임 + 이징"
+              },
+              "ln_0565bns5": {
+                "speaker": "꼴",
+                "text": "at start cam ots_miti · at start cam two_shot blend 20fr inout · at a cam_move miti.close 45fr out"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_cam_transition",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_akpyk9i9",
+      "kind": "dialogue",
+      "name": "ch02_cam_seek",
+      "layout": {
+        "x": 5267.59,
+        "y": 7340.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_mje0uzvg",
+            "revision": 1
+          },
+          {
+            "id": "ln_zsjetjaw",
+            "revision": 1
+          },
+          {
+            "id": "ln_1jd6tt2j",
+            "revision": 1
+          },
+          {
+            "id": "ln_qj10a6p8",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_mje0uzvg": {
+                "speaker": "상태",
+                "text": "줄과 줄 안 시간만으로 계산"
+              },
+              "ln_zsjetjaw": {
+                "speaker": "블렌드 출발점",
+                "text": "앞 줄의 끝 카메라 값 — 화면에 있던 중간값이 아니다"
+              },
+              "ln_1jd6tt2j": {
+                "speaker": "넘기기",
+                "text": "블렌드 도중에 넘기면 끝 값으로 마무리(2D의 줄 도착 마무리와 같다)"
+              },
+              "ln_qj10a6p8": {
+                "speaker": "시크",
+                "text": "블렌드를 끄고 그 줄의 0초 값"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_cam_seek",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_wcsvk1d8",
+      "kind": "dialogue",
+      "name": "ch02_cam_aspect",
+      "layout": {
+        "x": 5267.59,
+        "y": 7582.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_hey6wf0y",
+            "revision": 1
+          },
+          {
+            "id": "ln_f53bgv4d",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_hey6wf0y": {
+                "speaker": "기준",
+                "text": "16:9 · 안전 영역을 정한다"
+              },
+              "ln_f53bgv4d": {
+                "speaker": "Gate Fit",
+                "text": "세로 화각 유지 — 넓은 화면에서는 옆이 더 보이고 얼굴은 잘리지 않는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_cam_aspect",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ui0wg5bk",
+      "kind": "dialogue",
+      "name": "ch02_cam_drive",
+      "layout": {
+        "x": 5267.59,
+        "y": 7768.6900000000005,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_2brkjmgh",
+            "revision": 1
+          },
+          {
+            "id": "ln_6q6rvgb8",
+            "revision": 1
+          },
+          {
+            "id": "ln_zbt4uhmi",
+            "revision": 1
+          },
+          {
+            "id": "ln_u1p0r6gz",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_2brkjmgh": {
+                "speaker": "구동",
+                "text": "일반 Camera를 StageCamera가 직접 — M1에서 Cinemachine은 쓰지 않는다"
+              },
+              "ln_6q6rvgb8": {
+                "speaker": "노이즈",
+                "text": "나중 — 줄 번호 시드"
+              },
+              "ln_zbt4uhmi": {
+                "speaker": "자동 채우기",
+                "text": "나중 툴 — 화자 → 그 자리의 default 같은 규칙으로 채우고 사람이 고친다"
+              },
+              "ln_u1p0r6gz": {
+                "speaker": "우선순위",
+                "text": "Timeline 덮어쓰기 → 대본의 카메라 자리 → 자동 대비책"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_cam_drive",
       "lines": [],
       "writerBase": {
         "font": "",

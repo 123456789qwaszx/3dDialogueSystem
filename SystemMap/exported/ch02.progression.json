@@ -288,6 +288,111 @@
         "X": 3960,
         "Y": 0
       }
+    },
+    {
+      "EpisodeId": "ch02_cam_stage",
+      "Title": "스테이지 프리팹 (C1)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_cam_stage",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "camera",
+      "Position": {
+        "X": 4180,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_cam_names",
+      "Title": "카메라 자리 이름",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_cam_names",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "camera",
+      "Position": {
+        "X": 4400,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_cam_values",
+      "Title": "값과 단위 (C2 · C3 · C4)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_cam_values",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "camera",
+      "Position": {
+        "X": 4620,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_cam_transition",
+      "Title": "전환 (C5)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_cam_transition",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "camera",
+      "Position": {
+        "X": 4840,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_cam_seek",
+      "Title": "시크 · 결정성 (C6)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_cam_seek",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "camera",
+      "Position": {
+        "X": 5060,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_cam_aspect",
+      "Title": "화면비 (C7)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_cam_aspect",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "camera",
+      "Position": {
+        "X": 5280,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_cam_drive",
+      "Title": "구동 · 나중 (C8 · C9)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_cam_drive",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "camera",
+      "Position": {
+        "X": 5500,
+        "Y": 0
+      }
     }
   ]
 }
