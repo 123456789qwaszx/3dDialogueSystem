@@ -1,0 +1,1408 @@
+{
+  "ChapterId": "design",
+  "DisplayName": "설계서 — 3D 대화 재생",
+  "StartEpisodeId": "dsn_toc",
+  "Stats": [],
+  "Nodes": [
+    {
+      "EpisodeId": "dsn_toc",
+      "Title": "설계서 목차",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_toc",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ctx_why",
+          "ChoiceLabel": "1 맥락",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_goal_m1",
+          "ChoiceLabel": "2 목표와 비목표",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_ov_layers",
+          "ChoiceLabel": "3 전체 그림",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_asm_list",
+          "ChoiceLabel": "4 어셈블리 지도",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_c1",
+          "ChoiceLabel": "5 계약 셋",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_d_head",
+          "ChoiceLabel": "6 데이터 꼴",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_det_rules",
+          "ChoiceLabel": "7 결정성",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_alt_anim",
+          "ChoiceLabel": "8 검토한 대안",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_risk_list",
+          "ChoiceLabel": "9 위험 가정과 스파이크",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_test_edit",
+          "ChoiceLabel": "10 시험 계획",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_ms_0",
+          "ChoiceLabel": "11 마일스톤",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_open_structure",
+          "ChoiceLabel": "12 열린 질문",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "toc",
+      "Position": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_ctx_why",
+      "Title": "왜 만드나",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ctx_why",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ctx_have",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "context",
+      "Position": {
+        "X": 240,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_ctx_have",
+      "Title": "가진 것 — runtime의 재생",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ctx_have",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ctx_limit",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "context",
+      "Position": {
+        "X": 240,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_ctx_limit",
+      "Title": "제약",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ctx_limit",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_goal_m1",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "context",
+      "Position": {
+        "X": 240,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_goal_m1",
+      "Title": "목표 — M1",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_goal_m1",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_goal_later",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "goals",
+      "Position": {
+        "X": 480,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_goal_later",
+      "Title": "목표 — M1 뒤",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_goal_later",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_nongoal",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "goals",
+      "Position": {
+        "X": 480,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_nongoal",
+      "Title": "비목표 — 일부러 뺀 것",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_nongoal",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ov_layers",
+          "ChoiceLabel": "다음 — 층",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_alt_anim",
+          "ChoiceLabel": "관련 — 8 검토한 대안",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "goals",
+      "Position": {
+        "X": 480,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_ov_layers",
+      "Title": "층",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ov_layers",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ov_line",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "overview",
+      "Position": {
+        "X": 720,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_ov_line",
+      "Title": "한 줄이 화면이 되기까지",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ov_line",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ov_scenes",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "overview",
+      "Position": {
+        "X": 720,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_ov_scenes",
+      "Title": "Unity 씬 구성",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ov_scenes",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_asm_list",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "overview",
+      "Position": {
+        "X": 720,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_asm_list",
+      "Title": "어셈블리",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_asm_list",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_asm_rules",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "assembly",
+      "Position": {
+        "X": 960,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_asm_rules",
+      "Title": "규칙",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_asm_rules",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_asm_where",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "assembly",
+      "Position": {
+        "X": 960,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_asm_where",
+      "Title": "폴더",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_asm_where",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_c1",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "assembly",
+      "Position": {
+        "X": 960,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_c1",
+      "Title": "계약 1 — 무대의 장면 수명",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_c1",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_c1_3d",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "contracts",
+      "Position": {
+        "X": 1200,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_c1_3d",
+      "Title": "계약 1 — 3D가 할 일",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_c1_3d",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_c1_neutral",
+          "ChoiceLabel": "다음 — 중립 상태의 정의",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_risk_list",
+          "ChoiceLabel": "관련 — 9 위험 가정(세트 대기)",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "contracts",
+      "Position": {
+        "X": 1200,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_c1_neutral",
+      "Title": "중립 상태의 정의",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_c1_neutral",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_c2",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "contracts",
+      "Position": {
+        "X": 1200,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_c2",
+      "Title": "계약 2 — 무대 명령의 입구",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_c2",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_c2_rules",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "contracts",
+      "Position": {
+        "X": 1200,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "dsn_c2_rules",
+      "Title": "계약 2 — 명령의 규칙",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_c2_rules",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_c3",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "contracts",
+      "Position": {
+        "X": 1200,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "dsn_c3",
+      "Title": "계약 3 — 줄과 시간 → 화면",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_c3",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_c3_end",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "contracts",
+      "Position": {
+        "X": 1200,
+        "Y": 800
+      }
+    },
+    {
+      "EpisodeId": "dsn_c3_end",
+      "Title": "계약 3 — 끝 값 (압축 실행 · 넘기기)",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_c3_end",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_c3_clock",
+          "ChoiceLabel": "다음 — 계약 3 — 시계",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_det_rules",
+          "ChoiceLabel": "관련 — 7 결정성",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "contracts",
+      "Position": {
+        "X": 1200,
+        "Y": 960
+      }
+    },
+    {
+      "EpisodeId": "dsn_c3_clock",
+      "Title": "계약 3 — 시계",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_c3_clock",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_d_head",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "contracts",
+      "Position": {
+        "X": 1200,
+        "Y": 1120
+      }
+    },
+    {
+      "EpisodeId": "dsn_d_head",
+      "Title": "명령 표 — 장면 머리 (M1)",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_d_head",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_d_actor_cmd",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 1440,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_d_actor_cmd",
+      "Title": "명령 표 — 배우 (M1)",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_d_actor_cmd",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_d_cam_cmd",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 1440,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_d_cam_cmd",
+      "Title": "명령 표 — 카메라 (M1)",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_d_cam_cmd",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_d_misc_cmd",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 1440,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_d_misc_cmd",
+      "Title": "명령 표 — 화면 · 소리 · 그 밖",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_d_misc_cmd",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_d_spec",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 1440,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "dsn_d_spec",
+      "Title": "명세 표 — 툴이 읽는 것",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_d_spec",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_d_character",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 1440,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "dsn_d_character",
+      "Title": "인물 정의 — 3D",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_d_character",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_d_catalog",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 1440,
+        "Y": 800
+      }
+    },
+    {
+      "EpisodeId": "dsn_d_catalog",
+      "Title": "목록 — 키에서 에셋으로",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_d_catalog",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_d_stage",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 1440,
+        "Y": 960
+      }
+    },
+    {
+      "EpisodeId": "dsn_d_stage",
+      "Title": "스테이지 프리팹",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_d_stage",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_d_set",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 1440,
+        "Y": 1120
+      }
+    },
+    {
+      "EpisodeId": "dsn_d_set",
+      "Title": "세트 씬",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_d_set",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_det_rules",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "data",
+      "Position": {
+        "X": 1440,
+        "Y": 1280
+      }
+    },
+    {
+      "EpisodeId": "dsn_det_rules",
+      "Title": "규칙",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_det_rules",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_det_history",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "determinism",
+      "Position": {
+        "X": 1680,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_det_history",
+      "Title": "이력에 기대는 것",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_det_history",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_det_check",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "determinism",
+      "Position": {
+        "X": 1680,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_det_check",
+      "Title": "지키는 법",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_det_check",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_alt_anim",
+          "ChoiceLabel": "다음 — 애니메이션",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "dsn_test_edit",
+          "ChoiceLabel": "관련 — 10 시험 계획",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "determinism",
+      "Position": {
+        "X": 1680,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_alt_anim",
+      "Title": "애니메이션",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_alt_anim",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_alt_camera",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "alternatives",
+      "Position": {
+        "X": 1920,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_alt_camera",
+      "Title": "카메라 · 공간",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_alt_camera",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_alt_structure",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "alternatives",
+      "Position": {
+        "X": 1920,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_alt_structure",
+      "Title": "구조",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_alt_structure",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_risk_list",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "alternatives",
+      "Position": {
+        "X": 1920,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_risk_list",
+      "Title": "위험 가정 넷",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_risk_list",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_spike_1",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "risks",
+      "Position": {
+        "X": 2160,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_spike_1",
+      "Title": "스파이크 1 — 수동 평가의 결정성",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_spike_1",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_spike_2",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "risks",
+      "Position": {
+        "X": 2160,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_spike_2",
+      "Title": "스파이크 2 — 모델 변환",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_spike_2",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_spike_3",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "risks",
+      "Position": {
+        "X": 2160,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_spike_3",
+      "Title": "스파이크 3 — 세트를 여는 동안의 대기",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_spike_3",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_spike_4",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "risks",
+      "Position": {
+        "X": 2160,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "dsn_spike_4",
+      "Title": "스파이크 4 — 줄마다 초점",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_spike_4",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_test_edit",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "risks",
+      "Position": {
+        "X": 2160,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "dsn_test_edit",
+      "Title": "EditMode — 씬 없이 도는 것",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_test_edit",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_test_play",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "tests",
+      "Position": {
+        "X": 2400,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_test_play",
+      "Title": "PlayMode — 씬이 있는 것",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_test_play",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_test_owner",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "tests",
+      "Position": {
+        "X": 2400,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_test_owner",
+      "Title": "소유자 확인 — 눈으로",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_test_owner",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ms_0",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "tests",
+      "Position": {
+        "X": 2400,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_ms_0",
+      "Title": "0 — 문서와 스파이크",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ms_0",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ms_1",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "milestones",
+      "Position": {
+        "X": 2640,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_ms_1",
+      "Title": "M1 — 3D로 재생",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ms_1",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ms_2",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "milestones",
+      "Position": {
+        "X": 2640,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_ms_2",
+      "Title": "M2 — 우리 캐릭터",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ms_2",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_ms_3",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "milestones",
+      "Position": {
+        "X": 2640,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "dsn_ms_3",
+      "Title": "M3 — 얼굴과 그 뒤",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_ms_3",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_open_structure",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "milestones",
+      "Position": {
+        "X": 2640,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "dsn_open_structure",
+      "Title": "정할 것 — 구조와 반입",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_open_structure",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_open_command",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "open",
+      "Position": {
+        "X": 2880,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "dsn_open_command",
+      "Title": "정할 것 — 명령",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_open_command",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "dsn_open_stage",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "open",
+      "Position": {
+        "X": 2880,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "dsn_open_stage",
+      "Title": "정할 것 — 무대와 데이터",
+      "IndexText": "",
+      "DialogueEntryId": "dsn_open_stage",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "open",
+      "Position": {
+        "X": 2880,
+        "Y": 320
+      }
+    }
+  ]
+}

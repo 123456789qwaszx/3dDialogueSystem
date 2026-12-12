@@ -1,0 +1,31 @@
+// 장면: 10 시험 계획 (tests)
+
+// 에피소드: EditMode — 씬 없이 도는 것
+title: dsn_test_edit
+---
+명령 표: 명세 표와 코드의 명령 표가 맞나 · 인자 자리 · 생략값 #line:ln_2nrbtc70
+파싱: 명령 하나 → 스펙 — 모르는 이름 · 빠진 인자 · 틀린 길이 #line:ln_98a7e0qb
+모션 찾기: 전용 → 체형 그룹 → 오류 #line:ln_riwxnvfq
+끝 값: 명령마다 압축했을 때의 끝 값(계약 3) #line:ln_3s9jpbqc
+인물 정의: 읽기 · 빠진 칸 기본값 · 모르는 칸 넘어가기 · 깨진 파일 #line:ln_tmbzjp4q
+어셈블리: Playback의 참조에 무대 어셈블리가 없다 #line:ln_3hhmpj6y
+반입: runtime에서 들인 EditMode 시험이 그대로 초록 #line:ln_sku7s59e
+===
+
+// 에피소드: PlayMode — 씬이 있는 것
+title: dsn_test_play
+---
+같은 화면: 견본 대본에서 줄마다 순서대로와 바로 시크를 견준다(7절) #line:ln_ni8t7g0d
+장면 경계: 장면을 닫으면 배우 · 카메라 지정 · 덮개가 비고, 세트는 남거나 다음 set으로 바뀐다 #line:ln_jkdvsvnx
+세트 대기: 여는 중 정지 · 되감기(스파이크 3을 시험으로) #line:ln_7ywy7s0d
+저장: 저장한 줄에서 불러와 같은 화면 #line:ln_jxey6khq
+===
+
+// 에피소드: 소유자 확인 — 눈으로
+title: dsn_test_owner
+---
+견본: 처음부터 끝까지 · 줄마다 컷과 시작 모션 #line:ln_h1u3syh0
+재생 기능: 빨리 넘기기 · 한 줄 되감기 · 지금 줄 다시 · 백로그 갈라지기 · 저장과 불러오기 · 느린 배속 #line:ln_35iywgbd
+화면비: 16:9 · 넓은 화면 · 좁은 화면에서 얼굴이 잘리지 않나 #line:ln_4guwqxbq
+알림: 없는 배우 · 클립 · 자리를 쓴 줄이 오류로 보이나 #line:ln_2tp3i32b
+===

@@ -1,0 +1,58 @@
+// 장면: 4 끊는 곳 — 이음매 ⑤ (cut)
+
+// 에피소드: Playback이 2D Stage를 쓰는 곳 (12-13에 셈)
+title: imp_c_users
+---
+모두: 33파일 — 아래 오탐 다섯 포함 #line:ln_8vwc0wxh
+CommandBridge: 18 — CommandBridge.cs · 커맨드 표 · 영역 파일 열다섯 · CommandRoleGate #line:ln_91hc7iak
+장면: ScenePresentation · StageEquivalenceHarness #line:ln_t4mp642n
+시계: PlaybackFeatureController · InlineCommandTrack · LineDisplayState · EllipsisBreathTypewriter — 공용으로 옮기면 풀린다 #line:ln_svdbp62c
+소리: LineVoiceController · SceneBgmController — 공용으로 옮기면 풀린다 #line:ln_1kn2eyyh
+초상: DialogueBoxSurface(PortraitStudio) · StandRequest(PortraitResolver) #line:ln_chw2yn7h
+오탐: 대사창 넷과 ScriptCatalog — 같은 이름(Entry)의 다른 형 #line:ln_jjqc9r1f
+===
+
+// 에피소드: ⑤-1 공용 떼기
+title: imp_c_s1
+---
+옮길 것: PlaybackClock · WaitCommand · Audio 14 · Yarn 낱말 파서 넷 → 새 공용 어셈블리 #line:ln_nxv8ubyw
+상수: ProjectSounds가 읽는 ProjectPictures.AssetsFolderName을 공용으로 — 소리와 그림이 같은 assets 폴더를 쓴다 #line:ln_4hqp9ef5
+참조: Stage · Playback이 공용을 참조 #line:ln_mhafvtv4
+끝: 시계 · 소리를 쓰던 Playback 여섯 파일이 Stage 없이 컴파일된다 #line:ln_yjq7zi97
+===
+
+// 에피소드: ⑤-2 명령의 입구
+title: imp_c_s2
+---
+지금: EpisodeScriptRunner가 StageCommandBridge(구체 형)를 받고 InlineCommandTrack이 TryParseInline을 부른다 #line:ln_qyf84u0i
+할 일: 입구를 계약(인터페이스)으로 — 재생은 계약만 안다(설계서 계약 2) #line:ln_v0h4e0ky
+떼기: 바로 실행하는 surface_layout · surface_reset(TryRunImmediate)은 재생 쪽 표로 #line:ln_nfcpct3i
+파일: CommandBridge.cs · CommandBridge.Table.cs · EpisodeScriptRunner.cs · InlineCommandTrack.cs · 조립 #line:ln_43k3f2jq
+===
+
+// 에피소드: ⑤-3 장면 수명
+title: imp_c_s3
+---
+지금: ScenePresentation의 BeginScene · PrepareReplay · StopAsync가 2D 시스템을 직접 비운다 #line:ln_m5j3azkk
+2D 부분: PresentationStage.Clear · 덮는 화면 · 팝업 · 샷 응답 · 화면 효과 · 마스크 · 리그 어둡게 · 틀 #line:ln_hq6ba5m9
+남김: 시크 · 대사창 상태와 닫기 · BGM · 스코프 · 에피소드 재생 · 되감기 기록 #line:ln_yycucqqn
+할 일: 2D 부분을 무대 계약의 2D 구현으로 옮긴다(설계서 계약 1) #line:ln_1v8ckn6h
+파일: ScenePresentation.cs · IPlaybackStage.cs와 새 계약 파일 #line:ln_w58u3m0r
+===
+
+// 에피소드: ⑤-5 초상 · 스탠드
+title: imp_c_s5
+---
+대사창: DialogueBoxSurface가 PortraitStudio를 쓴다 — 초상을 계약으로, 없으면 초상 칸을 비운다 #line:ln_m2v0jvku
+스탠드: StandRequest가 PortraitResolver.NormalizeEmotionCode 하나를 쓴다 — 제안: 그 함수를 공용으로 #line:ln_mwe4217i
+끝: Playback asmdef의 참조에서 Ked.Presentation.Stage가 빠진다 #line:ln_fjz2ak5e
+===
+
+// 에피소드: ⑤-4 2D 걷기 — 마지막
+title: imp_c_s4
+---
+차례: 제안 — ⑤-1 · 2 · 3 · 5 뒤에 한다(이음매 결정의 차례에서 ⑤-4를 맨 뒤로) #line:ln_4eceai4f
+걷는 것: Stage 어셈블리 · CommandBridge의 2D 영역 파일 · CommandRoleGate · StageEquivalenceHarness · Editor 어셈블리 · 2D 시험 #line:ln_mhf8bdpd
+조립: 3D 부트스트랩이 3D 무대를 계약에 꽂는다 #line:ln_tsx2cw4r
+끝: 남은 것만으로 컴파일 · 초록 — 그리고 3D 무대 합류 #line:ln_xvya88uc
+===

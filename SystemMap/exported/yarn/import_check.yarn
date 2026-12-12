@@ -1,0 +1,18 @@
+// 장면: 5 확인 (check)
+
+// 에피소드: 단계마다
+title: imp_k_steps
+---
+Claude: 파일을 옮기고 참조를 고친다 — Unity를 돌릴 수 없으니 형 이름으로 훑어 빠진 참조를 미리 찾는다 #line:ln_1wuqinbr
+소유자: Unity에서 컴파일 · Test Runner의 EditMode 전부 — 결과를 알려 준다 #line:ln_iuu5r81m
+기준: 오류 0 · 시험 실패 0 — 경고는 적어 둔다 #line:ln_dp3p3dzg
+되돌리기: 단계마다 커밋 하나 — 깨지면 그 커밋만 되돌린다 #line:ln_ebvchnw8
+===
+
+// 에피소드: 끝났을 때
+title: imp_k_final
+---
+참조: Playback asmdef의 참조에 Stage가 없다 — EditMode 시험이 asmdef 파일을 읽어 지킨다 #line:ln_a93srqe1
+시험: 남은 시험이 모두 초록 #line:ln_h52k84ix
+합류 준비: 무대 계약 둘(장면 수명 · 명령 입구)의 3D 구현을 꽂을 자리가 있다 #line:ln_rkapb2qx
+===

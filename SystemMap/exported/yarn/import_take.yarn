@@ -1,0 +1,52 @@
+// 장면: 2 가져오는 것 (take)
+
+// 에피소드: 바닥 어셈블리 — 그대로
+title: imp_t_base
+---
+Ked.CommandExecutor: 16파일 — 명령 수명 · 압축 · 트윈 · 스코프 #line:ln_kaymh1ns
+Ked.Progression: Core 40 · Save 16 · 시험 5 — 챕터 · 장면 · 에피소드 · 선택지 · 저장 #line:ln_0n2vh6s8
+Ked.Presentation.Core: 64파일 통째로 — Ease 4 · Emoji 3 · Motion 5 · Primitives 3 · Reduce 19 · Script 3 · State 8 · Tokens 5 · Transforms 4 · Tuning 10 #line:ln_s8mpsrze
+Core를 나누지 않는 까닭: 대본 읽기가 Reduce에 함께 있다 — YarnCommandTextExtractor · LineBeatSchedule을 EpisodeScriptReader와 Playback(InlineCommandTrack · StageStepFlow · MessengerRun)이 쓴다 #line:ln_ijfxa65u
+2D 리듀서: StageReducer · StageState 등은 같이 오지만 쓰지 않는다 — 엔진 참조 없는 코드라 짐이 작다, 떼기는 나중(선택) #line:ln_w1epjxzv
+고침: ch02_reuse_runtime의 「Core/Reduce는 들이지 않는다」는 틀렸다(12-13) — 이 카드가 바로잡는다 #line:ln_tm8bvi2x
+===
+
+// 에피소드: Playback — 통째로 들인 뒤 끊는다
+title: imp_t_playback
+---
+수: 102파일 — CommandBridge 19 · 대사창 Box 20 · Box/Parser 4 · Line 20 · FeatureController 14 · Host 12 · Memory 5 · Script 5 · Stand 3 #line:ln_c404in9w
+남는 것: 재생 루프 · 앵커 · 전진 · 자동 · 스킵 · 되감기 · 백로그 · 저장 기억 · 대사창 · 입력 · 대본 목록 #line:ln_8tp2r9g8
+고치는 것: CommandBridge(무대 입구) · ScenePresentation(장면 수명) · 대사창 초상 · 스탠드 — 4절 #line:ln_kdxgkqps
+걷는 것: CommandBridge의 2D 부분 · CommandRoleGate · StageEquivalenceHarness — 4절 #line:ln_6zdnxz9n
+===
+
+// 에피소드: Stage에서 공용으로 떼어 올 것
+title: imp_t_shared
+---
+시계: PlaybackClock — Stage의 다른 형을 쓰지 않는다 #line:ln_yfb4iu7n
+대기: Control/WaitCommand — 쓰지 않는다 #line:ln_3tep4cn4
+소리: Audio 7 · Audio/Commands 7 — 서로와 시계만 쓴다, 예외 하나: ProjectSounds가 ProjectPictures.AssetsFolderName 상수를 읽는다 #line:ln_78mjhny8
+낱말 파서: Grammar/Tokens의 YarnDurationParser · YarnEaseParser · YarnNumberParser · YarnUnitParser — 쓰지 않는다 #line:ln_4h7f4x6i
+남기는 것: 같은 폴더의 StageKeyParser · CharacterDepthPresetParser · CharacterMirrorModeParser · CharacterVisualFocusPresetKeyParser는 2D 것 — 2D 브리지만 쓴다 #line:ln_kwscpc0m
+근거: 12-13에 형 이름으로 훑었다 — 후보 파일이 Stage의 다른 형을 부르는지 #line:ln_mpxmbtfg
+===
+
+// 에피소드: 호스트 — 들여서 고친다
+title: imp_t_host
+---
+진행 호스트: Samples/Scripts/ProgressionHost 13파일 — 진행 시작 · 장면 실행 · 선택지 · 저장(SceneRunner · ProgressionLauncher · ManualSaveFlow …) #line:ln_gztegmht
+고칠 곳: ProgressionLauncher가 ProjectPictures · ProjectSounds를 연다 — 소리는 공용으로, 그림은 3D에 없다 #line:ln_2hgf4bry
+부트스트랩: Samples/Scripts/Bootstrap 6파일은 2D 조립이다 — 읽고 3D 조립을 새로 쓴다(그대로 들이지 않는다) #line:ln_ct1vuku5
+선택지 상자: 진행 호스트가 바라는 IChapterOptionsBoxView — runtime은 Samples/UI 묶음(UIPresentationFlow 위)이 구현한다, 제안: 그 묶음은 들이지 않고 작은 구현을 새로 #line:ln_1j2x4y78
+===
+
+// 에피소드: 시험 — 들인다
+title: imp_t_tests
+---
+EditMode: Ked.Presentation.Tests.EditMode 69파일 — 통째로 들여 초록 확인, 2D를 걷는 단계에서 2D 시험도 걷는다 #line:ln_68zheekm
+셈: 형 이름으로 훑어 남을 후보 37 · 걷을 후보 32(12-13) — 걷는 단계에서 다시 본다 #line:ln_xykiy1d3
+남을 예: EpisodeScriptReaderTests · LineBeatScheduleTests · DurationTokenTests · RollbackHistoryTests · MessengerRunTests · DialogueSurfaceStateStackTests #line:ln_xzgnb2iy
+걷을 예: CutInTests · EmojiRigBuilderTests · ScreenCoverTests · StageDimTests · StageCommandParserTests · UnityParity의 리그 시험들 #line:ln_wyx5w474
+진행: Ked.Progression.Tests.EditMode 5파일 그대로 #line:ln_ahpd8pf9
+참조: EditMode 시험 asmdef가 Editor 어셈블리를 참조한다 — 그래서 Editor도 처음엔 함께 들인다 #line:ln_dc8w7g0b
+===

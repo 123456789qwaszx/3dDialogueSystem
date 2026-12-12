@@ -1,0 +1,33 @@
+// 장면: 3 전체 그림 (overview)
+
+// 에피소드: 층
+title: dsn_ov_layers
+---
+진행: Ked.Progression — 어느 에피소드를 틀지, 선택지와 저장 #line:ln_g4h1xtcx
+재생: Playback — 줄 루프 · 앵커 · 전진 · 되감기 · 백로그 · 대사창 · 입력 #line:ln_8bt9sf82
+무대 계약: 재생이 무대에 거는 것 — 장면 수명 · 명령 입구, 그리고 무대 부품의 계약 「줄과 시간 → 화면」(5절) #line:ln_umjci0sd
+3D 무대: 세트 · 스테이지 · 배우 · 카메라 · 초점 · 화면 덮개 — 계약의 구현 #line:ln_nbfus3xk
+공용: 시계 · 대기 · 소리 · Yarn 낱말 파서 — 재생과 무대가 함께 쓴다 #line:ln_c3a16ih2
+바닥: Core(대본 읽기 · 이징 · 낱말) · 실행기 · 진행 — 실행기만 Unity를 쓰고 셋 다 무대를 모른다 #line:ln_rkrhxd4y
+===
+
+// 에피소드: 한 줄이 화면이 되기까지
+title: dsn_ov_line
+---
+1 읽기: .yarn → 에피소드 · 줄 · 앵커(EpisodeScriptReader · LineBeatSchedule) #line:ln_83prys53
+2 줄 시작: 재생이 줄을 열고 앵커의 시각표를 세운다(InlineCommandTrack) #line:ln_dmhacfey
+3 입구: 앵커마다 무대 명령을 무대의 입구에 넘긴다 — 무대가 스펙으로 바꾼다 #line:ln_x6uj5pn9
+4 실행: 실행기가 스펙을 명령으로 돌린다 — 시간은 재생 시계로 #line:ln_px48h35m
+5 목표 상태: 명령이 무대의 목표 상태를 바꾼다 — 카메라 자리 · 배우의 모션 층 · 표정 · 초점 #line:ln_wpev3ph0
+6 그리기: 프레임마다 3D 무대가 재생 시계로 배우 그래프를 평가하고 카메라를 놓는다 #line:ln_960csmiv
+7 넘기기: 사람이 넘기면 남은 명령은 끝 값으로 마무리되고 다음 줄로 #line:ln_r0ike374
+===
+
+// 에피소드: Unity 씬 구성
+title: dsn_ov_scenes
+---
+상주 씬: 디렉터(재생 조립) · 대사창 UI · 카메라 하나 · 오디오 · 초점 Volume · 배우 뿌리 — 끝까지 남는다 #line:ln_2z2bp6ir
+세트 씬: Additive — 세트 키 하나에 씬 하나, 조명 · 프로브 · 분위기 Volume · 스테이지 프리팹, 카메라 없음(ch02_space_set) #line:ln_hb2skxt9
+바꾸는 때: 진행의 장면(SceneId) 경계의 set 명령 — 줄 시크 중에는 다시 불러오지 않는다 #line:ln_m0kk146s
+배우: 상주 씬의 배우 뿌리 아래에 세우고 마크의 월드 자리에 놓는다 — 세트를 바꿔도 배우는 무대가 관리한다 #line:ln_817mafie
+===

@@ -1,0 +1,10 @@
+// 장면: 목차 (toc)
+
+// 에피소드: 반입 명세 목차
+title: imp_toc
+---
+한 줄: ked-presentation-runtime의 재생 · 진행 · 실행기를 이 프로젝트로 복사해 들이고, 여기서 2D 무대와 끊는다 #line:ln_jbrpnpp8
+기준: runtime dev 5ff6f04 — 반입하는 날 다시 확인하고 바뀌었으면 이 명세를 고친다 #line:ln_70teigei
+차례: 1 기준과 방법 → 2 가져오는 것 → 3 들이지 않는 것 → 4 끊는 곳 → 5 확인 → 6 판 기록 #line:ln_v3h2xnsv
+상태: 초안(12-13) — 파일 수는 5ff6f04에서 셌다 #line:ln_w7c56hxd
+===

@@ -3,10 +3,10 @@
 // 에피소드: 어디서 끊나 (①)
 title: ch02_seamd_where
 ---
-정함: runtime 원본에서 — Playback이 Stage를 모르게 하고, 2D는 무대 계약의 구현 하나가 된다 #line:ln_njxdw5as
-까닭: 되감기 · 시크 · 저장을 한 벌로 지킨다 — 고치면 2D와 3D가 같이 좋아진다 #line:ln_g7uqu5q3
-영향: vn-workspace 포크는 멈춤(12-10) · 툴은 Core만 반입 — runtime 한 곳(작업 전에 확인할 것) #line:ln_wgpgvr41
-전례: PLAN_stage-seam ①~④의 다음 단계 — ⑤ 재생이 무대를 모른다 #line:ln_six1q212
+정함: 바뀜(12-13) — runtime과 별개 프로젝트로, 필요한 것만 복사 반입해 이 프로젝트에서 고친다. 처음엔 runtime 원본에서 끊기로 했었다 #line:ln_njxdw5as
+까닭: 3D를 runtime과 따로 키운다 — 대가는 runtime의 고침이 자동으로 따라오지 않는 것 #line:ln_g7uqu5q3
+영향: runtime은 건드리지 않는다 — 2D 확인 부담이 없다 #line:ln_wgpgvr41
+전례: PLAN_stage-seam ①~④와 같은 결로 ⑤를 이 프로젝트 안에서 한다 #line:ln_six1q212
 잰 것: Playback 파일 102개 중 2D 타입을 쓰는 곳 — CommandBridge 약 20개 · ScenePresentation · 공용 몇 개 #line:ln_jh01d47p
 ===
 
@@ -23,18 +23,18 @@ Playback에 남김: 재생 루프 · 앵커 · 되감기 · 백로그 · 시크 
 // 에피소드: 따라가기와 확인 (③ · ④)
 title: ch02_seamd_follow
 ---
-반입: 복사 반입 + 판 기록(vendoring) — 다른 툴과 같은 길 #line:ln_x0sg7qp2
-확인: 단계마다 소유자 Unity 확인 — 컴파일 · EditMode 시험 · 견본 씬의 전진 · 되감기 · 저장과 불러오기 · 백로그 #line:ln_zkd6s50k
+반입: 복사 반입 + 들인 판 기록(어느 커밋에서 무엇을) — 이후 runtime 변경은 필요한 것만 손으로 #line:ln_x0sg7qp2
+확인: 단계마다 소유자 Unity 확인 — 이 프로젝트의 컴파일 · EditMode 시험 · 시험 씬 #line:ln_zkd6s50k
 작게: 한 단계는 옮기기와 계약 세우기만 — 동작은 그대로 #line:ln_402g4xna
 ===
 
 // 에피소드: 진행 순서 — 두 갈래
 title: ch02_seamd_tracks
 ---
-갈래 1: runtime에서 ⑤를 단계별로 #line:ln_01jb54vb
+갈래 1: 이 프로젝트에서 반입하며 ⑤-1 ~ ⑤-5를 한다 #line:ln_01jb54vb
 갈래 2: 3dDialogueSystem에서 Playback 없이 되는 3D 무대 부품 — 배우 · 스테이지 · 카메라와 시험 씬 #line:ln_7xz598gv
 부품 계약: 줄 번호와 줄 안 시간을 받으면 화면을 만든다 #line:ln_g8ahhij3
-합류: 고친 Playback을 반입하고 3D 무대를 무대 계약에 꽂아 M1 재생 #line:ln_p0eqw0hr
+합류: 반입한 Playback에 3D 무대를 무대 계약으로 꽂아 M1 재생 #line:ln_p0eqw0hr
 ===
 
 // 에피소드: ⑤-1 공용 떼기
@@ -61,12 +61,12 @@ title: ch02_seamd_s3
 남김: 시크 상태 · 화면 전환 · 대사창 · BGM · 스코프 · 에피소드 재생 · 되감기 기록 · 소리 멈춤 #line:ln_weupjfg6
 ===
 
-// 에피소드: ⑤-4 2D 어댑터 어셈블리
+// 에피소드: ⑤-4 2D 부분은 들이지 않음
 title: ch02_seamd_s4
 ---
-할 일: StageCommandBridge(2D 부분) · CommandRoleGate · 2D 장면 수명 · 2D 대조 시험을 새 어셈블리로 #line:ln_5n84bx7k
-참조: 2D 어댑터 → Playback · Stage · 공용 · Core · 실행기 #line:ln_w5z9a27b
-조립: 견본의 SampleBootstrap이 2D 어댑터를 꽂는다 #line:ln_krnifvyh
+할 일: 2D 부분(StageCommandBridge의 2D 명령 · CommandRoleGate · 2D 대조 시험)은 들이지 않는다 #line:ln_5n84bx7k
+참조: 3D 무대 어셈블리 → Playback · 공용 · Core · 실행기 #line:ln_w5z9a27b
+조립: 이 프로젝트의 부트스트랩이 3D 무대를 꽂는다 #line:ln_krnifvyh
 ===
 
 // 에피소드: ⑤-5 초상 · 스탠드
@@ -79,7 +79,7 @@ title: ch02_seamd_s5
 // 에피소드: ⑤-6 문서
 title: ch02_seamd_s6
 ---
-계획서: runtime docs에 ⑤의 계획과 결과(PLAN_stage-seam에 잇거나 새 문서 — 정할 것) #line:ln_kv2h19bh
+계획서: 이 프로젝트 docs에 반입 기록과 ⑤의 결과 #line:ln_kv2h19bh
 README: 의존 방향 그림을 고친다 #line:ln_wxsyt31g
 반입 안내: 3D 프로젝트가 가져갈 어셈블리 목록 #line:ln_4s7ghz6c
 ===

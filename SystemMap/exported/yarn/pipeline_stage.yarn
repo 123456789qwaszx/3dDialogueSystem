@@ -1,0 +1,31 @@
+// 장면: 6 스테이지와 세트 (stage)
+
+// 에피소드: 스테이지 만드는 차례
+title: pip_st_make
+---
+1: 세트 씬을 연다 #line:ln_jr7d3qnb
+2: 스테이지 프리팹을 놓는다 — 대화 장소마다 하나 이상 #line:ln_86ccc08m
+3: 마크를 놓는다 — 서로 마주 보게, 바닥 높이에 #line:ln_2rihkqmp
+4: 견본 배우를 마크에 세워 본다(에디터 도구) #line:ln_c6crdsfh
+5: 카메라 자리를 만든다 — 이름 규칙대로, 대화 장면 하나에 대여섯 #line:ln_8z2rd4bp
+6: 16:9 안전 영역 · 180도 규칙 · 렌즈 범위를 확인하고 저장 #line:ln_cs1hweip
+===
+
+// 에피소드: 이름 규칙
+title: pip_st_names
+---
+세트 키: 소문자 · 밑줄 — 예 riverside, 씬 이름과 같다 #line:ln_fi1i6w2x
+스테이지: 장소_글자 — 예 campfire_a #line:ln_7brcbpwa
+마크: talk_a · talk_b … — 스테이지 안에서 유일 #line:ln_fedf78wb
+카메라 자리: 마크.크기 — talk_a.close · talk_a.default · talk_a.wide, 둘을 묶으면 two_shot · ots_talk_a(talk_a를 어깨 너머로 잡는다) #line:ln_8pzv5vez
+배우 이름으로: 제안 — 대본의 miti.close는 miti가 선 마크(talk_a)의 talk_a.close로 바꿔 찾는다(ch02_cam_names의 예는 배우 이름이었다) #line:ln_ztpmek1m
+===
+
+// 에피소드: 카메라 자리 값 고르기
+title: pip_st_lens
+---
+렌즈: 클로즈업 50 ~ 85mm · 어깨 너머 35 ~ 50 · 투샷 28 ~ 35(ch00_render_camera) #line:ln_rmcu6vvw
+높이: 눈높이 근처 — 인물 정의의 eye #line:ln_gkucvqti
+180도: 대화 축의 한쪽에만(ch01_shot_ots) #line:ln_m18i87bu
+초점: 화자의 눈까지 거리 — 조리개는 배경이 흐려질 만큼, 제안: f2 ~ 4에서 시작 #line:ln_78dt72i2
+===

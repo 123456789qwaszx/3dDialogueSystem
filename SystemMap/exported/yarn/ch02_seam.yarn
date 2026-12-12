@@ -5,7 +5,7 @@ title: ch02_seam_stage
 ---
 지금: ScenePresentation이 2D 시스템을 직접 받는다 — 샷 응답 · 화면 효과 · 무대 리그 · 어둡게 · 무대 틀 · PresentationStage #line:ln_2a9girct
 할 일: 무대 계약 하나로 묶는다 — 장면 열기 · 다시 달리기 전 중립 · 정지 정리 #line:ln_arpnup55
-정할 것: 정함 — runtime 원본에서 끊는다(이음매 장면) #line:ln_uaryrcvi
+정할 것: 정함(12-13 바뀜) — runtime과 별개, 복사 반입 뒤 이 프로젝트에서 끊는다(이음매 장면) #line:ln_uaryrcvi
 ===
 
 // 에피소드: 커맨드 표

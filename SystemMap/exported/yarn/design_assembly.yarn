@@ -1,0 +1,33 @@
+// 장면: 4 어셈블리 지도 (assembly)
+
+// 에피소드: 어셈블리
+title: dsn_asm_list
+---
+Core: 반입 Ked.Presentation.Core — 대본 읽기 · 이징 · 낱말 · 2D 리듀서(같이 오지만 안 쓴다), 참조 없음 #line:ln_d8ehjexx
+실행기: 반입 Ked.CommandExecutor — 참조 없음 #line:ln_1be3c2ta
+진행: 반입 Ked.Progression · Ked.Progression.Save — 참조 없음 #line:ln_zrfsd8ak
+공용: 새로 — 시계 · 대기 · 소리 · Yarn 낱말 파서 넷을 runtime의 Stage에서 떼어 온다, 참조 Core · 실행기 #line:ln_4ih0rdqj
+재생: 반입 Ked.Presentation.Playback — 참조 Core · 공용 · 실행기 · TMP · UI, 2D Stage 참조는 걷는다 #line:ln_tnur8xen
+3D 무대: 새로 Stage3D.Runtime — 참조 재생 · 공용 · Core · 실행기(ch00_proj_folder) #line:ln_8f4vg6da
+호스트: 진행 호스트 · 3D 부트스트랩 — 제안: runtime 견본처럼 asmdef 없는 자리 #line:ln_vrg22gci
+에디터 · 시험: Stage3D.Editor(에디터만) · Stage3D.Tests.PlayMode · 반입한 EditMode 시험 #line:ln_y0symrua
+===
+
+// 에피소드: 규칙
+title: dsn_asm_rules
+---
+방향: 아래로만 — 바닥(Core · 실행기 · 진행) ← 공용 ← 재생 ← 3D 무대 ← 호스트 #line:ln_q4i592mb
+재생은 무대를 모른다: Playback의 참조에 무대 어셈블리가 없다 — EditMode 시험이 asmdef 파일을 읽어 지킨다 #line:ln_m7zdk53h
+무대는 계약만: 3D 무대는 재생의 계약(장면 수명 · 명령 입구)을 구현하고 그 밖의 재생 내부를 부르지 않는다 #line:ln_chv01gzg
+순수 코드: Core · 진행은 엔진 참조 없음을 지킨다 — 제안: 새로 쓰는 3D 계산(블렌드 · 찾기 규칙 · 끝 값)도 엔진 없이 시험할 수 있게 따로 둔다 #line:ln_ajhpfr58
+정할 것: 공용 어셈블리 이름 — 후보 Ked.Presentation.Shared #line:ln_7jhppi17
+===
+
+// 에피소드: 폴더
+title: dsn_asm_where
+---
+반입물: 제안 — 원본 경로 그대로(Assets/Ked.Presentation · Assets/Ked.CommandExecutor · Assets/Ked.Progression), 원본과 견주기 쉽게 #line:ln_th0vze9b
+이 프로젝트 것: Assets/_Project — Runtime · Editor · Tests/PlayMode · Samples · Content(ch00_proj_folder) #line:ln_5ejhmt3k
+공용: 제안 — 반입물 옆 Assets/Ked.Presentation/Shared #line:ln_73aqf8st
+로컬 모델: Assets/_LocalModels/ — git 제외 #line:ln_g3h7bi0u
+===

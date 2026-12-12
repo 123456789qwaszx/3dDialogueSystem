@@ -7,5 +7,5 @@ title: ch02_reuse_runtime
 실행기: Ked.CommandExecutor — 커맨드 수명 · 압축 여부(ICommandPacePolicy) #line:ln_zc0qwb6s
 대본 읽기: Core/Script(EpisodeScriptReader) · Core/Tokens · Ease #line:ln_fppahc5t
 재생: Playback — 줄 루프 · 앵커 · 전진 · 스킵 · 되감기 · 백로그 · 대사창 #line:ln_f329pjs1
-들이지 않는 것: 2D Stage · Core/Reduce(2D 정지 프레임) #line:ln_30c0t2uq
+들이지 않는 것: 2D Stage(시계 · 대기 · 소리 · 낱말 파서는 공용으로 떼어 온다) — 고침(12-13): Core는 통째로 들인다, 대본 읽기가 Core/Reduce에 함께 있다(반입 명세) #line:ln_30c0t2uq
 ===

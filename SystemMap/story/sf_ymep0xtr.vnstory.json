@@ -64,7 +64,7 @@
               },
               "ln_30c0t2uq": {
                 "speaker": "들이지 않는 것",
-                "text": "2D Stage · Core/Reduce(2D 정지 프레임)"
+                "text": "2D Stage(시계 · 대기 · 소리 · 낱말 파서는 공용으로 떼어 온다) — 고침(12-13): Core는 통째로 들인다, 대본 읽기가 Core/Reduce에 함께 있다(반입 명세)"
               }
             }
           }
@@ -123,7 +123,7 @@
               },
               "ln_uaryrcvi": {
                 "speaker": "정할 것",
-                "text": "정함 — runtime 원본에서 끊는다(이음매 장면)"
+                "text": "정함(12-13 바뀜) — runtime과 별개, 복사 반입 뒤 이 프로젝트에서 끊는다(이음매 장면)"
               }
             }
           }
@@ -2754,19 +2754,19 @@
             "entries": {
               "ln_njxdw5as": {
                 "speaker": "정함",
-                "text": "runtime 원본에서 — Playback이 Stage를 모르게 하고, 2D는 무대 계약의 구현 하나가 된다"
+                "text": "바뀜(12-13) — runtime과 별개 프로젝트로, 필요한 것만 복사 반입해 이 프로젝트에서 고친다. 처음엔 runtime 원본에서 끊기로 했었다"
               },
               "ln_g7uqu5q3": {
                 "speaker": "까닭",
-                "text": "되감기 · 시크 · 저장을 한 벌로 지킨다 — 고치면 2D와 3D가 같이 좋아진다"
+                "text": "3D를 runtime과 따로 키운다 — 대가는 runtime의 고침이 자동으로 따라오지 않는 것"
               },
               "ln_wgpgvr41": {
                 "speaker": "영향",
-                "text": "vn-workspace 포크는 멈춤(12-10) · 툴은 Core만 반입 — runtime 한 곳(작업 전에 확인할 것)"
+                "text": "runtime은 건드리지 않는다 — 2D 확인 부담이 없다"
               },
               "ln_six1q212": {
                 "speaker": "전례",
-                "text": "PLAN_stage-seam ①~④의 다음 단계 — ⑤ 재생이 무대를 모른다"
+                "text": "PLAN_stage-seam ①~④와 같은 결로 ⑤를 이 프로젝트 안에서 한다"
               },
               "ln_jh01d47p": {
                 "speaker": "잰 것",
@@ -2888,11 +2888,11 @@
             "entries": {
               "ln_x0sg7qp2": {
                 "speaker": "반입",
-                "text": "복사 반입 + 판 기록(vendoring) — 다른 툴과 같은 길"
+                "text": "복사 반입 + 들인 판 기록(어느 커밋에서 무엇을) — 이후 runtime 변경은 필요한 것만 손으로"
               },
               "ln_zkd6s50k": {
                 "speaker": "확인",
-                "text": "단계마다 소유자 Unity 확인 — 컴파일 · EditMode 시험 · 견본 씬의 전진 · 되감기 · 저장과 불러오기 · 백로그"
+                "text": "단계마다 소유자 Unity 확인 — 이 프로젝트의 컴파일 · EditMode 시험 · 시험 씬"
               },
               "ln_402g4xna": {
                 "speaker": "작게",
@@ -2947,7 +2947,7 @@
             "entries": {
               "ln_01jb54vb": {
                 "speaker": "갈래 1",
-                "text": "runtime에서 ⑤를 단계별로"
+                "text": "이 프로젝트에서 반입하며 ⑤-1 ~ ⑤-5를 한다"
               },
               "ln_7xz598gv": {
                 "speaker": "갈래 2",
@@ -2959,7 +2959,7 @@
               },
               "ln_p0eqw0hr": {
                 "speaker": "합류",
-                "text": "고친 Playback을 반입하고 3D 무대를 무대 계약에 꽂아 M1 재생"
+                "text": "반입한 Playback에 3D 무대를 무대 계약으로 꽂아 M1 재생"
               }
             }
           }
@@ -3171,15 +3171,15 @@
             "entries": {
               "ln_5n84bx7k": {
                 "speaker": "할 일",
-                "text": "StageCommandBridge(2D 부분) · CommandRoleGate · 2D 장면 수명 · 2D 대조 시험을 새 어셈블리로"
+                "text": "2D 부분(StageCommandBridge의 2D 명령 · CommandRoleGate · 2D 대조 시험)은 들이지 않는다"
               },
               "ln_w5z9a27b": {
                 "speaker": "참조",
-                "text": "2D 어댑터 → Playback · Stage · 공용 · Core · 실행기"
+                "text": "3D 무대 어셈블리 → Playback · 공용 · Core · 실행기"
               },
               "ln_krnifvyh": {
                 "speaker": "조립",
-                "text": "견본의 SampleBootstrap이 2D 어댑터를 꽂는다"
+                "text": "이 프로젝트의 부트스트랩이 3D 무대를 꽂는다"
               }
             }
           }
@@ -3273,7 +3273,7 @@
             "entries": {
               "ln_kv2h19bh": {
                 "speaker": "계획서",
-                "text": "runtime docs에 ⑤의 계획과 결과(PLAN_stage-seam에 잇거나 새 문서 — 정할 것)"
+                "text": "이 프로젝트 docs에 반입 기록과 ⑤의 결과"
               },
               "ln_wxsyt31g": {
                 "speaker": "README",

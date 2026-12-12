@@ -1,0 +1,32 @@
+// 장면: 2 목표와 비목표 (goals)
+
+// 에피소드: 목표 — M1
+title: dsn_goal_m1
+---
+한 문장: 견본 대본 하나(인물 둘 · 10줄 · 세트 하나)를 3D로 재생하고, 재생 기능이 2D와 똑같이 돈다 #line:ln_qv2qheww
+화면: 투샷 → 어깨 너머 → 반대 어깨 너머, 줄마다 컷과 시작 모션(ch03_sample_story) #line:ln_9m6kp8e2
+재생 기능: 전진 · 빨리 넘기기 · 한 줄 되감기 · 지금 줄 다시 · 백로그 갈라지기 · 저장과 불러오기 #line:ln_qb7jcmki
+같은 화면: 순서대로 온 N줄의 화면 = N줄로 바로 시크한 화면(7절) #line:ln_7w2ysjxf
+이음매: 반입한 Playback 어셈블리의 참조에 2D Stage가 없다 #line:ln_tdiys0a0
+===
+
+// 에피소드: 목표 — M1 뒤
+title: dsn_goal_later
+---
+M2: 우리 캐릭터 — 표준 스켈레톤 · Maya 클립 · 체형 그룹 둘, 대본을 고치지 않고 캐릭터를 바꾼다 #line:ln_865fak04
+M3: 얼굴 — 툰 셰이더 · 표정 · 시선 · 립싱크 #line:ln_cdk7d72x
+그 뒤: 툴(story-tools의 3D 종류 · 재생) · 참고집 · 배포 #line:ln_1eb192q3
+===
+
+// 에피소드: 비목표 — 일부러 뺀 것
+title: dsn_nongoal
+---
+2D와 한 프로젝트: 하지 않는다 — 3D를 따로 키운다(대가: runtime의 고침이 저절로 오지 않는다) #line:ln_y8x14b2q
+runtime 고치기: 하지 않는다 — 원본은 건드리지 않는다 #line:ln_98g2e23x
+Cinemachine: M1에서 쓰지 않는다 — 카메라는 카메라 자리 값을 직접(ch02_cam_drive) #line:ln_sf4vfaxu
+Humanoid 리타깃: 쓰지 않는다 — Generic + 표준 스켈레톤(ch02_anim_rig) #line:ln_e9sfkzds
+걷기 · 이동: M1에는 없다 — 마크에 서기만(ch02_space_move) #line:ln_su4rsx09
+흔들림 물리: M1에서 끈다(ch02_anim_secondary) #line:ln_90c28bnq
+대사 안 선택지: 받지 않는다 — 갈림은 진행(에피소드 사이)과 들름뿐, runtime과 같다 #line:ln_tc086k6k
+자동 연출: 이 설계의 범위가 아니다 — 명세 표(6절)와 출처 주석의 자리만 둔다 #line:ln_9isa1n4b
+===

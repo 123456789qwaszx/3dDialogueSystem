@@ -1,0 +1,31 @@
+// 장면: 1 맥락 (context)
+
+// 에피소드: 왜 만드나
+title: dsn_ctx_why
+---
+보고 싶은 화면: 3D 게임의 대화 — 줄마다 컷이 바뀌고 줄마다 인물의 시작 모션이 정해진 장면(ch01) #line:ln_k06aj4je
+지향: 2D에서 한 것처럼 대본 한 줄에 연출을 붙이고, 나중에 연출 툴과 AI가 같은 꼴로 연출을 붙일 수 있게 #line:ln_wfe78ws7
+방식: 실시간 3D — 영상이 아니라 대본을 읽어 그 자리에서 그린다 #line:ln_3h6k653m
+===
+
+// 에피소드: 가진 것 — runtime의 재생
+title: dsn_ctx_have
+---
+근거: ked-presentation-runtime dev 5ff6f04(12-13 확인) #line:ln_i89mskpm
+대본: 런타임이 .yarn을 직접 읽어 에피소드로 굽는다(EpisodeScriptReader) — Yarn Spinner 패키지는 쓰지 않는다 #line:ln_z4cvn2cr
+줄의 앵커: 한 줄이 제 연출을 다 갖는다 — 앞 앵커 in · 줄 머리 start · 말 도중 beat · 글 끝 end #line:ln_6pdbze5c
+실행: 명령 표 → 스펙 → 실행기(Ked.CommandExecutor) — 압축 실행이면 명령을 끝 값으로 바로(OnSkip) #line:ln_g0ysd6mw
+재생 기능: 전진 · 자동 · 스킵 · 한 줄 되감기 · 지금 줄 다시 · 백로그와 갈라지기 · 저장과 불러오기 · 느린 배속 #line:ln_vyjzdxyb
+되감기: 재생 단위의 루트부터 압축 실행으로 다시 달려 표적 줄까지 시크한다(PlaybackUnit · PrepareReplay) #line:ln_a0xqekae
+진행: Ked.Progression — 챕터 · 장면 · 에피소드와 선택지, 엔진 참조 없는 순수 코드 #line:ln_q5bc6bau
+===
+
+// 에피소드: 제약
+title: dsn_ctx_limit
+---
+엔진: Unity 6.3 LTS(6000.3.16f1) · URP 17.3 — runtime과 같은 판 #line:ln_8cv79gnd
+프로젝트: runtime과 완전히 별개 — 필요한 것만 복사 반입해 여기서 고친다(ch02_seamd_where) #line:ln_de7mrmvj
+모델: 공개 모델은 개인 연습용 · 로컬 전용 · git 제외(Assets/_LocalModels/) #line:ln_n6tiirq8
+확인: Unity 화면 확인은 소유자 컴퓨터에서 — Claude는 코드 · 시험 · 문서 #line:ln_g55gj5xz
+애니메이션: 소유자가 Maya로 — Unity 쪽은 이 설계와 파이프라인 명세가 정한 규칙만 따른다 #line:ln_n1b5eim5
+===

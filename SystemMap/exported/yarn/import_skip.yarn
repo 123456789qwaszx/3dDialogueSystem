@@ -1,0 +1,19 @@
+// 장면: 3 들이지 않는 것 (skip)
+
+// 에피소드: 처음부터 들이지 않는 것
+title: imp_s_never
+---
+UI 묶음: UIPresentationFlow 98 · Samples/UI 82 — 견본 화면용 #line:ln_cufspncd
+견본 내용: 2D 견본 씬 · 그림 · 모션 · CutInPreset · PopupPreset #line:ln_rz3dm9ki
+견본 조립: Samples/Scripts의 Bootstrap 6 · Stage 2 · Editor/PlayerPackager — 3D는 새로 쓴다 #line:ln_8e4zu3tq
+문서: Documentation~ 폴더들 — 2D 설명 #line:ln_jmiyd4en
+===
+
+// 에피소드: 들였다가 마지막에 걷는 것
+title: imp_s_later
+---
+Stage 나머지: 캐릭터 리그 · 샷 · 컷인 · 팝업 · 화면 효과 · 무대 리그 · 어둡게 · 이모지 · 초상 스튜디오 · 프리셋 · 프리팹 — 166파일 중 공용으로 옮긴 것 밖 전부 #line:ln_8qbm7ie0
+Editor: DepthRigWindow · Motion 넷 · PresentationTuningExporter — 2D 툴 #line:ln_jkeifyu7
+확인할 것: Editor의 DialogueScriptImporter — 대본을 에셋으로 들이는 것, 스토리 폴더에서 읽으면 필요 없는지 #line:ln_1p0i6ak0
+2D 시험: 2절의 걷을 후보 #line:ln_2dd79d5b
+===

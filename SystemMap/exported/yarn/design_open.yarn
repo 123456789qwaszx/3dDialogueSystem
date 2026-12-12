@@ -1,0 +1,32 @@
+// 장면: 12 열린 질문 (open)
+
+// 에피소드: 정할 것 — 구조와 반입
+title: dsn_open_structure
+---
+공용 어셈블리 이름: 후보 Ked.Presentation.Shared #line:ln_h9v7t9pg
+반입물 자리: 제안 — 원본 경로 그대로 #line:ln_wfd5981q
+호스트 자리: 제안 — asmdef 없는 자리 #line:ln_zjg1y6ij
+반입 방법: 제안 — 통째로 들여 초록 → 끊기 → 마지막에 2D 걷기(이음매 ⑤-4를 바꾼다) #line:ln_w6arjv1a
+선택지 상자: 제안 — runtime 견본의 UI 묶음은 들이지 않고 작은 UGUI 하나 #line:ln_5j25s709
+===
+
+// 에피소드: 정할 것 — 명령
+title: dsn_open_command
+---
+set의 이름: Yarn의 set 문과 같다 #line:ln_hp4szse6
+클립 이름: 대본에 _loop까지 쓰나 #line:ln_wff05gr5
+몸 블렌드 생략값: 제안 — 컷이 있는 줄 머리 0 · 그 밖 6fr #line:ln_viyvv6q3
+카메라: 조정값의 꼴 · 자리 이름을 마크 기준으로 저장하고 배우 이름으로 부르기(제안) #line:ln_8vr0m1j2
+화면 덮개: 명령 이름 #line:ln_8xz1h6ka
+없는 대상: 제안 — 그 명령만 실패로 알리고 재생은 계속 #line:ln_jubqv2nj
+===
+
+// 에피소드: 정할 것 — 무대와 데이터
+title: dsn_open_stage
+---
+중립의 카메라: 검은 덮개 또는 스테이지 기본 자리 #line:ln_gkznhvw7
+배우 인스턴스: 제안 — 숨겨 다시 쓰기 #line:ln_gmdgx28r
+인물 정의 자리: 제안 — Content/Characters #line:ln_g4r8rpbc
+포즈 루프 위상: 제안 — 줄마다 0(스파이크 1) #line:ln_p8e177ic
+허용 오차: 스파이크 1 #line:ln_fuac419p
+===

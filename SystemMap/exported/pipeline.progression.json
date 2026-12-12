@@ -1,0 +1,611 @@
+{
+  "ChapterId": "pipeline",
+  "DisplayName": "파이프라인 명세 — 모델 · 클립 · 스테이지",
+  "StartEpisodeId": "pip_toc",
+  "Stats": [],
+  "Nodes": [
+    {
+      "EpisodeId": "pip_toc",
+      "Title": "파이프라인 명세 목차",
+      "IndexText": "",
+      "DialogueEntryId": "pip_toc",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_sk_def",
+          "ChoiceLabel": "1 표준 스켈레톤",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "pip_cv_steps",
+          "ChoiceLabel": "2 모델 변환 — MMD에서 FBX로",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "pip_un_model",
+          "ChoiceLabel": "3 Unity 임포트",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "pip_cl_names",
+          "ChoiceLabel": "4 클립",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "pip_fc_set",
+          "ChoiceLabel": "5 표정",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "pip_st_make",
+          "ChoiceLabel": "6 스테이지와 세트",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "pip_fd_tree",
+          "ChoiceLabel": "7 폴더와 git",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "toc",
+      "Position": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "pip_sk_def",
+      "Title": "정의",
+      "IndexText": "",
+      "DialogueEntryId": "pip_sk_def",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_sk_body",
+          "ChoiceLabel": "다음 — 조인트 — 몸통 · 머리 (제안)",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "pip_cl_names",
+          "ChoiceLabel": "관련 — 4 클립",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "skeleton",
+      "Position": {
+        "X": 240,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "pip_sk_body",
+      "Title": "조인트 — 몸통 · 머리 (제안)",
+      "IndexText": "",
+      "DialogueEntryId": "pip_sk_body",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_sk_limbs",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "skeleton",
+      "Position": {
+        "X": 240,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "pip_sk_limbs",
+      "Title": "조인트 — 팔 · 다리 (제안)",
+      "IndexText": "",
+      "DialogueEntryId": "pip_sk_limbs",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_sk_fingers",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "skeleton",
+      "Position": {
+        "X": 240,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "pip_sk_fingers",
+      "Title": "조인트 — 손가락 (제안)",
+      "IndexText": "",
+      "DialogueEntryId": "pip_sk_fingers",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_sk_axes",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "skeleton",
+      "Position": {
+        "X": 240,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "pip_sk_axes",
+      "Title": "축 · 단위",
+      "IndexText": "",
+      "DialogueEntryId": "pip_sk_axes",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_cv_steps",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "skeleton",
+      "Position": {
+        "X": 240,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "pip_cv_steps",
+      "Title": "차례",
+      "IndexText": "",
+      "DialogueEntryId": "pip_cv_steps",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_cv_script",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "convert",
+      "Position": {
+        "X": 480,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "pip_cv_script",
+      "Title": "정리 스크립트가 하는 일",
+      "IndexText": "",
+      "DialogueEntryId": "pip_cv_script",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_cv_fbx",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "convert",
+      "Position": {
+        "X": 480,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "pip_cv_fbx",
+      "Title": "FBX 내보내기 설정 (스파이크 2 뒤 확정)",
+      "IndexText": "",
+      "DialogueEntryId": "pip_cv_fbx",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_un_model",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "convert",
+      "Position": {
+        "X": 480,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "pip_un_model",
+      "Title": "캐릭터 FBX",
+      "IndexText": "",
+      "DialogueEntryId": "pip_un_model",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_un_clip",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "unity",
+      "Position": {
+        "X": 720,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "pip_un_clip",
+      "Title": "애니메이션 FBX",
+      "IndexText": "",
+      "DialogueEntryId": "pip_un_clip",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_un_prefab",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "unity",
+      "Position": {
+        "X": 720,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "pip_un_prefab",
+      "Title": "모델 프리팹",
+      "IndexText": "",
+      "DialogueEntryId": "pip_un_prefab",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_cl_names",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "unity",
+      "Position": {
+        "X": 720,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "pip_cl_names",
+      "Title": "이름",
+      "IndexText": "",
+      "DialogueEntryId": "pip_cl_names",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_cl_folders",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "clips",
+      "Position": {
+        "X": 960,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "pip_cl_folders",
+      "Title": "폴더와 찾기",
+      "IndexText": "",
+      "DialogueEntryId": "pip_cl_folders",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_cl_maya",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "clips",
+      "Position": {
+        "X": 960,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "pip_cl_maya",
+      "Title": "Maya에서 만들 때",
+      "IndexText": "",
+      "DialogueEntryId": "pip_cl_maya",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_cl_m1",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "clips",
+      "Position": {
+        "X": 960,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "pip_cl_m1",
+      "Title": "M1 — Mixamo",
+      "IndexText": "",
+      "DialogueEntryId": "pip_cl_m1",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_fc_set",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "clips",
+      "Position": {
+        "X": 960,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "pip_fc_set",
+      "Title": "표정 세트 (얼굴 단계)",
+      "IndexText": "",
+      "DialogueEntryId": "pip_fc_set",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_st_make",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "face",
+      "Position": {
+        "X": 1200,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "pip_st_make",
+      "Title": "스테이지 만드는 차례",
+      "IndexText": "",
+      "DialogueEntryId": "pip_st_make",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_st_names",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 1440,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "pip_st_names",
+      "Title": "이름 규칙",
+      "IndexText": "",
+      "DialogueEntryId": "pip_st_names",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_st_lens",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 1440,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "pip_st_lens",
+      "Title": "카메라 자리 값 고르기",
+      "IndexText": "",
+      "DialogueEntryId": "pip_st_lens",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_fd_tree",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "stage",
+      "Position": {
+        "X": 1440,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "pip_fd_tree",
+      "Title": "폴더",
+      "IndexText": "",
+      "DialogueEntryId": "pip_fd_tree",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "pip_fd_git",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "folders",
+      "Position": {
+        "X": 1680,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "pip_fd_git",
+      "Title": "git",
+      "IndexText": "",
+      "DialogueEntryId": "pip_fd_git",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "folders",
+      "Position": {
+        "X": 1680,
+        "Y": 160
+      }
+    }
+  ]
+}

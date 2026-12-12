@@ -4,6 +4,26 @@
   "startNode": "nd_nvmdrwai",
   "files": [
     {
+      "id": "sf_8a7mncbh",
+      "name": "map",
+      "path": "story/sf_8a7mncbh.vnstory.json"
+    },
+    {
+      "id": "sf_57tzbuf0",
+      "name": "design",
+      "path": "story/sf_57tzbuf0.vnstory.json"
+    },
+    {
+      "id": "sf_rft1xew4",
+      "name": "import",
+      "path": "story/sf_rft1xew4.vnstory.json"
+    },
+    {
+      "id": "sf_ufzzt52s",
+      "name": "pipeline",
+      "path": "story/sf_ufzzt52s.vnstory.json"
+    },
+    {
       "id": "sf_fckhf3u2",
       "name": "ch00",
       "path": "story/sf_fckhf3u2.vnstory.json"
@@ -25,6 +45,1499 @@
     }
   ],
   "chapters": [
+    {
+      "chapterId": "map",
+      "displayName": "문서 지도 — 처음 읽을 것",
+      "episodes": [
+        {
+          "episodeId": "map_what",
+          "x": 0,
+          "y": 0,
+          "title": "이 맵이 담는 것",
+          "sceneId": "guide"
+        },
+        {
+          "episodeId": "map_order",
+          "x": 240,
+          "y": 0,
+          "title": "읽는 차례",
+          "sceneId": "guide"
+        },
+        {
+          "episodeId": "map_principles",
+          "x": 480,
+          "y": 0,
+          "title": "쓰는 원칙",
+          "sceneId": "guide"
+        },
+        {
+          "episodeId": "map_marks",
+          "x": 720,
+          "y": 0,
+          "title": "표시말 — 항목 칸에 쓰는 말",
+          "sceneId": "guide"
+        },
+        {
+          "episodeId": "map_links",
+          "x": 960,
+          "y": 0,
+          "title": "선택지 · 장면 · 글자",
+          "sceneId": "guide"
+        },
+        {
+          "episodeId": "map_board",
+          "x": 1200,
+          "y": 0,
+          "title": "판",
+          "sceneId": "guide"
+        },
+        {
+          "episodeId": "map_status",
+          "x": 1440,
+          "y": 0,
+          "title": "지금 어디까지 (12-13)",
+          "sceneId": "guide"
+        }
+      ],
+      "edges": [
+        {
+          "from": "map_what",
+          "to": "map_order",
+          "auto": true
+        },
+        {
+          "from": "map_order",
+          "to": "map_principles",
+          "auto": true
+        },
+        {
+          "from": "map_principles",
+          "to": "map_marks",
+          "auto": true
+        },
+        {
+          "from": "map_marks",
+          "to": "map_links",
+          "auto": true
+        },
+        {
+          "from": "map_links",
+          "to": "map_board",
+          "auto": true
+        },
+        {
+          "from": "map_board",
+          "to": "map_status",
+          "auto": true
+        }
+      ],
+      "sceneNotes": [
+        {
+          "sceneId": "guide",
+          "name": "읽는 법"
+        }
+      ]
+    },
+    {
+      "chapterId": "design",
+      "displayName": "설계서 — 3D 대화 재생",
+      "episodes": [
+        {
+          "episodeId": "dsn_toc",
+          "x": 0,
+          "y": 0,
+          "title": "설계서 목차",
+          "sceneId": "toc"
+        },
+        {
+          "episodeId": "dsn_ctx_why",
+          "x": 240,
+          "y": 0,
+          "title": "왜 만드나",
+          "sceneId": "context"
+        },
+        {
+          "episodeId": "dsn_ctx_have",
+          "x": 240,
+          "y": 160,
+          "title": "가진 것 — runtime의 재생",
+          "sceneId": "context"
+        },
+        {
+          "episodeId": "dsn_ctx_limit",
+          "x": 240,
+          "y": 320,
+          "title": "제약",
+          "sceneId": "context"
+        },
+        {
+          "episodeId": "dsn_goal_m1",
+          "x": 480,
+          "y": 0,
+          "title": "목표 — M1",
+          "sceneId": "goals"
+        },
+        {
+          "episodeId": "dsn_goal_later",
+          "x": 480,
+          "y": 160,
+          "title": "목표 — M1 뒤",
+          "sceneId": "goals"
+        },
+        {
+          "episodeId": "dsn_nongoal",
+          "x": 480,
+          "y": 320,
+          "title": "비목표 — 일부러 뺀 것",
+          "sceneId": "goals"
+        },
+        {
+          "episodeId": "dsn_ov_layers",
+          "x": 720,
+          "y": 0,
+          "title": "층",
+          "sceneId": "overview"
+        },
+        {
+          "episodeId": "dsn_ov_line",
+          "x": 720,
+          "y": 160,
+          "title": "한 줄이 화면이 되기까지",
+          "sceneId": "overview"
+        },
+        {
+          "episodeId": "dsn_ov_scenes",
+          "x": 720,
+          "y": 320,
+          "title": "Unity 씬 구성",
+          "sceneId": "overview"
+        },
+        {
+          "episodeId": "dsn_asm_list",
+          "x": 960,
+          "y": 0,
+          "title": "어셈블리",
+          "sceneId": "assembly"
+        },
+        {
+          "episodeId": "dsn_asm_rules",
+          "x": 960,
+          "y": 160,
+          "title": "규칙",
+          "sceneId": "assembly"
+        },
+        {
+          "episodeId": "dsn_asm_where",
+          "x": 960,
+          "y": 320,
+          "title": "폴더",
+          "sceneId": "assembly"
+        },
+        {
+          "episodeId": "dsn_c1",
+          "x": 1200,
+          "y": 0,
+          "title": "계약 1 — 무대의 장면 수명",
+          "sceneId": "contracts"
+        },
+        {
+          "episodeId": "dsn_c1_3d",
+          "x": 1200,
+          "y": 160,
+          "title": "계약 1 — 3D가 할 일",
+          "sceneId": "contracts"
+        },
+        {
+          "episodeId": "dsn_c1_neutral",
+          "x": 1200,
+          "y": 320,
+          "title": "중립 상태의 정의",
+          "sceneId": "contracts"
+        },
+        {
+          "episodeId": "dsn_c2",
+          "x": 1200,
+          "y": 480,
+          "title": "계약 2 — 무대 명령의 입구",
+          "sceneId": "contracts"
+        },
+        {
+          "episodeId": "dsn_c2_rules",
+          "x": 1200,
+          "y": 640,
+          "title": "계약 2 — 명령의 규칙",
+          "sceneId": "contracts"
+        },
+        {
+          "episodeId": "dsn_c3",
+          "x": 1200,
+          "y": 800,
+          "title": "계약 3 — 줄과 시간 → 화면",
+          "sceneId": "contracts"
+        },
+        {
+          "episodeId": "dsn_c3_end",
+          "x": 1200,
+          "y": 960,
+          "title": "계약 3 — 끝 값 (압축 실행 · 넘기기)",
+          "sceneId": "contracts"
+        },
+        {
+          "episodeId": "dsn_c3_clock",
+          "x": 1200,
+          "y": 1120,
+          "title": "계약 3 — 시계",
+          "sceneId": "contracts"
+        },
+        {
+          "episodeId": "dsn_d_head",
+          "x": 1440,
+          "y": 0,
+          "title": "명령 표 — 장면 머리 (M1)",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "dsn_d_actor_cmd",
+          "x": 1440,
+          "y": 160,
+          "title": "명령 표 — 배우 (M1)",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "dsn_d_cam_cmd",
+          "x": 1440,
+          "y": 320,
+          "title": "명령 표 — 카메라 (M1)",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "dsn_d_misc_cmd",
+          "x": 1440,
+          "y": 480,
+          "title": "명령 표 — 화면 · 소리 · 그 밖",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "dsn_d_spec",
+          "x": 1440,
+          "y": 640,
+          "title": "명세 표 — 툴이 읽는 것",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "dsn_d_character",
+          "x": 1440,
+          "y": 800,
+          "title": "인물 정의 — 3D",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "dsn_d_catalog",
+          "x": 1440,
+          "y": 960,
+          "title": "목록 — 키에서 에셋으로",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "dsn_d_stage",
+          "x": 1440,
+          "y": 1120,
+          "title": "스테이지 프리팹",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "dsn_d_set",
+          "x": 1440,
+          "y": 1280,
+          "title": "세트 씬",
+          "sceneId": "data"
+        },
+        {
+          "episodeId": "dsn_det_rules",
+          "x": 1680,
+          "y": 0,
+          "title": "규칙",
+          "sceneId": "determinism"
+        },
+        {
+          "episodeId": "dsn_det_history",
+          "x": 1680,
+          "y": 160,
+          "title": "이력에 기대는 것",
+          "sceneId": "determinism"
+        },
+        {
+          "episodeId": "dsn_det_check",
+          "x": 1680,
+          "y": 320,
+          "title": "지키는 법",
+          "sceneId": "determinism"
+        },
+        {
+          "episodeId": "dsn_alt_anim",
+          "x": 1920,
+          "y": 0,
+          "title": "애니메이션",
+          "sceneId": "alternatives"
+        },
+        {
+          "episodeId": "dsn_alt_camera",
+          "x": 1920,
+          "y": 160,
+          "title": "카메라 · 공간",
+          "sceneId": "alternatives"
+        },
+        {
+          "episodeId": "dsn_alt_structure",
+          "x": 1920,
+          "y": 320,
+          "title": "구조",
+          "sceneId": "alternatives"
+        },
+        {
+          "episodeId": "dsn_risk_list",
+          "x": 2160,
+          "y": 0,
+          "title": "위험 가정 넷",
+          "sceneId": "risks"
+        },
+        {
+          "episodeId": "dsn_spike_1",
+          "x": 2160,
+          "y": 160,
+          "title": "스파이크 1 — 수동 평가의 결정성",
+          "sceneId": "risks"
+        },
+        {
+          "episodeId": "dsn_spike_2",
+          "x": 2160,
+          "y": 320,
+          "title": "스파이크 2 — 모델 변환",
+          "sceneId": "risks"
+        },
+        {
+          "episodeId": "dsn_spike_3",
+          "x": 2160,
+          "y": 480,
+          "title": "스파이크 3 — 세트를 여는 동안의 대기",
+          "sceneId": "risks"
+        },
+        {
+          "episodeId": "dsn_spike_4",
+          "x": 2160,
+          "y": 640,
+          "title": "스파이크 4 — 줄마다 초점",
+          "sceneId": "risks"
+        },
+        {
+          "episodeId": "dsn_test_edit",
+          "x": 2400,
+          "y": 0,
+          "title": "EditMode — 씬 없이 도는 것",
+          "sceneId": "tests"
+        },
+        {
+          "episodeId": "dsn_test_play",
+          "x": 2400,
+          "y": 160,
+          "title": "PlayMode — 씬이 있는 것",
+          "sceneId": "tests"
+        },
+        {
+          "episodeId": "dsn_test_owner",
+          "x": 2400,
+          "y": 320,
+          "title": "소유자 확인 — 눈으로",
+          "sceneId": "tests"
+        },
+        {
+          "episodeId": "dsn_ms_0",
+          "x": 2640,
+          "y": 0,
+          "title": "0 — 문서와 스파이크",
+          "sceneId": "milestones"
+        },
+        {
+          "episodeId": "dsn_ms_1",
+          "x": 2640,
+          "y": 160,
+          "title": "M1 — 3D로 재생",
+          "sceneId": "milestones"
+        },
+        {
+          "episodeId": "dsn_ms_2",
+          "x": 2640,
+          "y": 320,
+          "title": "M2 — 우리 캐릭터",
+          "sceneId": "milestones"
+        },
+        {
+          "episodeId": "dsn_ms_3",
+          "x": 2640,
+          "y": 480,
+          "title": "M3 — 얼굴과 그 뒤",
+          "sceneId": "milestones"
+        },
+        {
+          "episodeId": "dsn_open_structure",
+          "x": 2880,
+          "y": 0,
+          "title": "정할 것 — 구조와 반입",
+          "sceneId": "open"
+        },
+        {
+          "episodeId": "dsn_open_command",
+          "x": 2880,
+          "y": 160,
+          "title": "정할 것 — 명령",
+          "sceneId": "open"
+        },
+        {
+          "episodeId": "dsn_open_stage",
+          "x": 2880,
+          "y": 320,
+          "title": "정할 것 — 무대와 데이터",
+          "sceneId": "open"
+        }
+      ],
+      "edges": [
+        {
+          "from": "dsn_toc",
+          "to": "dsn_ctx_why",
+          "optionLabel": "1 맥락"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_goal_m1",
+          "optionLabel": "2 목표와 비목표"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_ov_layers",
+          "optionLabel": "3 전체 그림"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_asm_list",
+          "optionLabel": "4 어셈블리 지도"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_c1",
+          "optionLabel": "5 계약 셋"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_d_head",
+          "optionLabel": "6 데이터 꼴"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_det_rules",
+          "optionLabel": "7 결정성"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_alt_anim",
+          "optionLabel": "8 검토한 대안"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_risk_list",
+          "optionLabel": "9 위험 가정과 스파이크"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_test_edit",
+          "optionLabel": "10 시험 계획"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_ms_0",
+          "optionLabel": "11 마일스톤"
+        },
+        {
+          "from": "dsn_toc",
+          "to": "dsn_open_structure",
+          "optionLabel": "12 열린 질문"
+        },
+        {
+          "from": "dsn_ctx_why",
+          "to": "dsn_ctx_have",
+          "auto": true
+        },
+        {
+          "from": "dsn_ctx_have",
+          "to": "dsn_ctx_limit",
+          "auto": true
+        },
+        {
+          "from": "dsn_ctx_limit",
+          "to": "dsn_goal_m1",
+          "auto": true
+        },
+        {
+          "from": "dsn_goal_m1",
+          "to": "dsn_goal_later",
+          "auto": true
+        },
+        {
+          "from": "dsn_goal_later",
+          "to": "dsn_nongoal",
+          "auto": true
+        },
+        {
+          "from": "dsn_nongoal",
+          "to": "dsn_ov_layers",
+          "optionLabel": "다음 — 층"
+        },
+        {
+          "from": "dsn_nongoal",
+          "to": "dsn_alt_anim",
+          "optionLabel": "관련 — 8 검토한 대안"
+        },
+        {
+          "from": "dsn_ov_layers",
+          "to": "dsn_ov_line",
+          "auto": true
+        },
+        {
+          "from": "dsn_ov_line",
+          "to": "dsn_ov_scenes",
+          "auto": true
+        },
+        {
+          "from": "dsn_ov_scenes",
+          "to": "dsn_asm_list",
+          "auto": true
+        },
+        {
+          "from": "dsn_asm_list",
+          "to": "dsn_asm_rules",
+          "auto": true
+        },
+        {
+          "from": "dsn_asm_rules",
+          "to": "dsn_asm_where",
+          "auto": true
+        },
+        {
+          "from": "dsn_asm_where",
+          "to": "dsn_c1",
+          "auto": true
+        },
+        {
+          "from": "dsn_c1",
+          "to": "dsn_c1_3d",
+          "auto": true
+        },
+        {
+          "from": "dsn_c1_3d",
+          "to": "dsn_c1_neutral",
+          "optionLabel": "다음 — 중립 상태의 정의"
+        },
+        {
+          "from": "dsn_c1_3d",
+          "to": "dsn_risk_list",
+          "optionLabel": "관련 — 9 위험 가정(세트 대기)"
+        },
+        {
+          "from": "dsn_c1_neutral",
+          "to": "dsn_c2",
+          "auto": true
+        },
+        {
+          "from": "dsn_c2",
+          "to": "dsn_c2_rules",
+          "auto": true
+        },
+        {
+          "from": "dsn_c2_rules",
+          "to": "dsn_c3",
+          "auto": true
+        },
+        {
+          "from": "dsn_c3",
+          "to": "dsn_c3_end",
+          "auto": true
+        },
+        {
+          "from": "dsn_c3_end",
+          "to": "dsn_c3_clock",
+          "optionLabel": "다음 — 계약 3 — 시계"
+        },
+        {
+          "from": "dsn_c3_end",
+          "to": "dsn_det_rules",
+          "optionLabel": "관련 — 7 결정성"
+        },
+        {
+          "from": "dsn_c3_clock",
+          "to": "dsn_d_head",
+          "auto": true
+        },
+        {
+          "from": "dsn_d_head",
+          "to": "dsn_d_actor_cmd",
+          "auto": true
+        },
+        {
+          "from": "dsn_d_actor_cmd",
+          "to": "dsn_d_cam_cmd",
+          "auto": true
+        },
+        {
+          "from": "dsn_d_cam_cmd",
+          "to": "dsn_d_misc_cmd",
+          "auto": true
+        },
+        {
+          "from": "dsn_d_misc_cmd",
+          "to": "dsn_d_spec",
+          "auto": true
+        },
+        {
+          "from": "dsn_d_spec",
+          "to": "dsn_d_character",
+          "auto": true
+        },
+        {
+          "from": "dsn_d_character",
+          "to": "dsn_d_catalog",
+          "auto": true
+        },
+        {
+          "from": "dsn_d_catalog",
+          "to": "dsn_d_stage",
+          "auto": true
+        },
+        {
+          "from": "dsn_d_stage",
+          "to": "dsn_d_set",
+          "auto": true
+        },
+        {
+          "from": "dsn_d_set",
+          "to": "dsn_det_rules",
+          "auto": true
+        },
+        {
+          "from": "dsn_det_rules",
+          "to": "dsn_det_history",
+          "auto": true
+        },
+        {
+          "from": "dsn_det_history",
+          "to": "dsn_det_check",
+          "auto": true
+        },
+        {
+          "from": "dsn_det_check",
+          "to": "dsn_alt_anim",
+          "optionLabel": "다음 — 애니메이션"
+        },
+        {
+          "from": "dsn_det_check",
+          "to": "dsn_test_edit",
+          "optionLabel": "관련 — 10 시험 계획"
+        },
+        {
+          "from": "dsn_alt_anim",
+          "to": "dsn_alt_camera",
+          "auto": true
+        },
+        {
+          "from": "dsn_alt_camera",
+          "to": "dsn_alt_structure",
+          "auto": true
+        },
+        {
+          "from": "dsn_alt_structure",
+          "to": "dsn_risk_list",
+          "auto": true
+        },
+        {
+          "from": "dsn_risk_list",
+          "to": "dsn_spike_1",
+          "auto": true
+        },
+        {
+          "from": "dsn_spike_1",
+          "to": "dsn_spike_2",
+          "auto": true
+        },
+        {
+          "from": "dsn_spike_2",
+          "to": "dsn_spike_3",
+          "auto": true
+        },
+        {
+          "from": "dsn_spike_3",
+          "to": "dsn_spike_4",
+          "auto": true
+        },
+        {
+          "from": "dsn_spike_4",
+          "to": "dsn_test_edit",
+          "auto": true
+        },
+        {
+          "from": "dsn_test_edit",
+          "to": "dsn_test_play",
+          "auto": true
+        },
+        {
+          "from": "dsn_test_play",
+          "to": "dsn_test_owner",
+          "auto": true
+        },
+        {
+          "from": "dsn_test_owner",
+          "to": "dsn_ms_0",
+          "auto": true
+        },
+        {
+          "from": "dsn_ms_0",
+          "to": "dsn_ms_1",
+          "auto": true
+        },
+        {
+          "from": "dsn_ms_1",
+          "to": "dsn_ms_2",
+          "auto": true
+        },
+        {
+          "from": "dsn_ms_2",
+          "to": "dsn_ms_3",
+          "auto": true
+        },
+        {
+          "from": "dsn_ms_3",
+          "to": "dsn_open_structure",
+          "auto": true
+        },
+        {
+          "from": "dsn_open_structure",
+          "to": "dsn_open_command",
+          "auto": true
+        },
+        {
+          "from": "dsn_open_command",
+          "to": "dsn_open_stage",
+          "auto": true
+        }
+      ],
+      "sceneNotes": [
+        {
+          "sceneId": "toc",
+          "name": "목차"
+        },
+        {
+          "sceneId": "context",
+          "name": "1 맥락"
+        },
+        {
+          "sceneId": "goals",
+          "name": "2 목표와 비목표"
+        },
+        {
+          "sceneId": "overview",
+          "name": "3 전체 그림"
+        },
+        {
+          "sceneId": "assembly",
+          "name": "4 어셈블리 지도"
+        },
+        {
+          "sceneId": "contracts",
+          "name": "5 계약 셋"
+        },
+        {
+          "sceneId": "data",
+          "name": "6 데이터 꼴"
+        },
+        {
+          "sceneId": "determinism",
+          "name": "7 결정성"
+        },
+        {
+          "sceneId": "alternatives",
+          "name": "8 검토한 대안"
+        },
+        {
+          "sceneId": "risks",
+          "name": "9 위험 가정과 스파이크"
+        },
+        {
+          "sceneId": "tests",
+          "name": "10 시험 계획"
+        },
+        {
+          "sceneId": "milestones",
+          "name": "11 마일스톤"
+        },
+        {
+          "sceneId": "open",
+          "name": "12 열린 질문"
+        }
+      ]
+    },
+    {
+      "chapterId": "import",
+      "displayName": "반입 명세 — runtime에서 가져오기",
+      "episodes": [
+        {
+          "episodeId": "imp_toc",
+          "x": 0,
+          "y": 0,
+          "title": "반입 명세 목차",
+          "sceneId": "toc"
+        },
+        {
+          "episodeId": "imp_m_base",
+          "x": 240,
+          "y": 0,
+          "title": "기준",
+          "sceneId": "method"
+        },
+        {
+          "episodeId": "imp_m_how",
+          "x": 240,
+          "y": 160,
+          "title": "방법 (제안)",
+          "sceneId": "method"
+        },
+        {
+          "episodeId": "imp_m_rules",
+          "x": 240,
+          "y": 320,
+          "title": "규칙",
+          "sceneId": "method"
+        },
+        {
+          "episodeId": "imp_t_base",
+          "x": 480,
+          "y": 0,
+          "title": "바닥 어셈블리 — 그대로",
+          "sceneId": "take"
+        },
+        {
+          "episodeId": "imp_t_playback",
+          "x": 480,
+          "y": 160,
+          "title": "Playback — 통째로 들인 뒤 끊는다",
+          "sceneId": "take"
+        },
+        {
+          "episodeId": "imp_t_shared",
+          "x": 480,
+          "y": 320,
+          "title": "Stage에서 공용으로 떼어 올 것",
+          "sceneId": "take"
+        },
+        {
+          "episodeId": "imp_t_host",
+          "x": 480,
+          "y": 480,
+          "title": "호스트 — 들여서 고친다",
+          "sceneId": "take"
+        },
+        {
+          "episodeId": "imp_t_tests",
+          "x": 480,
+          "y": 640,
+          "title": "시험 — 들인다",
+          "sceneId": "take"
+        },
+        {
+          "episodeId": "imp_s_never",
+          "x": 720,
+          "y": 0,
+          "title": "처음부터 들이지 않는 것",
+          "sceneId": "skip"
+        },
+        {
+          "episodeId": "imp_s_later",
+          "x": 720,
+          "y": 160,
+          "title": "들였다가 마지막에 걷는 것",
+          "sceneId": "skip"
+        },
+        {
+          "episodeId": "imp_c_users",
+          "x": 960,
+          "y": 0,
+          "title": "Playback이 2D Stage를 쓰는 곳 (12-13에 셈)",
+          "sceneId": "cut"
+        },
+        {
+          "episodeId": "imp_c_s1",
+          "x": 960,
+          "y": 160,
+          "title": "⑤-1 공용 떼기",
+          "sceneId": "cut"
+        },
+        {
+          "episodeId": "imp_c_s2",
+          "x": 960,
+          "y": 320,
+          "title": "⑤-2 명령의 입구",
+          "sceneId": "cut"
+        },
+        {
+          "episodeId": "imp_c_s3",
+          "x": 960,
+          "y": 480,
+          "title": "⑤-3 장면 수명",
+          "sceneId": "cut"
+        },
+        {
+          "episodeId": "imp_c_s5",
+          "x": 960,
+          "y": 640,
+          "title": "⑤-5 초상 · 스탠드",
+          "sceneId": "cut"
+        },
+        {
+          "episodeId": "imp_c_s4",
+          "x": 960,
+          "y": 800,
+          "title": "⑤-4 2D 걷기 — 마지막",
+          "sceneId": "cut"
+        },
+        {
+          "episodeId": "imp_k_steps",
+          "x": 1200,
+          "y": 0,
+          "title": "단계마다",
+          "sceneId": "check"
+        },
+        {
+          "episodeId": "imp_k_final",
+          "x": 1200,
+          "y": 160,
+          "title": "끝났을 때",
+          "sceneId": "check"
+        },
+        {
+          "episodeId": "imp_r_form",
+          "x": 1440,
+          "y": 0,
+          "title": "판 기록의 꼴",
+          "sceneId": "record"
+        },
+        {
+          "episodeId": "imp_r_follow",
+          "x": 1440,
+          "y": 160,
+          "title": "runtime 뒤 고침 따라가기",
+          "sceneId": "record"
+        }
+      ],
+      "edges": [
+        {
+          "from": "imp_toc",
+          "to": "imp_m_base",
+          "optionLabel": "1 기준과 방법"
+        },
+        {
+          "from": "imp_toc",
+          "to": "imp_t_base",
+          "optionLabel": "2 가져오는 것"
+        },
+        {
+          "from": "imp_toc",
+          "to": "imp_s_never",
+          "optionLabel": "3 들이지 않는 것"
+        },
+        {
+          "from": "imp_toc",
+          "to": "imp_c_users",
+          "optionLabel": "4 끊는 곳 — 이음매 ⑤"
+        },
+        {
+          "from": "imp_toc",
+          "to": "imp_k_steps",
+          "optionLabel": "5 확인"
+        },
+        {
+          "from": "imp_toc",
+          "to": "imp_r_form",
+          "optionLabel": "6 판 기록"
+        },
+        {
+          "from": "imp_m_base",
+          "to": "imp_m_how",
+          "auto": true
+        },
+        {
+          "from": "imp_m_how",
+          "to": "imp_m_rules",
+          "optionLabel": "다음 — 규칙"
+        },
+        {
+          "from": "imp_m_how",
+          "to": "imp_c_users",
+          "optionLabel": "관련 — 4 끊는 곳"
+        },
+        {
+          "from": "imp_m_rules",
+          "to": "imp_t_base",
+          "auto": true
+        },
+        {
+          "from": "imp_t_base",
+          "to": "imp_t_playback",
+          "auto": true
+        },
+        {
+          "from": "imp_t_playback",
+          "to": "imp_t_shared",
+          "auto": true
+        },
+        {
+          "from": "imp_t_shared",
+          "to": "imp_t_host",
+          "auto": true
+        },
+        {
+          "from": "imp_t_host",
+          "to": "imp_t_tests",
+          "auto": true
+        },
+        {
+          "from": "imp_t_tests",
+          "to": "imp_s_never",
+          "optionLabel": "다음 — 처음부터 들이지 않는 것"
+        },
+        {
+          "from": "imp_t_tests",
+          "to": "imp_k_steps",
+          "optionLabel": "관련 — 5 확인"
+        },
+        {
+          "from": "imp_s_never",
+          "to": "imp_s_later",
+          "auto": true
+        },
+        {
+          "from": "imp_s_later",
+          "to": "imp_c_users",
+          "auto": true
+        },
+        {
+          "from": "imp_c_users",
+          "to": "imp_c_s1",
+          "auto": true
+        },
+        {
+          "from": "imp_c_s1",
+          "to": "imp_c_s2",
+          "auto": true
+        },
+        {
+          "from": "imp_c_s2",
+          "to": "imp_c_s3",
+          "auto": true
+        },
+        {
+          "from": "imp_c_s3",
+          "to": "imp_c_s5",
+          "auto": true
+        },
+        {
+          "from": "imp_c_s5",
+          "to": "imp_c_s4",
+          "auto": true
+        },
+        {
+          "from": "imp_c_s4",
+          "to": "imp_k_steps",
+          "auto": true
+        },
+        {
+          "from": "imp_k_steps",
+          "to": "imp_k_final",
+          "auto": true
+        },
+        {
+          "from": "imp_k_final",
+          "to": "imp_r_form",
+          "auto": true
+        },
+        {
+          "from": "imp_r_form",
+          "to": "imp_r_follow",
+          "auto": true
+        }
+      ],
+      "sceneNotes": [
+        {
+          "sceneId": "toc",
+          "name": "목차"
+        },
+        {
+          "sceneId": "method",
+          "name": "1 기준과 방법"
+        },
+        {
+          "sceneId": "take",
+          "name": "2 가져오는 것"
+        },
+        {
+          "sceneId": "skip",
+          "name": "3 들이지 않는 것"
+        },
+        {
+          "sceneId": "cut",
+          "name": "4 끊는 곳 — 이음매 ⑤"
+        },
+        {
+          "sceneId": "check",
+          "name": "5 확인"
+        },
+        {
+          "sceneId": "record",
+          "name": "6 판 기록"
+        }
+      ]
+    },
+    {
+      "chapterId": "pipeline",
+      "displayName": "파이프라인 명세 — 모델 · 클립 · 스테이지",
+      "episodes": [
+        {
+          "episodeId": "pip_toc",
+          "x": 0,
+          "y": 0,
+          "title": "파이프라인 명세 목차",
+          "sceneId": "toc"
+        },
+        {
+          "episodeId": "pip_sk_def",
+          "x": 240,
+          "y": 0,
+          "title": "정의",
+          "sceneId": "skeleton"
+        },
+        {
+          "episodeId": "pip_sk_body",
+          "x": 240,
+          "y": 160,
+          "title": "조인트 — 몸통 · 머리 (제안)",
+          "sceneId": "skeleton"
+        },
+        {
+          "episodeId": "pip_sk_limbs",
+          "x": 240,
+          "y": 320,
+          "title": "조인트 — 팔 · 다리 (제안)",
+          "sceneId": "skeleton"
+        },
+        {
+          "episodeId": "pip_sk_fingers",
+          "x": 240,
+          "y": 480,
+          "title": "조인트 — 손가락 (제안)",
+          "sceneId": "skeleton"
+        },
+        {
+          "episodeId": "pip_sk_axes",
+          "x": 240,
+          "y": 640,
+          "title": "축 · 단위",
+          "sceneId": "skeleton"
+        },
+        {
+          "episodeId": "pip_cv_steps",
+          "x": 480,
+          "y": 0,
+          "title": "차례",
+          "sceneId": "convert"
+        },
+        {
+          "episodeId": "pip_cv_script",
+          "x": 480,
+          "y": 160,
+          "title": "정리 스크립트가 하는 일",
+          "sceneId": "convert"
+        },
+        {
+          "episodeId": "pip_cv_fbx",
+          "x": 480,
+          "y": 320,
+          "title": "FBX 내보내기 설정 (스파이크 2 뒤 확정)",
+          "sceneId": "convert"
+        },
+        {
+          "episodeId": "pip_un_model",
+          "x": 720,
+          "y": 0,
+          "title": "캐릭터 FBX",
+          "sceneId": "unity"
+        },
+        {
+          "episodeId": "pip_un_clip",
+          "x": 720,
+          "y": 160,
+          "title": "애니메이션 FBX",
+          "sceneId": "unity"
+        },
+        {
+          "episodeId": "pip_un_prefab",
+          "x": 720,
+          "y": 320,
+          "title": "모델 프리팹",
+          "sceneId": "unity"
+        },
+        {
+          "episodeId": "pip_cl_names",
+          "x": 960,
+          "y": 0,
+          "title": "이름",
+          "sceneId": "clips"
+        },
+        {
+          "episodeId": "pip_cl_folders",
+          "x": 960,
+          "y": 160,
+          "title": "폴더와 찾기",
+          "sceneId": "clips"
+        },
+        {
+          "episodeId": "pip_cl_maya",
+          "x": 960,
+          "y": 320,
+          "title": "Maya에서 만들 때",
+          "sceneId": "clips"
+        },
+        {
+          "episodeId": "pip_cl_m1",
+          "x": 960,
+          "y": 480,
+          "title": "M1 — Mixamo",
+          "sceneId": "clips"
+        },
+        {
+          "episodeId": "pip_fc_set",
+          "x": 1200,
+          "y": 0,
+          "title": "표정 세트 (얼굴 단계)",
+          "sceneId": "face"
+        },
+        {
+          "episodeId": "pip_st_make",
+          "x": 1440,
+          "y": 0,
+          "title": "스테이지 만드는 차례",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "pip_st_names",
+          "x": 1440,
+          "y": 160,
+          "title": "이름 규칙",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "pip_st_lens",
+          "x": 1440,
+          "y": 320,
+          "title": "카메라 자리 값 고르기",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "pip_fd_tree",
+          "x": 1680,
+          "y": 0,
+          "title": "폴더",
+          "sceneId": "folders"
+        },
+        {
+          "episodeId": "pip_fd_git",
+          "x": 1680,
+          "y": 160,
+          "title": "git",
+          "sceneId": "folders"
+        }
+      ],
+      "edges": [
+        {
+          "from": "pip_toc",
+          "to": "pip_sk_def",
+          "optionLabel": "1 표준 스켈레톤"
+        },
+        {
+          "from": "pip_toc",
+          "to": "pip_cv_steps",
+          "optionLabel": "2 모델 변환 — MMD에서 FBX로"
+        },
+        {
+          "from": "pip_toc",
+          "to": "pip_un_model",
+          "optionLabel": "3 Unity 임포트"
+        },
+        {
+          "from": "pip_toc",
+          "to": "pip_cl_names",
+          "optionLabel": "4 클립"
+        },
+        {
+          "from": "pip_toc",
+          "to": "pip_fc_set",
+          "optionLabel": "5 표정"
+        },
+        {
+          "from": "pip_toc",
+          "to": "pip_st_make",
+          "optionLabel": "6 스테이지와 세트"
+        },
+        {
+          "from": "pip_toc",
+          "to": "pip_fd_tree",
+          "optionLabel": "7 폴더와 git"
+        },
+        {
+          "from": "pip_sk_def",
+          "to": "pip_sk_body",
+          "optionLabel": "다음 — 조인트 — 몸통 · 머리 (제안)"
+        },
+        {
+          "from": "pip_sk_def",
+          "to": "pip_cl_names",
+          "optionLabel": "관련 — 4 클립"
+        },
+        {
+          "from": "pip_sk_body",
+          "to": "pip_sk_limbs",
+          "auto": true
+        },
+        {
+          "from": "pip_sk_limbs",
+          "to": "pip_sk_fingers",
+          "auto": true
+        },
+        {
+          "from": "pip_sk_fingers",
+          "to": "pip_sk_axes",
+          "auto": true
+        },
+        {
+          "from": "pip_sk_axes",
+          "to": "pip_cv_steps",
+          "auto": true
+        },
+        {
+          "from": "pip_cv_steps",
+          "to": "pip_cv_script",
+          "auto": true
+        },
+        {
+          "from": "pip_cv_script",
+          "to": "pip_cv_fbx",
+          "auto": true
+        },
+        {
+          "from": "pip_cv_fbx",
+          "to": "pip_un_model",
+          "auto": true
+        },
+        {
+          "from": "pip_un_model",
+          "to": "pip_un_clip",
+          "auto": true
+        },
+        {
+          "from": "pip_un_clip",
+          "to": "pip_un_prefab",
+          "auto": true
+        },
+        {
+          "from": "pip_un_prefab",
+          "to": "pip_cl_names",
+          "auto": true
+        },
+        {
+          "from": "pip_cl_names",
+          "to": "pip_cl_folders",
+          "auto": true
+        },
+        {
+          "from": "pip_cl_folders",
+          "to": "pip_cl_maya",
+          "auto": true
+        },
+        {
+          "from": "pip_cl_maya",
+          "to": "pip_cl_m1",
+          "auto": true
+        },
+        {
+          "from": "pip_cl_m1",
+          "to": "pip_fc_set",
+          "auto": true
+        },
+        {
+          "from": "pip_fc_set",
+          "to": "pip_st_make",
+          "auto": true
+        },
+        {
+          "from": "pip_st_make",
+          "to": "pip_st_names",
+          "auto": true
+        },
+        {
+          "from": "pip_st_names",
+          "to": "pip_st_lens",
+          "auto": true
+        },
+        {
+          "from": "pip_st_lens",
+          "to": "pip_fd_tree",
+          "auto": true
+        },
+        {
+          "from": "pip_fd_tree",
+          "to": "pip_fd_git",
+          "auto": true
+        }
+      ],
+      "sceneNotes": [
+        {
+          "sceneId": "toc",
+          "name": "목차"
+        },
+        {
+          "sceneId": "skeleton",
+          "name": "1 표준 스켈레톤"
+        },
+        {
+          "sceneId": "convert",
+          "name": "2 모델 변환 — MMD에서 FBX로"
+        },
+        {
+          "sceneId": "unity",
+          "name": "3 Unity 임포트"
+        },
+        {
+          "sceneId": "clips",
+          "name": "4 클립"
+        },
+        {
+          "sceneId": "face",
+          "name": "5 표정"
+        },
+        {
+          "sceneId": "stage",
+          "name": "6 스테이지와 세트"
+        },
+        {
+          "sceneId": "folders",
+          "name": "7 폴더와 git"
+        }
+      ]
+    },
     {
       "chapterId": "ch00",
       "displayName": "준비 — 패키지와 세팅",
@@ -589,7 +2102,7 @@
           "episodeId": "ch02_seamd_s4",
           "x": 10560,
           "y": 0,
-          "title": "⑤-4 2D 어댑터 어셈블리",
+          "title": "⑤-4 2D 부분은 들이지 않음",
           "sceneId": "seam_decision"
         },
         {
@@ -702,5 +2215,9 @@
         }
       ]
     }
-  ]
+  ],
+  "board": {
+    "width": 15000,
+    "height": 15000
+  }
 }

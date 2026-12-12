@@ -1,0 +1,1402 @@
+{
+  "formatVersion": 3,
+  "fileId": "sf_rft1xew4",
+  "name": "import",
+  "nodes": [
+    {
+      "id": "nd_c8k9jha5",
+      "kind": "dialogue",
+      "name": "imp_toc",
+      "layout": {
+        "x": 8000,
+        "y": 6863,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_jbrpnpp8",
+            "revision": 1
+          },
+          {
+            "id": "ln_70teigei",
+            "revision": 1
+          },
+          {
+            "id": "ln_v3h2xnsv",
+            "revision": 1
+          },
+          {
+            "id": "ln_w7c56hxd",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_jbrpnpp8": {
+                "speaker": "한 줄",
+                "text": "ked-presentation-runtime의 재생 · 진행 · 실행기를 이 프로젝트로 복사해 들이고, 여기서 2D 무대와 끊는다"
+              },
+              "ln_70teigei": {
+                "speaker": "기준",
+                "text": "runtime dev 5ff6f04 — 반입하는 날 다시 확인하고 바뀌었으면 이 명세를 고친다"
+              },
+              "ln_v3h2xnsv": {
+                "speaker": "차례",
+                "text": "1 기준과 방법 → 2 가져오는 것 → 3 들이지 않는 것 → 4 끊는 곳 → 5 확인 → 6 판 기록"
+              },
+              "ln_w7c56hxd": {
+                "speaker": "상태",
+                "text": "초안(12-13) — 파일 수는 5ff6f04에서 셌다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_toc",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_757tpd2g",
+      "kind": "dialogue",
+      "name": "imp_m_base",
+      "layout": {
+        "x": 8440,
+        "y": 6863,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_566v99a3",
+            "revision": 1
+          },
+          {
+            "id": "ln_hsvnu4qq",
+            "revision": 1
+          },
+          {
+            "id": "ln_xzpr38u8",
+            "revision": 1
+          },
+          {
+            "id": "ln_eykhegeu",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_566v99a3": {
+                "speaker": "저장소",
+                "text": "ked-presentation-runtime(공개) · 브랜치 dev"
+              },
+              "ln_hsvnu4qq": {
+                "speaker": "커밋",
+                "text": "5ff6f04 — 플레이어 v0.5.1 뒤(12-13 확인)"
+              },
+              "ln_xzpr38u8": {
+                "speaker": "Unity",
+                "text": "같은 판 6000.3.16f1 — 패키지 판도 맞춘다(TMP · UI · Input System)"
+              },
+              "ln_eykhegeu": {
+                "speaker": "입력",
+                "text": "runtime이 옛 입력(Input.GetKey)을 쓴다 — Active Input Handling을 Both로(ch00_now_fix)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_m_base",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_kd7ktkyt",
+      "kind": "dialogue",
+      "name": "imp_m_how",
+      "layout": {
+        "x": 8440,
+        "y": 7313,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_qjwxkc4w",
+            "revision": 1
+          },
+          {
+            "id": "ln_usf8ptde",
+            "revision": 1
+          },
+          {
+            "id": "ln_g8uehjtt",
+            "revision": 1
+          },
+          {
+            "id": "ln_m7hh84vq",
+            "revision": 1
+          },
+          {
+            "id": "ln_dg2h3ajb",
+            "revision": 1
+          },
+          {
+            "id": "ln_uga6hqp4",
+            "revision": 1
+          },
+          {
+            "id": "ln_yvhfnas7",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_qjwxkc4w": {
+                "speaker": "1 통째로",
+                "text": "2절의 것과 2D Stage · Editor를 원본 경로 · .meta 그대로 복사"
+              },
+              "ln_usf8ptde": {
+                "speaker": "2 초록",
+                "text": "컴파일과 반입한 EditMode 시험이 초록인지 — 여기가 출발점"
+              },
+              "ln_g8uehjtt": {
+                "speaker": "3 끊기",
+                "text": "4절의 ⑤ 단계를 하나씩 — 단계마다 초록"
+              },
+              "ln_m7hh84vq": {
+                "speaker": "4 걷기",
+                "text": "마지막에 2D Stage · 2D 브리지 · Editor · 2D 시험을 걷는다"
+              },
+              "ln_dg2h3ajb": {
+                "speaker": "까닭",
+                "text": "시험이 단계마다 지켜 준다 — 처음부터 2D를 빼면 깨진 컴파일을 큰 한 번에 고쳐야 한다"
+              },
+              "ln_uga6hqp4": {
+                "speaker": "바뀜",
+                "text": "이음매 ⑤-4의 「들이지 않는다」를 「들였다가 마지막에 걷는다」로 — 확인받을 것"
+              },
+              "ln_yvhfnas7": {
+                "speaker": "2D 화면",
+                "text": "2D 견본 씬 · 그림은 들이지 않는다 — 초록은 EditMode로만 본다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_m_how",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_vq46f7ke",
+      "kind": "dialogue",
+      "name": "imp_m_rules",
+      "layout": {
+        "x": 8440,
+        "y": 7901,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_h7s26kw1",
+            "revision": 1
+          },
+          {
+            "id": "ln_3g2c1ndt",
+            "revision": 1
+          },
+          {
+            "id": "ln_w5bdn4bg",
+            "revision": 1
+          },
+          {
+            "id": "ln_uq24zs6t",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_h7s26kw1": {
+                "speaker": "경로",
+                "text": "제안 — 원본 경로 그대로, 판 기록과 견주기 쉽게"
+              },
+              "ln_3g2c1ndt": {
+                "speaker": "meta",
+                "text": ".meta를 함께 — GUID가 같아야 프리셋 · 에셋 참조가 산다"
+              },
+              "ln_w5bdn4bg": {
+                "speaker": "고침",
+                "text": "반입한 파일을 고치면 판 기록(6절)에 한 줄"
+              },
+              "ln_uq24zs6t": {
+                "speaker": "따라가기",
+                "text": "runtime의 뒤 고침은 필요한 것만 손으로 — 자동으로 따라가지 않는다(이음매 ①의 대가)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_m_rules",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_f7axsj9c",
+      "kind": "dialogue",
+      "name": "imp_t_base",
+      "layout": {
+        "x": 8880,
+        "y": 6863,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_kaymh1ns",
+            "revision": 1
+          },
+          {
+            "id": "ln_0n2vh6s8",
+            "revision": 1
+          },
+          {
+            "id": "ln_s8mpsrze",
+            "revision": 1
+          },
+          {
+            "id": "ln_ijfxa65u",
+            "revision": 1
+          },
+          {
+            "id": "ln_w1epjxzv",
+            "revision": 1
+          },
+          {
+            "id": "ln_tm8bvi2x",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_kaymh1ns": {
+                "speaker": "Ked.CommandExecutor",
+                "text": "16파일 — 명령 수명 · 압축 · 트윈 · 스코프"
+              },
+              "ln_0n2vh6s8": {
+                "speaker": "Ked.Progression",
+                "text": "Core 40 · Save 16 · 시험 5 — 챕터 · 장면 · 에피소드 · 선택지 · 저장"
+              },
+              "ln_s8mpsrze": {
+                "speaker": "Ked.Presentation.Core",
+                "text": "64파일 통째로 — Ease 4 · Emoji 3 · Motion 5 · Primitives 3 · Reduce 19 · Script 3 · State 8 · Tokens 5 · Transforms 4 · Tuning 10"
+              },
+              "ln_ijfxa65u": {
+                "speaker": "Core를 나누지 않는 까닭",
+                "text": "대본 읽기가 Reduce에 함께 있다 — YarnCommandTextExtractor · LineBeatSchedule을 EpisodeScriptReader와 Playback(InlineCommandTrack · StageStepFlow · MessengerRun)이 쓴다"
+              },
+              "ln_w1epjxzv": {
+                "speaker": "2D 리듀서",
+                "text": "StageReducer · StageState 등은 같이 오지만 쓰지 않는다 — 엔진 참조 없는 코드라 짐이 작다, 떼기는 나중(선택)"
+              },
+              "ln_tm8bvi2x": {
+                "speaker": "고침",
+                "text": "ch02_reuse_runtime의 「Core/Reduce는 들이지 않는다」는 틀렸다(12-13) — 이 카드가 바로잡는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_t_base",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_b72a4mi8",
+      "kind": "dialogue",
+      "name": "imp_t_playback",
+      "layout": {
+        "x": 8880,
+        "y": 7621,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_c404in9w",
+            "revision": 1
+          },
+          {
+            "id": "ln_8tp2r9g8",
+            "revision": 1
+          },
+          {
+            "id": "ln_kdxgkqps",
+            "revision": 1
+          },
+          {
+            "id": "ln_6zdnxz9n",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_c404in9w": {
+                "speaker": "수",
+                "text": "102파일 — CommandBridge 19 · 대사창 Box 20 · Box/Parser 4 · Line 20 · FeatureController 14 · Host 12 · Memory 5 · Script 5 · Stand 3"
+              },
+              "ln_8tp2r9g8": {
+                "speaker": "남는 것",
+                "text": "재생 루프 · 앵커 · 전진 · 자동 · 스킵 · 되감기 · 백로그 · 저장 기억 · 대사창 · 입력 · 대본 목록"
+              },
+              "ln_kdxgkqps": {
+                "speaker": "고치는 것",
+                "text": "CommandBridge(무대 입구) · ScenePresentation(장면 수명) · 대사창 초상 · 스탠드 — 4절"
+              },
+              "ln_6zdnxz9n": {
+                "speaker": "걷는 것",
+                "text": "CommandBridge의 2D 부분 · CommandRoleGate · StageEquivalenceHarness — 4절"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_t_playback",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_yfmueqhf",
+      "kind": "dialogue",
+      "name": "imp_t_shared",
+      "layout": {
+        "x": 8880,
+        "y": 8159,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_yfb4iu7n",
+            "revision": 1
+          },
+          {
+            "id": "ln_3tep4cn4",
+            "revision": 1
+          },
+          {
+            "id": "ln_78mjhny8",
+            "revision": 1
+          },
+          {
+            "id": "ln_4h7f4x6i",
+            "revision": 1
+          },
+          {
+            "id": "ln_kwscpc0m",
+            "revision": 1
+          },
+          {
+            "id": "ln_mpxmbtfg",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_yfb4iu7n": {
+                "speaker": "시계",
+                "text": "PlaybackClock — Stage의 다른 형을 쓰지 않는다"
+              },
+              "ln_3tep4cn4": {
+                "speaker": "대기",
+                "text": "Control/WaitCommand — 쓰지 않는다"
+              },
+              "ln_78mjhny8": {
+                "speaker": "소리",
+                "text": "Audio 7 · Audio/Commands 7 — 서로와 시계만 쓴다, 예외 하나: ProjectSounds가 ProjectPictures.AssetsFolderName 상수를 읽는다"
+              },
+              "ln_4h7f4x6i": {
+                "speaker": "낱말 파서",
+                "text": "Grammar/Tokens의 YarnDurationParser · YarnEaseParser · YarnNumberParser · YarnUnitParser — 쓰지 않는다"
+              },
+              "ln_kwscpc0m": {
+                "speaker": "남기는 것",
+                "text": "같은 폴더의 StageKeyParser · CharacterDepthPresetParser · CharacterMirrorModeParser · CharacterVisualFocusPresetKeyParser는 2D 것 — 2D 브리지만 쓴다"
+              },
+              "ln_mpxmbtfg": {
+                "speaker": "근거",
+                "text": "12-13에 형 이름으로 훑었다 — 후보 파일이 Stage의 다른 형을 부르는지"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_t_shared",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_qa08gcr4",
+      "kind": "dialogue",
+      "name": "imp_t_host",
+      "layout": {
+        "x": 8880,
+        "y": 8851,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_gztegmht",
+            "revision": 1
+          },
+          {
+            "id": "ln_2hgf4bry",
+            "revision": 1
+          },
+          {
+            "id": "ln_ct1vuku5",
+            "revision": 1
+          },
+          {
+            "id": "ln_1j2x4y78",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_gztegmht": {
+                "speaker": "진행 호스트",
+                "text": "Samples/Scripts/ProgressionHost 13파일 — 진행 시작 · 장면 실행 · 선택지 · 저장(SceneRunner · ProgressionLauncher · ManualSaveFlow …)"
+              },
+              "ln_2hgf4bry": {
+                "speaker": "고칠 곳",
+                "text": "ProgressionLauncher가 ProjectPictures · ProjectSounds를 연다 — 소리는 공용으로, 그림은 3D에 없다"
+              },
+              "ln_ct1vuku5": {
+                "speaker": "부트스트랩",
+                "text": "Samples/Scripts/Bootstrap 6파일은 2D 조립이다 — 읽고 3D 조립을 새로 쓴다(그대로 들이지 않는다)"
+              },
+              "ln_1j2x4y78": {
+                "speaker": "선택지 상자",
+                "text": "진행 호스트가 바라는 IChapterOptionsBoxView — runtime은 Samples/UI 묶음(UIPresentationFlow 위)이 구현한다, 제안: 그 묶음은 들이지 않고 작은 구현을 새로"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_t_host",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_g7v7vad1",
+      "kind": "dialogue",
+      "name": "imp_t_tests",
+      "layout": {
+        "x": 8880,
+        "y": 9455,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_68zheekm",
+            "revision": 1
+          },
+          {
+            "id": "ln_xykiy1d3",
+            "revision": 1
+          },
+          {
+            "id": "ln_xzgnb2iy",
+            "revision": 1
+          },
+          {
+            "id": "ln_wyx5w474",
+            "revision": 1
+          },
+          {
+            "id": "ln_ahpd8pf9",
+            "revision": 1
+          },
+          {
+            "id": "ln_dc8w7g0b",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_68zheekm": {
+                "speaker": "EditMode",
+                "text": "Ked.Presentation.Tests.EditMode 69파일 — 통째로 들여 초록 확인, 2D를 걷는 단계에서 2D 시험도 걷는다"
+              },
+              "ln_xykiy1d3": {
+                "speaker": "셈",
+                "text": "형 이름으로 훑어 남을 후보 37 · 걷을 후보 32(12-13) — 걷는 단계에서 다시 본다"
+              },
+              "ln_xzgnb2iy": {
+                "speaker": "남을 예",
+                "text": "EpisodeScriptReaderTests · LineBeatScheduleTests · DurationTokenTests · RollbackHistoryTests · MessengerRunTests · DialogueSurfaceStateStackTests"
+              },
+              "ln_wyx5w474": {
+                "speaker": "걷을 예",
+                "text": "CutInTests · EmojiRigBuilderTests · ScreenCoverTests · StageDimTests · StageCommandParserTests · UnityParity의 리그 시험들"
+              },
+              "ln_ahpd8pf9": {
+                "speaker": "진행",
+                "text": "Ked.Progression.Tests.EditMode 5파일 그대로"
+              },
+              "ln_dc8w7g0b": {
+                "speaker": "참조",
+                "text": "EditMode 시험 asmdef가 Editor 어셈블리를 참조한다 — 그래서 Editor도 처음엔 함께 들인다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_t_tests",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_h6vq1sai",
+      "kind": "dialogue",
+      "name": "imp_s_never",
+      "layout": {
+        "x": 9320,
+        "y": 6863,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_cufspncd",
+            "revision": 1
+          },
+          {
+            "id": "ln_rz3dm9ki",
+            "revision": 1
+          },
+          {
+            "id": "ln_8e4zu3tq",
+            "revision": 1
+          },
+          {
+            "id": "ln_jmiyd4en",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_cufspncd": {
+                "speaker": "UI 묶음",
+                "text": "UIPresentationFlow 98 · Samples/UI 82 — 견본 화면용"
+              },
+              "ln_rz3dm9ki": {
+                "speaker": "견본 내용",
+                "text": "2D 견본 씬 · 그림 · 모션 · CutInPreset · PopupPreset"
+              },
+              "ln_8e4zu3tq": {
+                "speaker": "견본 조립",
+                "text": "Samples/Scripts의 Bootstrap 6 · Stage 2 · Editor/PlayerPackager — 3D는 새로 쓴다"
+              },
+              "ln_jmiyd4en": {
+                "speaker": "문서",
+                "text": "Documentation~ 폴더들 — 2D 설명"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_s_never",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_vbh357e2",
+      "kind": "dialogue",
+      "name": "imp_s_later",
+      "layout": {
+        "x": 9320,
+        "y": 7335,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_8qbm7ie0",
+            "revision": 1
+          },
+          {
+            "id": "ln_jkeifyu7",
+            "revision": 1
+          },
+          {
+            "id": "ln_1p0i6ak0",
+            "revision": 1
+          },
+          {
+            "id": "ln_2dd79d5b",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_8qbm7ie0": {
+                "speaker": "Stage 나머지",
+                "text": "캐릭터 리그 · 샷 · 컷인 · 팝업 · 화면 효과 · 무대 리그 · 어둡게 · 이모지 · 초상 스튜디오 · 프리셋 · 프리팹 — 166파일 중 공용으로 옮긴 것 밖 전부"
+              },
+              "ln_jkeifyu7": {
+                "speaker": "Editor",
+                "text": "DepthRigWindow · Motion 넷 · PresentationTuningExporter — 2D 툴"
+              },
+              "ln_1p0i6ak0": {
+                "speaker": "확인할 것",
+                "text": "Editor의 DialogueScriptImporter — 대본을 에셋으로 들이는 것, 스토리 폴더에서 읽으면 필요 없는지"
+              },
+              "ln_2dd79d5b": {
+                "speaker": "2D 시험",
+                "text": "2절의 걷을 후보"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_s_later",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_yzkd47e7",
+      "kind": "dialogue",
+      "name": "imp_c_users",
+      "layout": {
+        "x": 9760,
+        "y": 6863,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_8vwc0wxh",
+            "revision": 1
+          },
+          {
+            "id": "ln_91hc7iak",
+            "revision": 1
+          },
+          {
+            "id": "ln_t4mp642n",
+            "revision": 1
+          },
+          {
+            "id": "ln_svdbp62c",
+            "revision": 1
+          },
+          {
+            "id": "ln_1kn2eyyh",
+            "revision": 1
+          },
+          {
+            "id": "ln_chw2yn7h",
+            "revision": 1
+          },
+          {
+            "id": "ln_jjqc9r1f",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_8vwc0wxh": {
+                "speaker": "모두",
+                "text": "33파일 — 아래 오탐 다섯 포함"
+              },
+              "ln_91hc7iak": {
+                "speaker": "CommandBridge",
+                "text": "18 — CommandBridge.cs · 커맨드 표 · 영역 파일 열다섯 · CommandRoleGate"
+              },
+              "ln_t4mp642n": {
+                "speaker": "장면",
+                "text": "ScenePresentation · StageEquivalenceHarness"
+              },
+              "ln_svdbp62c": {
+                "speaker": "시계",
+                "text": "PlaybackFeatureController · InlineCommandTrack · LineDisplayState · EllipsisBreathTypewriter — 공용으로 옮기면 풀린다"
+              },
+              "ln_1kn2eyyh": {
+                "speaker": "소리",
+                "text": "LineVoiceController · SceneBgmController — 공용으로 옮기면 풀린다"
+              },
+              "ln_chw2yn7h": {
+                "speaker": "초상",
+                "text": "DialogueBoxSurface(PortraitStudio) · StandRequest(PortraitResolver)"
+              },
+              "ln_jjqc9r1f": {
+                "speaker": "오탐",
+                "text": "대사창 넷과 ScriptCatalog — 같은 이름(Entry)의 다른 형"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_c_users",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_6ke8axjg",
+      "kind": "dialogue",
+      "name": "imp_c_s1",
+      "layout": {
+        "x": 9760,
+        "y": 7489,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_nxv8ubyw",
+            "revision": 1
+          },
+          {
+            "id": "ln_4hqp9ef5",
+            "revision": 1
+          },
+          {
+            "id": "ln_mhafvtv4",
+            "revision": 1
+          },
+          {
+            "id": "ln_yjq7zi97",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_nxv8ubyw": {
+                "speaker": "옮길 것",
+                "text": "PlaybackClock · WaitCommand · Audio 14 · Yarn 낱말 파서 넷 → 새 공용 어셈블리"
+              },
+              "ln_4hqp9ef5": {
+                "speaker": "상수",
+                "text": "ProjectSounds가 읽는 ProjectPictures.AssetsFolderName을 공용으로 — 소리와 그림이 같은 assets 폴더를 쓴다"
+              },
+              "ln_mhafvtv4": {
+                "speaker": "참조",
+                "text": "Stage · Playback이 공용을 참조"
+              },
+              "ln_yjq7zi97": {
+                "speaker": "끝",
+                "text": "시계 · 소리를 쓰던 Playback 여섯 파일이 Stage 없이 컴파일된다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_c_s1",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_s2ehryf4",
+      "kind": "dialogue",
+      "name": "imp_c_s2",
+      "layout": {
+        "x": 9760,
+        "y": 7939,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_qyf84u0i",
+            "revision": 1
+          },
+          {
+            "id": "ln_v0h4e0ky",
+            "revision": 1
+          },
+          {
+            "id": "ln_nfcpct3i",
+            "revision": 1
+          },
+          {
+            "id": "ln_43k3f2jq",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_qyf84u0i": {
+                "speaker": "지금",
+                "text": "EpisodeScriptRunner가 StageCommandBridge(구체 형)를 받고 InlineCommandTrack이 TryParseInline을 부른다"
+              },
+              "ln_v0h4e0ky": {
+                "speaker": "할 일",
+                "text": "입구를 계약(인터페이스)으로 — 재생은 계약만 안다(설계서 계약 2)"
+              },
+              "ln_nfcpct3i": {
+                "speaker": "떼기",
+                "text": "바로 실행하는 surface_layout · surface_reset(TryRunImmediate)은 재생 쪽 표로"
+              },
+              "ln_43k3f2jq": {
+                "speaker": "파일",
+                "text": "CommandBridge.cs · CommandBridge.Table.cs · EpisodeScriptRunner.cs · InlineCommandTrack.cs · 조립"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_c_s2",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_y9yaaw42",
+      "kind": "dialogue",
+      "name": "imp_c_s3",
+      "layout": {
+        "x": 9760,
+        "y": 8433,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_m5j3azkk",
+            "revision": 1
+          },
+          {
+            "id": "ln_hq6ba5m9",
+            "revision": 1
+          },
+          {
+            "id": "ln_yycucqqn",
+            "revision": 1
+          },
+          {
+            "id": "ln_1v8ckn6h",
+            "revision": 1
+          },
+          {
+            "id": "ln_w58u3m0r",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_m5j3azkk": {
+                "speaker": "지금",
+                "text": "ScenePresentation의 BeginScene · PrepareReplay · StopAsync가 2D 시스템을 직접 비운다"
+              },
+              "ln_hq6ba5m9": {
+                "speaker": "2D 부분",
+                "text": "PresentationStage.Clear · 덮는 화면 · 팝업 · 샷 응답 · 화면 효과 · 마스크 · 리그 어둡게 · 틀"
+              },
+              "ln_yycucqqn": {
+                "speaker": "남김",
+                "text": "시크 · 대사창 상태와 닫기 · BGM · 스코프 · 에피소드 재생 · 되감기 기록"
+              },
+              "ln_1v8ckn6h": {
+                "speaker": "할 일",
+                "text": "2D 부분을 무대 계약의 2D 구현으로 옮긴다(설계서 계약 1)"
+              },
+              "ln_w58u3m0r": {
+                "speaker": "파일",
+                "text": "ScenePresentation.cs · IPlaybackStage.cs와 새 계약 파일"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_c_s3",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_txc05m01",
+      "kind": "dialogue",
+      "name": "imp_c_s5",
+      "layout": {
+        "x": 9760,
+        "y": 8971,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_m2v0jvku",
+            "revision": 1
+          },
+          {
+            "id": "ln_mwe4217i",
+            "revision": 1
+          },
+          {
+            "id": "ln_fjz2ak5e",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_m2v0jvku": {
+                "speaker": "대사창",
+                "text": "DialogueBoxSurface가 PortraitStudio를 쓴다 — 초상을 계약으로, 없으면 초상 칸을 비운다"
+              },
+              "ln_mwe4217i": {
+                "speaker": "스탠드",
+                "text": "StandRequest가 PortraitResolver.NormalizeEmotionCode 하나를 쓴다 — 제안: 그 함수를 공용으로"
+              },
+              "ln_fjz2ak5e": {
+                "speaker": "끝",
+                "text": "Playback asmdef의 참조에서 Ked.Presentation.Stage가 빠진다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_c_s5",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_12ttvfnh",
+      "kind": "dialogue",
+      "name": "imp_c_s4",
+      "layout": {
+        "x": 9760,
+        "y": 9399,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_4eceai4f",
+            "revision": 1
+          },
+          {
+            "id": "ln_mhf8bdpd",
+            "revision": 1
+          },
+          {
+            "id": "ln_tsx2cw4r",
+            "revision": 1
+          },
+          {
+            "id": "ln_xvya88uc",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_4eceai4f": {
+                "speaker": "차례",
+                "text": "제안 — ⑤-1 · 2 · 3 · 5 뒤에 한다(이음매 결정의 차례에서 ⑤-4를 맨 뒤로)"
+              },
+              "ln_mhf8bdpd": {
+                "speaker": "걷는 것",
+                "text": "Stage 어셈블리 · CommandBridge의 2D 영역 파일 · CommandRoleGate · StageEquivalenceHarness · Editor 어셈블리 · 2D 시험"
+              },
+              "ln_tsx2cw4r": {
+                "speaker": "조립",
+                "text": "3D 부트스트랩이 3D 무대를 계약에 꽂는다"
+              },
+              "ln_xvya88uc": {
+                "speaker": "끝",
+                "text": "남은 것만으로 컴파일 · 초록 — 그리고 3D 무대 합류"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_c_s4",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_xawh0ttv",
+      "kind": "dialogue",
+      "name": "imp_k_steps",
+      "layout": {
+        "x": 10200,
+        "y": 6863,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_1wuqinbr",
+            "revision": 1
+          },
+          {
+            "id": "ln_iuu5r81m",
+            "revision": 1
+          },
+          {
+            "id": "ln_dp3p3dzg",
+            "revision": 1
+          },
+          {
+            "id": "ln_ebvchnw8",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_1wuqinbr": {
+                "speaker": "Claude",
+                "text": "파일을 옮기고 참조를 고친다 — Unity를 돌릴 수 없으니 형 이름으로 훑어 빠진 참조를 미리 찾는다"
+              },
+              "ln_iuu5r81m": {
+                "speaker": "소유자",
+                "text": "Unity에서 컴파일 · Test Runner의 EditMode 전부 — 결과를 알려 준다"
+              },
+              "ln_dp3p3dzg": {
+                "speaker": "기준",
+                "text": "오류 0 · 시험 실패 0 — 경고는 적어 둔다"
+              },
+              "ln_ebvchnw8": {
+                "speaker": "되돌리기",
+                "text": "단계마다 커밋 하나 — 깨지면 그 커밋만 되돌린다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_k_steps",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_scvfxhjr",
+      "kind": "dialogue",
+      "name": "imp_k_final",
+      "layout": {
+        "x": 10200,
+        "y": 7291,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_a93srqe1",
+            "revision": 1
+          },
+          {
+            "id": "ln_h52k84ix",
+            "revision": 1
+          },
+          {
+            "id": "ln_rkapb2qx",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_a93srqe1": {
+                "speaker": "참조",
+                "text": "Playback asmdef의 참조에 Stage가 없다 — EditMode 시험이 asmdef 파일을 읽어 지킨다"
+              },
+              "ln_h52k84ix": {
+                "speaker": "시험",
+                "text": "남은 시험이 모두 초록"
+              },
+              "ln_rkapb2qx": {
+                "speaker": "합류 준비",
+                "text": "무대 계약 둘(장면 수명 · 명령 입구)의 3D 구현을 꽂을 자리가 있다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_k_final",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_8aszze0u",
+      "kind": "dialogue",
+      "name": "imp_r_form",
+      "layout": {
+        "x": 10640,
+        "y": 6863,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_fb7qjx88",
+            "revision": 1
+          },
+          {
+            "id": "ln_c9n9pfrk",
+            "revision": 1
+          },
+          {
+            "id": "ln_gi52zwpm",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_fb7qjx88": {
+                "speaker": "자리",
+                "text": "이 장면에 적는다 — 반입할 때마다 카드 하나, docs 파일을 두지 않는다"
+              },
+              "ln_c9n9pfrk": {
+                "speaker": "칸",
+                "text": "날짜 · 저장소 · 브랜치 · 커밋 · 가져온 경로 · 고친 파일과 까닭"
+              },
+              "ln_gi52zwpm": {
+                "speaker": "첫 반입",
+                "text": "아직 — 반입하는 날 카드를 더한다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_r_form",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_xn8u4kd2",
+      "kind": "dialogue",
+      "name": "imp_r_follow",
+      "layout": {
+        "x": 10640,
+        "y": 7181,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_1kvkhmaz",
+            "revision": 1
+          },
+          {
+            "id": "ln_hakbszie",
+            "revision": 1
+          },
+          {
+            "id": "ln_cf9khdfu",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_1kvkhmaz": {
+                "speaker": "원칙",
+                "text": "필요할 때만, 손으로 — 자동으로 따라가지 않는다"
+              },
+              "ln_hakbszie": {
+                "speaker": "볼 때",
+                "text": "재생 · 진행 · 실행기의 버그 고침이면 본다"
+              },
+              "ln_cf9khdfu": {
+                "speaker": "기록",
+                "text": "가져온 커밋과 고친 파일을 판 기록에 한 줄"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "imp_r_follow",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    }
+  ]
+}

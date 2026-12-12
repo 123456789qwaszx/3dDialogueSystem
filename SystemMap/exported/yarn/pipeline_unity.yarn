@@ -1,0 +1,31 @@
+// 장면: 3 Unity 임포트 (unity)
+
+// 에피소드: 캐릭터 FBX
+title: pip_un_model
+---
+Model: Scale Factor 1 · Convert Units 켬 · Blend Shapes 켬 · Read/Write 끔 #line:ln_n121qmym
+Rig: Generic · Avatar Create From This Model · Root node는 Root #line:ln_m7yd2m3t
+Animation: Import Animation 끔 #line:ln_yab33swa
+Materials: 처음엔 그대로 — 셰이더는 얼굴 단계 #line:ln_j20tyt03
+===
+
+// 에피소드: 애니메이션 FBX
+title: pip_un_clip
+---
+Rig: Generic · Copy From Other Avatar — 그 체형 그룹 기준 모델의 아바타 #line:ln_ncfjyu4y
+Root Transform: Rotation · Position Y · Position XZ 셋 모두 Bake Into Pose(ch00_anim_import) #line:ln_h7zft6g8
+pose_: Loop Time · Loop Pose — 루프 일치 표시가 초록인지 #line:ln_iagac2fz
+gest_: Additive Reference Pose를 켜고 기준 프레임 0 #line:ln_rx4csq78
+압축: Anim. Compression Off — 클립이 쌓이면 오차 허용값을 정해 줄인다(ch02_anim_time) #line:ln_frwb3m4j
+프레임: 30fps — 클립 프레임 = 대본 프레임(Nfr) #line:ln_n2audfff
+===
+
+// 에피소드: 모델 프리팹
+title: pip_un_prefab
+---
+Animator: Controller 비움 · Culling Always Animate · Apply Root Motion 끔(ch00_anim_animator) #line:ln_852grimu
+메시: Skinned Mesh Renderer의 Update When Offscreen 켬 #line:ln_8wy8wq8c
+배우: 배우 컴포넌트를 붙인다 — PlayableGraph · 표정 · 시선을 맡는다 #line:ln_pbj6m6sx
+이름: 프리팹 이름 = 모델 키 — 목록에 등록(설계서 6절) #line:ln_rxg6wb5e
+확인: 상주 씬에 놓고 pose_stand_loop 한 번 #line:ln_2971ncnk
+===

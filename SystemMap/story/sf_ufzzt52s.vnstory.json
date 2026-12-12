@@ -1,0 +1,1593 @@
+{
+  "formatVersion": 3,
+  "fileId": "sf_ufzzt52s",
+  "name": "pipeline",
+  "nodes": [
+    {
+      "id": "nd_8tuxcpyw",
+      "kind": "dialogue",
+      "name": "pip_toc",
+      "layout": {
+        "x": 8000,
+        "y": 10639,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_6f7geex6",
+            "revision": 1
+          },
+          {
+            "id": "ln_m6i0u30m",
+            "revision": 1
+          },
+          {
+            "id": "ln_6yp0f91h",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_6f7geex6": {
+                "speaker": "한 줄",
+                "text": "캐릭터 모델 · 애니메이션 클립 · 표정 · 스테이지를 만들고 들이는 규칙 — 보고 그대로 따라 할 수 있게"
+              },
+              "ln_m6i0u30m": {
+                "speaker": "차례",
+                "text": "1 표준 스켈레톤 → 2 모델 변환 → 3 Unity 임포트 → 4 클립 → 5 표정 → 6 스테이지와 세트 → 7 폴더와 git"
+              },
+              "ln_6yp0f91h": {
+                "speaker": "상태",
+                "text": "초안(12-13) — 조인트 대응 · FBX 설정 · 배율은 스파이크 2 뒤 확정"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_toc",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_22uccpbz",
+      "kind": "dialogue",
+      "name": "pip_sk_def",
+      "layout": {
+        "x": 8440,
+        "y": 10639,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_64i4y4hj",
+            "revision": 1
+          },
+          {
+            "id": "ln_53peksgh",
+            "revision": 1
+          },
+          {
+            "id": "ln_wakm8avi",
+            "revision": 1
+          },
+          {
+            "id": "ln_8magkjai",
+            "revision": 1
+          },
+          {
+            "id": "ln_zn6ugi17",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_64i4y4hj": {
+                "speaker": "뜻",
+                "text": "조인트 이름 · 계층 · 로컬 축을 모든 캐릭터가 같게, 뼈 길이만 다르게(ch02_anim_rig)"
+              },
+              "ln_53peksgh": {
+                "speaker": "정의서",
+                "text": "대응표 하나 — 표준 이름과 MMD 본 이름의 짝, 이 표가 곧 표준 스켈레톤(ch02_char_skeleton)"
+              },
+              "ln_wakm8avi": {
+                "speaker": "공용 범위",
+                "text": "몸통 · 팔 · 다리 · 손가락 · 머리 · 눈 — 흔들림 본은 캐릭터마다 자유"
+              },
+              "ln_8magkjai": {
+                "speaker": "바인드",
+                "text": "A 포즈(ch02_char_bind)"
+              },
+              "ln_zn6ugi17": {
+                "speaker": "원점",
+                "text": "루트는 발 사이 바닥 · 정면 +Z"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_sk_def",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_vq70f6um",
+      "kind": "dialogue",
+      "name": "pip_sk_body",
+      "layout": {
+        "x": 8440,
+        "y": 11117,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_fc4sr7pa",
+            "revision": 1
+          },
+          {
+            "id": "ln_7cz1ekbz",
+            "revision": 1
+          },
+          {
+            "id": "ln_hfkjetjh",
+            "revision": 1
+          },
+          {
+            "id": "ln_sttfzv0z",
+            "revision": 1
+          },
+          {
+            "id": "ln_q3zrc8xm",
+            "revision": 1
+          },
+          {
+            "id": "ln_41dbsfyv",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_fc4sr7pa": {
+                "speaker": "Root",
+                "text": "발 사이 바닥 — MMD 全ての親, 없으면 새로 만든다"
+              },
+              "ln_7cz1ekbz": {
+                "speaker": "Hips",
+                "text": "골반 — MMD 下半身, センター · グルーブ의 움직임을 여기로 합친다"
+              },
+              "ln_hfkjetjh": {
+                "speaker": "Spine · Chest",
+                "text": "MMD 上半身 · 上半身2 — 上半身을 Hips 아래로 옮긴다"
+              },
+              "ln_sttfzv0z": {
+                "speaker": "Neck · Head",
+                "text": "MMD 首 · 頭"
+              },
+              "ln_q3zrc8xm": {
+                "speaker": "Eye_L · Eye_R",
+                "text": "MMD 左目 · 右目"
+              },
+              "ln_41dbsfyv": {
+                "speaker": "스파이크 뒤",
+                "text": "センター · グルーブ를 합치는 법과 上半身을 옮긴 뒤의 변형(스파이크 2)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_sk_body",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_zx6gvnav",
+      "kind": "dialogue",
+      "name": "pip_sk_limbs",
+      "layout": {
+        "x": 8440,
+        "y": 11567,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_47xpcjz5",
+            "revision": 1
+          },
+          {
+            "id": "ln_2agbkf97",
+            "revision": 1
+          },
+          {
+            "id": "ln_qmm31ze8",
+            "revision": 1
+          },
+          {
+            "id": "ln_khr6e067",
+            "revision": 1
+          },
+          {
+            "id": "ln_48tkc4d4",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_47xpcjz5": {
+                "speaker": "팔",
+                "text": "Shoulder · UpperArm · LowerArm · Hand에 _L · _R — MMD 左肩 · 左腕 · 左ひじ · 左手首"
+              },
+              "ln_2agbkf97": {
+                "speaker": "다리",
+                "text": "UpperLeg · LowerLeg · Foot · Toes에 _L · _R — MMD 左足 · 左ひざ · 左足首 · 左つま先"
+              },
+              "ln_qmm31ze8": {
+                "speaker": "걷는 본",
+                "text": "IK 본(足ＩＫ · つま先ＩＫ)과 보조 본(肩P 등)"
+              },
+              "ln_khr6e067": {
+                "speaker": "D 본",
+                "text": "足D · ひざD · 足首D가 변형을 맡는 모델은 D 본을 남겨 표준 이름을 준다 — 스파이크 2에서 확인"
+              },
+              "ln_48tkc4d4": {
+                "speaker": "비틀림 본",
+                "text": "腕捩 · 手捩는 가중치를 부모로 합쳐 걷는다 — 손목이 거칠면 표준에 Twist를 더할지 정할 것"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_sk_limbs",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_rv38rbs2",
+      "kind": "dialogue",
+      "name": "pip_sk_fingers",
+      "layout": {
+        "x": 8440,
+        "y": 12083,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_d1y848z7",
+            "revision": 1
+          },
+          {
+            "id": "ln_8n1t1211",
+            "revision": 1
+          },
+          {
+            "id": "ln_tev7r1zf",
+            "revision": 1
+          },
+          {
+            "id": "ln_kdcx1zhb",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_d1y848z7": {
+                "speaker": "이름",
+                "text": "Thumb1 ~ 3 · Index1 ~ 3 · Middle1 ~ 3 · Ring1 ~ 3 · Little1 ~ 3에 _L · _R"
+              },
+              "ln_8n1t1211": {
+                "speaker": "MMD",
+                "text": "左親指０ ~ ２ · 左人指１ ~ ３ · 左中指１ ~ ３ · 左薬指１ ~ ３ · 左小指１ ~ ３"
+              },
+              "ln_tev7r1zf": {
+                "speaker": "엄지",
+                "text": "親指０이 있는 모델과 없는 모델이 있다 — Thumb1에 무엇을 대응할지 스파이크 2에서"
+              },
+              "ln_kdcx1zhb": {
+                "speaker": "이름 낱말",
+                "text": "Unity Humanoid의 뼈 이름 낱말을 따른다 — Humanoid는 쓰지 않지만 사람이 읽기 쉽다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_sk_fingers",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_yq9b8gau",
+      "kind": "dialogue",
+      "name": "pip_sk_axes",
+      "layout": {
+        "x": 8440,
+        "y": 12577,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_za6e25zy",
+            "revision": 1
+          },
+          {
+            "id": "ln_hjmtvefj",
+            "revision": 1
+          },
+          {
+            "id": "ln_2rf9tv6d",
+            "revision": 1
+          },
+          {
+            "id": "ln_uu8edb0r",
+            "revision": 1
+          },
+          {
+            "id": "ln_70hq7yaq",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_za6e25zy": {
+                "speaker": "단위",
+                "text": "Maya cm · Blender와 Unity m — 임포트에서 m로, 스케일 키 없음"
+              },
+              "ln_hjmtvefj": {
+                "speaker": "MMD 배율",
+                "text": "확인할 것 — mmd_tools로 가져올 때 MMD 단위를 m로 바꾸는 배율(흔히 0.08)"
+              },
+              "ln_2rf9tv6d": {
+                "speaker": "로컬 축",
+                "text": "정할 것 — 같은 이름의 조인트는 모든 캐릭터에서 축이 같아야 클립을 나눠 쓴다, 정리 스크립트가 맞춘다"
+              },
+              "ln_uu8edb0r": {
+                "speaker": "좌우",
+                "text": "정할 것 — 대칭 축 규칙, Maya 미러와 맞춘다"
+              },
+              "ln_70hq7yaq": {
+                "speaker": "확인",
+                "text": "Maya에서 두 캐릭터에 같은 회전값을 줘 같은 자세가 되는지(ch02_char_groups)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_sk_axes",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_c805k4d3",
+      "kind": "dialogue",
+      "name": "pip_cv_steps",
+      "layout": {
+        "x": 8880,
+        "y": 10639,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_wvz3em3r",
+            "revision": 1
+          },
+          {
+            "id": "ln_ujd87zu8",
+            "revision": 1
+          },
+          {
+            "id": "ln_itdsky94",
+            "revision": 1
+          },
+          {
+            "id": "ln_2sg3fycm",
+            "revision": 1
+          },
+          {
+            "id": "ln_dw17zkmb",
+            "revision": 1
+          },
+          {
+            "id": "ln_gpp0dszr",
+            "revision": 1
+          },
+          {
+            "id": "ln_5k8a2846",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_wvz3em3r": {
+                "speaker": "1 조건",
+                "text": "후보의 규약을 조건표에 — 프로그램 · 개조 · 배포 · 상업 · 표현 제한(ch02_char_search)"
+              },
+              "ln_ujd87zu8": {
+                "speaker": "2 가져오기",
+                "text": "Blender + mmd_tools로 PMX"
+              },
+              "ln_itdsky94": {
+                "speaker": "3 정리",
+                "text": "정리 스크립트 하나 — 변형 본만 · 이름 대응 · 계층 고침 · 흔들림 본 따로 · 루트와 원점"
+              },
+              "ln_2sg3fycm": {
+                "speaker": "4 보고서",
+                "text": "본 목록이 대응표와 같은지 · A 포즈인지 · 정면 +Z인지 — 스크립트가 보고서를 낸다"
+              },
+              "ln_dw17zkmb": {
+                "speaker": "5 내보내기",
+                "text": "FBX — 이 절의 설정 카드"
+              },
+              "ln_gpp0dszr": {
+                "speaker": "6 들이기",
+                "text": "Assets/_LocalModels/모델키/ — git에 올리지 않는다"
+              },
+              "ln_5k8a2846": {
+                "speaker": "손으로 하지 않는다",
+                "text": "모델마다 같은 스크립트 — 고칠 것은 스크립트를 고친다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_cv_steps",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_hfn2j51c",
+      "kind": "dialogue",
+      "name": "pip_cv_script",
+      "layout": {
+        "x": 8880,
+        "y": 11199,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_ztdhhihf",
+            "revision": 1
+          },
+          {
+            "id": "ln_eye9ss8w",
+            "revision": 1
+          },
+          {
+            "id": "ln_jh3iisk7",
+            "revision": 1
+          },
+          {
+            "id": "ln_5n64uikf",
+            "revision": 1
+          },
+          {
+            "id": "ln_r8itmg75",
+            "revision": 1
+          },
+          {
+            "id": "ln_hzdqd3iy",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_ztdhhihf": {
+                "speaker": "본",
+                "text": "IK · 보조 본 걷기 · 비틀림 가중치 합치기 · 표준 이름으로 바꾸기 · 계층 고치기"
+              },
+              "ln_eye9ss8w": {
+                "speaker": "흔들림 본",
+                "text": "머리카락 · 치마 · 장식 — 표준 밖 이름 그대로, 표준 조인트 아래에 남긴다"
+              },
+              "ln_jh3iisk7": {
+                "speaker": "모핑",
+                "text": "이름 목록을 보고서에 — 표정 대응표는 얼굴 단계(5절)"
+              },
+              "ln_5n64uikf": {
+                "speaker": "재질",
+                "text": "그대로 — 셰이더는 얼굴 단계"
+              },
+              "ln_r8itmg75": {
+                "speaker": "보고서",
+                "text": "본 수 · 걷은 본 · 짝이 없는 표준 조인트 · 모핑 목록 · 키(m)"
+              },
+              "ln_hzdqd3iy": {
+                "speaker": "정할 것",
+                "text": "스크립트를 둘 자리 — 제안: 이 저장소의 Tools/blender"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_cv_script",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_sq1dymm4",
+      "kind": "dialogue",
+      "name": "pip_cv_fbx",
+      "layout": {
+        "x": 8880,
+        "y": 11693,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_9qm08z8i",
+            "revision": 1
+          },
+          {
+            "id": "ln_kum7wgeq",
+            "revision": 1
+          },
+          {
+            "id": "ln_7kxmn1r9",
+            "revision": 1
+          },
+          {
+            "id": "ln_93q5r5u3",
+            "revision": 1
+          },
+          {
+            "id": "ln_h4svj9iv",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_9qm08z8i": {
+                "speaker": "축",
+                "text": "Unity에서 정면 +Z · 위 +Y가 되게 — Blender의 Forward · Up 값은 스파이크에서 정한다"
+              },
+              "ln_kum7wgeq": {
+                "speaker": "배율",
+                "text": "Unity Scale Factor 1에서 키가 맞게 — Apply Scalings 값은 스파이크에서"
+              },
+              "ln_7kxmn1r9": {
+                "speaker": "Leaf Bones",
+                "text": "끈다 — 끝 본이 더 생기지 않게"
+              },
+              "ln_93q5r5u3": {
+                "speaker": "캐릭터 FBX",
+                "text": "메시 + 스켈레톤 + 블렌드셰이프, 애니메이션 없음"
+              },
+              "ln_h4svj9iv": {
+                "speaker": "애니메이션 FBX",
+                "text": "스켈레톤 + 구운 키, 클립 하나에 파일 하나 — Maya에서(4절)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_cv_fbx",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_jtrcirgf",
+      "kind": "dialogue",
+      "name": "pip_un_model",
+      "layout": {
+        "x": 9320,
+        "y": 10639,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_n121qmym",
+            "revision": 1
+          },
+          {
+            "id": "ln_m7yd2m3t",
+            "revision": 1
+          },
+          {
+            "id": "ln_yab33swa",
+            "revision": 1
+          },
+          {
+            "id": "ln_j20tyt03",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_n121qmym": {
+                "speaker": "Model",
+                "text": "Scale Factor 1 · Convert Units 켬 · Blend Shapes 켬 · Read/Write 끔"
+              },
+              "ln_m7yd2m3t": {
+                "speaker": "Rig",
+                "text": "Generic · Avatar Create From This Model · Root node는 Root"
+              },
+              "ln_yab33swa": {
+                "speaker": "Animation",
+                "text": "Import Animation 끔"
+              },
+              "ln_j20tyt03": {
+                "speaker": "Materials",
+                "text": "처음엔 그대로 — 셰이더는 얼굴 단계"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_un_model",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ah11r9ce",
+      "kind": "dialogue",
+      "name": "pip_un_clip",
+      "layout": {
+        "x": 9320,
+        "y": 11067,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_ncfjyu4y",
+            "revision": 1
+          },
+          {
+            "id": "ln_h7zft6g8",
+            "revision": 1
+          },
+          {
+            "id": "ln_iagac2fz",
+            "revision": 1
+          },
+          {
+            "id": "ln_rx4csq78",
+            "revision": 1
+          },
+          {
+            "id": "ln_frwb3m4j",
+            "revision": 1
+          },
+          {
+            "id": "ln_n2audfff",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_ncfjyu4y": {
+                "speaker": "Rig",
+                "text": "Generic · Copy From Other Avatar — 그 체형 그룹 기준 모델의 아바타"
+              },
+              "ln_h7zft6g8": {
+                "speaker": "Root Transform",
+                "text": "Rotation · Position Y · Position XZ 셋 모두 Bake Into Pose(ch00_anim_import)"
+              },
+              "ln_iagac2fz": {
+                "speaker": "pose_",
+                "text": "Loop Time · Loop Pose — 루프 일치 표시가 초록인지"
+              },
+              "ln_rx4csq78": {
+                "speaker": "gest_",
+                "text": "Additive Reference Pose를 켜고 기준 프레임 0"
+              },
+              "ln_frwb3m4j": {
+                "speaker": "압축",
+                "text": "Anim. Compression Off — 클립이 쌓이면 오차 허용값을 정해 줄인다(ch02_anim_time)"
+              },
+              "ln_n2audfff": {
+                "speaker": "프레임",
+                "text": "30fps — 클립 프레임 = 대본 프레임(Nfr)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_un_clip",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_f9883h5h",
+      "kind": "dialogue",
+      "name": "pip_un_prefab",
+      "layout": {
+        "x": 9320,
+        "y": 11627,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_852grimu",
+            "revision": 1
+          },
+          {
+            "id": "ln_8wy8wq8c",
+            "revision": 1
+          },
+          {
+            "id": "ln_pbj6m6sx",
+            "revision": 1
+          },
+          {
+            "id": "ln_rxg6wb5e",
+            "revision": 1
+          },
+          {
+            "id": "ln_2971ncnk",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_852grimu": {
+                "speaker": "Animator",
+                "text": "Controller 비움 · Culling Always Animate · Apply Root Motion 끔(ch00_anim_animator)"
+              },
+              "ln_8wy8wq8c": {
+                "speaker": "메시",
+                "text": "Skinned Mesh Renderer의 Update When Offscreen 켬"
+              },
+              "ln_pbj6m6sx": {
+                "speaker": "배우",
+                "text": "배우 컴포넌트를 붙인다 — PlayableGraph · 표정 · 시선을 맡는다"
+              },
+              "ln_rxg6wb5e": {
+                "speaker": "이름",
+                "text": "프리팹 이름 = 모델 키 — 목록에 등록(설계서 6절)"
+              },
+              "ln_2971ncnk": {
+                "speaker": "확인",
+                "text": "상주 씬에 놓고 pose_stand_loop 한 번"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_un_prefab",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_hybb3jwu",
+      "kind": "dialogue",
+      "name": "pip_cl_names",
+      "layout": {
+        "x": 9760,
+        "y": 10639,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_bb5e31d8",
+            "revision": 1
+          },
+          {
+            "id": "ln_mpg58iek",
+            "revision": 1
+          },
+          {
+            "id": "ln_4n634k31",
+            "revision": 1
+          },
+          {
+            "id": "ln_e6ez9ric",
+            "revision": 1
+          },
+          {
+            "id": "ln_bbk232cb",
+            "revision": 1
+          },
+          {
+            "id": "ln_46i8bh38",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_bb5e31d8": {
+                "speaker": "꼴",
+                "text": "종류_내용_변형 — 소문자 · 밑줄"
+              },
+              "ln_mpg58iek": {
+                "speaker": "포즈",
+                "text": "pose_내용_loop — 예 pose_stand_loop · pose_hands_hip_loop"
+              },
+              "ln_4n634k31": {
+                "speaker": "전환",
+                "text": "trans_A_to_B — 예 trans_stand_to_hands_hip"
+              },
+              "ln_e6ez9ric": {
+                "speaker": "몸짓",
+                "text": "gest_내용_add — 예 gest_nod_add"
+              },
+              "ln_bbk232cb": {
+                "speaker": "파일",
+                "text": "파일 이름 = 클립 이름, 파일 하나에 클립 하나"
+              },
+              "ln_46i8bh38": {
+                "speaker": "정할 것",
+                "text": "대본에 _loop · _add까지 쓰나(설계서 12절)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_cl_names",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ijegttde",
+      "kind": "dialogue",
+      "name": "pip_cl_folders",
+      "layout": {
+        "x": 9760,
+        "y": 11111,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_jm3bhctc",
+            "revision": 1
+          },
+          {
+            "id": "ln_dj8n4wgz",
+            "revision": 1
+          },
+          {
+            "id": "ln_zbmf630p",
+            "revision": 1
+          },
+          {
+            "id": "ln_wwtjbwn4",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_jm3bhctc": {
+                "speaker": "그룹",
+                "text": "Content/Clips/groups/그룹/ — 그 체형 그룹이 함께 쓰는 클립"
+              },
+              "ln_dj8n4wgz": {
+                "speaker": "전용",
+                "text": "Content/Clips/chars/캐릭터키/ — 그 캐릭터만의 클립, 같은 이름이면 그룹 것보다 먼저"
+              },
+              "ln_zbmf630p": {
+                "speaker": "찾기",
+                "text": "전용 → 그룹 → 오류(ch02_anim_select)"
+              },
+              "ln_wwtjbwn4": {
+                "speaker": "M1",
+                "text": "Mixamo 클립은 groups/m1/에 — M1 뒤에 버린다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_cl_folders",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_qsb5y5iu",
+      "kind": "dialogue",
+      "name": "pip_cl_maya",
+      "layout": {
+        "x": 9760,
+        "y": 11517,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_yjgy796a",
+            "revision": 1
+          },
+          {
+            "id": "ln_9y7xpjk7",
+            "revision": 1
+          },
+          {
+            "id": "ln_8r1anyhx",
+            "revision": 1
+          },
+          {
+            "id": "ln_6xipsjdj",
+            "revision": 1
+          },
+          {
+            "id": "ln_6quj8hbw",
+            "revision": 1
+          },
+          {
+            "id": "ln_6w4buckp",
+            "revision": 1
+          },
+          {
+            "id": "ln_3mkrx43b",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_yjgy796a": {
+                "speaker": "장면",
+                "text": "그 체형 그룹의 기준 캐릭터에 키를 준다"
+              },
+              "ln_9y7xpjk7": {
+                "speaker": "프레임",
+                "text": "30fps — Maya 시간 단위를 ntsc(30fps)로"
+              },
+              "ln_8r1anyhx": {
+                "speaker": "포즈 루프",
+                "text": "첫 프레임 = 끝 프레임"
+              },
+              "ln_6xipsjdj": {
+                "speaker": "전환",
+                "text": "끝 프레임 = 도착 포즈 루프의 첫 프레임"
+              },
+              "ln_6quj8hbw": {
+                "speaker": "몸짓",
+                "text": "프레임 0에 기준 포즈, 그 뒤 움직임 — Unity가 차이만 쓴다"
+              },
+              "ln_6w4buckp": {
+                "speaker": "굽기",
+                "text": "컨트롤 리그를 조인트에 굽고 조인트만 FBX로 — 스케일 키 없음"
+              },
+              "ln_3mkrx43b": {
+                "speaker": "체형 그룹 둘",
+                "text": "HumanIK로 옮기고 다듬어 그 그룹 기준 캐릭터에 굽는다(ch02_anim_rig)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_cl_maya",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_xzs7xhm6",
+      "kind": "dialogue",
+      "name": "pip_cl_m1",
+      "layout": {
+        "x": 9760,
+        "y": 12033,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_kkewpgqg",
+            "revision": 1
+          },
+          {
+            "id": "ln_zd13nhnc",
+            "revision": 1
+          },
+          {
+            "id": "ln_s65bc7us",
+            "revision": 1
+          },
+          {
+            "id": "ln_p7bs1rep",
+            "revision": 1
+          },
+          {
+            "id": "ln_mhs7tpfx",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_kkewpgqg": {
+                "speaker": "캐릭터",
+                "text": "Mixamo 캐릭터 둘 — 체형이 비슷한 둘(ch02_char_m1)"
+              },
+              "ln_zd13nhnc": {
+                "speaker": "클립",
+                "text": "pose_stand_loop · pose_talk_loop · trans_stand_to_hands_hip · pose_hands_hip_loop · gest_nod_add"
+              },
+              "ln_s65bc7us": {
+                "speaker": "받기",
+                "text": "FBX · 30fps · 제자리 동작은 In Place — 확인할 것: Keyframe Reduction을 끌 수 있는지"
+              },
+              "ln_p7bs1rep": {
+                "speaker": "이름",
+                "text": "받은 파일을 위 이름으로 바꾼다 — 맞는 동작이 없으면 가장 가까운 것을 그 이름으로"
+              },
+              "ln_mhs7tpfx": {
+                "speaker": "버림",
+                "text": "표준 스켈레톤과 경로가 달라 M2로 옮겨지지 않는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_cl_m1",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_rmvq8567",
+      "kind": "dialogue",
+      "name": "pip_fc_set",
+      "layout": {
+        "x": 10200,
+        "y": 10639,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_6peczqk4",
+            "revision": 1
+          },
+          {
+            "id": "ln_prdd7t0k",
+            "revision": 1
+          },
+          {
+            "id": "ln_pjjgn0xi",
+            "revision": 1
+          },
+          {
+            "id": "ln_wvixhjnw",
+            "revision": 1
+          },
+          {
+            "id": "ln_rwb398sw",
+            "revision": 1
+          },
+          {
+            "id": "ln_f9f4svtp",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_6peczqk4": {
+                "speaker": "뜻",
+                "text": "대본은 표준 표정 이름만 쓴다 — 캐릭터마다 대응표가 이름을 그 모델의 블렌드셰이프 값으로 바꾼다"
+              },
+              "ln_prdd7t0k": {
+                "speaker": "이름",
+                "text": "정할 것 — 제안: neutral · smile · sad · angry · surprise · troubled · blink · mouth_a · mouth_i · mouth_u · mouth_e · mouth_o"
+              },
+              "ln_pjjgn0xi": {
+                "speaker": "MMD 예",
+                "text": "まばたき → blink · あ い う え お → mouth_ 다섯 · 笑い → smile — 모델마다 다를 수 있다"
+              },
+              "ln_wvixhjnw": {
+                "speaker": "섞기",
+                "text": "표정 하나 = 블렌드셰이프 여럿의 값 — 대응표가 갖는다"
+              },
+              "ln_rwb398sw": {
+                "speaker": "립싱크",
+                "text": "mouth_ 다섯을 쓴다(uLipSync — 얼굴 단계)"
+              },
+              "ln_f9f4svtp": {
+                "speaker": "M1",
+                "text": "Mixamo 캐릭터는 얼굴 블렌드셰이프가 대개 없다 — face는 받기만 하고 그리지 않는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_fc_set",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_zipa67n5",
+      "kind": "dialogue",
+      "name": "pip_st_make",
+      "layout": {
+        "x": 10640,
+        "y": 10639,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_jr7d3qnb",
+            "revision": 1
+          },
+          {
+            "id": "ln_86ccc08m",
+            "revision": 1
+          },
+          {
+            "id": "ln_2rihkqmp",
+            "revision": 1
+          },
+          {
+            "id": "ln_c6crdsfh",
+            "revision": 1
+          },
+          {
+            "id": "ln_8z2rd4bp",
+            "revision": 1
+          },
+          {
+            "id": "ln_cs1hweip",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_jr7d3qnb": {
+                "speaker": "1",
+                "text": "세트 씬을 연다"
+              },
+              "ln_86ccc08m": {
+                "speaker": "2",
+                "text": "스테이지 프리팹을 놓는다 — 대화 장소마다 하나 이상"
+              },
+              "ln_2rihkqmp": {
+                "speaker": "3",
+                "text": "마크를 놓는다 — 서로 마주 보게, 바닥 높이에"
+              },
+              "ln_c6crdsfh": {
+                "speaker": "4",
+                "text": "견본 배우를 마크에 세워 본다(에디터 도구)"
+              },
+              "ln_8z2rd4bp": {
+                "speaker": "5",
+                "text": "카메라 자리를 만든다 — 이름 규칙대로, 대화 장면 하나에 대여섯"
+              },
+              "ln_cs1hweip": {
+                "speaker": "6",
+                "text": "16:9 안전 영역 · 180도 규칙 · 렌즈 범위를 확인하고 저장"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_st_make",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_9ej4xvkj",
+      "kind": "dialogue",
+      "name": "pip_st_names",
+      "layout": {
+        "x": 10640,
+        "y": 11089,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_fi1i6w2x",
+            "revision": 1
+          },
+          {
+            "id": "ln_7brcbpwa",
+            "revision": 1
+          },
+          {
+            "id": "ln_fedf78wb",
+            "revision": 1
+          },
+          {
+            "id": "ln_8pzv5vez",
+            "revision": 1
+          },
+          {
+            "id": "ln_ztpmek1m",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_fi1i6w2x": {
+                "speaker": "세트 키",
+                "text": "소문자 · 밑줄 — 예 riverside, 씬 이름과 같다"
+              },
+              "ln_7brcbpwa": {
+                "speaker": "스테이지",
+                "text": "장소_글자 — 예 campfire_a"
+              },
+              "ln_fedf78wb": {
+                "speaker": "마크",
+                "text": "talk_a · talk_b … — 스테이지 안에서 유일"
+              },
+              "ln_8pzv5vez": {
+                "speaker": "카메라 자리",
+                "text": "마크.크기 — talk_a.close · talk_a.default · talk_a.wide, 둘을 묶으면 two_shot · ots_talk_a(talk_a를 어깨 너머로 잡는다)"
+              },
+              "ln_ztpmek1m": {
+                "speaker": "배우 이름으로",
+                "text": "제안 — 대본의 miti.close는 miti가 선 마크(talk_a)의 talk_a.close로 바꿔 찾는다(ch02_cam_names의 예는 배우 이름이었다)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_st_names",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_8hqgmvh9",
+      "kind": "dialogue",
+      "name": "pip_st_lens",
+      "layout": {
+        "x": 10640,
+        "y": 11627,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_rmcu6vvw",
+            "revision": 1
+          },
+          {
+            "id": "ln_gkucvqti",
+            "revision": 1
+          },
+          {
+            "id": "ln_m18i87bu",
+            "revision": 1
+          },
+          {
+            "id": "ln_78dt72i2",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_rmcu6vvw": {
+                "speaker": "렌즈",
+                "text": "클로즈업 50 ~ 85mm · 어깨 너머 35 ~ 50 · 투샷 28 ~ 35(ch00_render_camera)"
+              },
+              "ln_gkucvqti": {
+                "speaker": "높이",
+                "text": "눈높이 근처 — 인물 정의의 eye"
+              },
+              "ln_m18i87bu": {
+                "speaker": "180도",
+                "text": "대화 축의 한쪽에만(ch01_shot_ots)"
+              },
+              "ln_78dt72i2": {
+                "speaker": "초점",
+                "text": "화자의 눈까지 거리 — 조리개는 배경이 흐려질 만큼, 제안: f2 ~ 4에서 시작"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_st_lens",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_yn9vwc5h",
+      "kind": "dialogue",
+      "name": "pip_fd_tree",
+      "layout": {
+        "x": 11080,
+        "y": 10639,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_v8rbtp82",
+            "revision": 1
+          },
+          {
+            "id": "ln_z1gm6e8y",
+            "revision": 1
+          },
+          {
+            "id": "ln_sr0szq51",
+            "revision": 1
+          },
+          {
+            "id": "ln_j5xbii10",
+            "revision": 1
+          },
+          {
+            "id": "ln_v44vnj86",
+            "revision": 1
+          },
+          {
+            "id": "ln_2trbebk6",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_v8rbtp82": {
+                "speaker": "반입물",
+                "text": "Assets/Ked.Presentation · Assets/Ked.CommandExecutor · Assets/Ked.Progression — 원본 경로(반입 명세)"
+              },
+              "ln_z1gm6e8y": {
+                "speaker": "코드",
+                "text": "Assets/_Project/Runtime · Editor · Tests/PlayMode"
+              },
+              "ln_sr0szq51": {
+                "speaker": "견본",
+                "text": "Assets/_Project/Samples — 견본 씬 · 견본 대본"
+              },
+              "ln_j5xbii10": {
+                "speaker": "내용",
+                "text": "Assets/_Project/Content — Characters · Clips/groups · Clips/chars · Sets · Stages · Catalog"
+              },
+              "ln_v44vnj86": {
+                "speaker": "로컬 모델",
+                "text": "Assets/_LocalModels/모델키/ — 모델 프리팹도 여기, git 제외"
+              },
+              "ln_2trbebk6": {
+                "speaker": "정할 것",
+                "text": "Blender 정리 스크립트 자리 · 견본 스토리 폴더(Story Director 프로젝트와 내보낸 진행 JSON · yarn) 자리"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_fd_tree",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_2z1890r4",
+      "kind": "dialogue",
+      "name": "pip_fd_git",
+      "layout": {
+        "x": 11080,
+        "y": 11287,
+        "width": 400,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_3fhyrmtg",
+            "revision": 1
+          },
+          {
+            "id": "ln_9pe4iw9f",
+            "revision": 1
+          },
+          {
+            "id": "ln_520ggyix",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_3fhyrmtg": {
+                "speaker": "올리지 않는 것",
+                "text": "공개 모델과 그 파생(FBX · 텍스처 · 프리팹) — _LocalModels 안에만"
+              },
+              "ln_9pe4iw9f": {
+                "speaker": "주의",
+                "text": "목록 · 세트 씬이 로컬 모델을 가리키면 없는 컴퓨터에서 빠진 참조로 보인다 — 알림으로 다룬다"
+              },
+              "ln_520ggyix": {
+                "speaker": "LFS",
+                "text": "올리는 FBX · 텍스처 · 음성만(ch00_proj_git)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "pip_fd_git",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    }
+  ]
+}

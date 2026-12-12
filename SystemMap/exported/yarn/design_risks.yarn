@@ -1,0 +1,52 @@
+// 장면: 9 위험 가정과 스파이크 (risks)
+
+// 에피소드: 위험 가정 넷
+title: dsn_risk_list
+---
+1 결정성: 수동 평가한 PlayableGraph가 같은 줄 · 같은 시간에 같은 포즈를 낸다 — 걸린 곳: 계약 3 · 7절 #line:ln_abzb7s48
+2 모델: MMD → Blender → FBX를 Generic으로 들여도 본 · 스키닝 · 모핑이 깨지지 않는다 — 걸린 곳: 파이프라인 명세 #line:ln_mt5842w2
+3 세트 대기: Additive 세트를 여는 동안 재생을 세워도 되감기 · 시크 · 정지와 부딪치지 않는다 — 걸린 곳: 계약 1 #line:ln_d9vh6uxx
+4 초점: 상주 씬 Volume의 피사계 심도를 줄마다 써도 된다 — 걸린 곳: focus 명령 · 카메라 자리 #line:ln_mf6x8q5w
+차례: 1 · 4는 Mixamo로, 3은 재생 없이, 2는 후보 모델 하나로 — 서로 기다리지 않는다 #line:ln_ezm8pzqv
+===
+
+// 에피소드: 스파이크 1 — 수동 평가의 결정성
+title: dsn_spike_1
+---
+질문: 같은 클립 · 같은 시각이면 같은 포즈인가, 줄 머리에 위상을 0으로 돌릴 때 튐이 보이나 #line:ln_5i1muptp
+만들 것: Mixamo 배우 하나 · PlayableGraph(포즈 루프 + 전환 + Additive 몸짓) · 수동 Evaluate · 시크 단추 #line:ln_athg6av6
+재는 것: 순서대로 재생과 바로 시크의 본 값 차이 · 0.2초 블렌드의 튐(눈) · Additive 기준 포즈 #line:ln_iuvwhrkj
+통과: 본 값 차이가 허용 오차 안, 튐이 눈에 띄지 않는다 #line:ln_8jrxs5r3
+실패하면: 오차가 크면 평가 차례와 압축을 본다, 튐이 보이면 블렌드 길이나 위상 규칙을 다시 정한다 #line:ln_9urkz213
+===
+
+// 에피소드: 스파이크 2 — 모델 변환
+title: dsn_spike_2
+---
+질문: 공개 MMD 모델 하나를 표준 스켈레톤 FBX로 바꿔 Generic으로 들일 수 있나 #line:ln_ci17ufuh
+만들 것: Blender(mmd_tools) 가져오기 · 정리 스크립트 첫판 · FBX · Unity 임포트 · 본을 손으로 돌려 포즈 하나 #line:ln_iw2gf9i0
+재는 것: 본 수 · 이름 · 축 · 단위 · A 포즈 · 모핑 이름 · 재질 구성 · FBX 축과 배율 값 #line:ln_31sgw2jg
+통과: Unity에서 깨진 스키닝 없이 서고 포즈 하나를 받는다 #line:ln_m7dfbvuu
+실패하면: 그 후보를 빼고 조건표에 까닭을 적는다 — 둘째 후보로 #line:ln_f9smus3e
+정하는 것: 파이프라인 명세의 「스파이크 뒤」 — 조인트 대응 · FBX 설정 · MMD 배율 #line:ln_sj96tt7r
+===
+
+// 에피소드: 스파이크 3 — 세트를 여는 동안의 대기
+title: dsn_spike_3
+---
+질문: 장면 머리의 set이 비동기로 씬을 여는 동안 재생을 세우고, 그 사이 되감기 · 정지가 와도 깨지지 않나 #line:ln_2gf4w4sn
+만들 것: 세트 씬 둘 · 반입 전이라 가짜 재생 루프(명령 · 압축 · 정지 흉내) — 반입 뒤 진짜로 다시 #line:ln_364wf9zc
+재는 것: 여는 중 정지 · 여는 중 되감기 · 같은 세트 다시 · 다른 세트로 바꾸기 #line:ln_3sgua8cd
+통과: 씬이 겹쳐 열리지 않고 · 정지 뒤 남는 것이 없고 · 다시 단 화면이 같다 #line:ln_7sq73qrn
+정하는 것: 대기를 명령으로 할지 장면 열기 쪽에 둘지(계약 1) #line:ln_up5yjqg3
+===
+
+// 에피소드: 스파이크 4 — 줄마다 초점
+title: dsn_spike_4
+---
+질문: 상주 씬의 우선순위 높은 Volume에 무대가 Depth of Field 값을 매 프레임 써도 되나 #line:ln_gwdrpn0m
+만들 것: URP Volume(Bokeh) · 카메라 자리 둘 · 초점 거리 블렌드 #line:ln_eq7d41bq
+재는 것: 그 프레임에 바로 반영되나 · 세트 씬의 Volume과 겹칠 때 어느 것이 이기나 · 비용 #line:ln_63i926bz
+통과: 컷 첫 프레임부터 맞는 초점, 세트 Volume과 섞이지 않는다 #line:ln_353126qa
+실패하면: 카메라에 붙은 Volume을 쓰거나 Gaussian으로 #line:ln_daz5ccnf
+===

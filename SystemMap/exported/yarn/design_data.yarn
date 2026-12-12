@@ -1,0 +1,101 @@
+// 장면: 6 데이터 꼴 (data)
+
+// 에피소드: 명령 표 — 장면 머리 (M1)
+title: dsn_d_head
+---
+자리: 첫 줄의 앞 앵커 in(ch02_actor_cast) #line:ln_a0pwqqvp
+set 세트키: 세트 씬을 연다 — 같으면 그대로, 다 열릴 때까지 재생 대기 #line:ln_6uuce0in
+stage 스테이지: 이번 장면의 스테이지 프리팹(세트 씬 안의 이름) — 마크와 카메라 자리를 여기서 찾는다 #line:ln_p5m3spd4
+cast 배우 캐릭터키 옷: 배우를 세운다 — 인자가 하나면 배우 = 캐릭터 키, 옷 생략값 default #line:ln_1e8328qg
+mark 배우 마크: 배우를 그 마크에 바로 놓는다 — 몸 방향은 마크의 정면 #line:ln_ii98emdh
+예: at in set riverside · at in stage campfire_a · at in cast miti miti · at in mark miti talk_a #line:ln_zz2bqsae
+정할 것: set은 Yarn의 set 문과 이름이 같다 — at 안이라 읽기는 된다(at은 첫 칸만 Yarn 문인지 본다, 12-13 확인), 사람이 헷갈리면 이름을 바꾼다 #line:ln_13f8shp1
+===
+
+// 에피소드: 명령 표 — 배우 (M1)
+title: dsn_d_actor_cmd
+---
+act 배우 모션 블렌드: 모션 하나를 튼다 — 머리말로 종류: pose_ 포즈 · trans_ 전환 · gest_ 몸짓, 블렌드는 생략 가능 #line:ln_8d2ujx7c
+블렌드 생략값: 제안 — 그 줄 머리에 cam 컷이 있으면 0, 그 밖 6fr(0.2초) #line:ln_5yyfi8th
+face 배우 표정 길이: 표정 세트의 이름 — 남는다, M1은 받기만 하고 그리지 않는다(얼굴 단계) #line:ln_9q4gma2u
+look 배우 대상 길이: 고개 · 눈이 대상 배우를 본다, off로 끈다 — M1 뒤 #line:ln_uu52r805
+enter · exit: 장면 중간의 등장 · 퇴장 — M1 뒤 #line:ln_19irnf4r
+예: at start act miti trans_stand_to_hands_hip · at a act terara gest_nod_add #line:ln_17davyhj
+정할 것: 대본에 클립 이름을 다 쓰나(pose_hands_hip_loop) — ch02_anim_select의 예는 _loop를 뺐다 #line:ln_vd18u5pe
+===
+
+// 에피소드: 명령 표 — 카메라 (M1)
+title: dsn_d_cam_cmd
+---
+cam 자리: 그 카메라 자리로 컷 — 줄 머리의 기본 #line:ln_xrwmhi64
+cam 자리 blend 길이 이징: 앞 값에서 그 자리로 블렌드 — 위치 직선 · 회전 구면 · 렌즈 · 초점 함께(ch02_cam_transition) #line:ln_91nm57z8
+cam_move 자리 길이 이징: 말 도중 앵커에서 이동 — 출발은 지금 값 #line:ln_ssqttvka
+focus 거리 조리개 길이: 피사계 심도를 덮어쓴다 — 생략하면 카메라 자리의 값 #line:ln_qyfmrtbp
+자리 이름: 제안 — 프리팹에는 마크 기준으로 저장하고 대본에서는 배우 이름으로도 부른다(파이프라인 명세 6절) #line:ln_04rf670f
+예: at start cam ots_miti · at start cam two_shot blend 20fr inout · at a cam_move miti.close 45fr out #line:ln_dyjwnw47
+정할 것: 조정값의 꼴 — 옆으로 조금 · 렌즈만 바꾸기 #line:ln_hjwd1ix6
+===
+
+// 에피소드: 명령 표 — 화면 · 소리 · 그 밖
+title: dsn_d_misc_cmd
+---
+화면 덮개: 페이드 인 · 아웃과 검은 화면 — UI 덮개, 이름은 정할 것(2D의 screen_cover를 옮길지 반입 때 본다) #line:ln_hdez6vvr
+소리: bgm · stop_bgm · sfx · stop_all_sfx · voice · stop_voice — runtime 것을 공용으로 옮겨 그대로 #line:ln_y9r61v1q
+기다림: pause — runtime의 대기 그대로(공용) #line:ln_w92sdw53
+재생 쪽: 대사창 · 화면 배치 명령은 재생 쪽 그대로 #line:ln_zgkqhjfe
+2D 명령: 받지 않는다 — slot · place · shot_ 같은 2D 명령은 모르는 명령(오류) #line:ln_rr784zhk
+===
+
+// 에피소드: 명세 표 — 툴이 읽는 것
+title: dsn_d_spec
+---
+뜻: 명령마다 종류와 인자 칸(이름 · 꼴 · 생략값)을 적은 표 — 문서 · 점검 도구 · 연출 툴이 이것 하나를 읽는다 #line:ln_f8902zkw
+종류: 장면 · 배우 · 카메라 · 화면 · 소리 #line:ln_pbtxe1t3
+칸의 꼴: 배우 · 캐릭터 키 · 마크 · 카메라 자리 · 모션 · 표정 · 길이 · 이징 · 숫자 · 낱말 #line:ln_p9usw393
+정본: 코드의 명령 표 — 명세 표는 거기서 나오고 EditMode 시험이 둘이 맞는지 본다(ch03_test_edit) #line:ln_fawj8r1u
+확인할 것: runtime의 명세 표(story-tools가 읽는 것)와 같은 모양으로 — 반입 때 그 꼴을 본다 #line:ln_ki7qjtte
+===
+
+// 에피소드: 인물 정의 — 3D
+title: dsn_d_character
+---
+자리: 캐릭터 키마다 JSON 하나 — 제안: Assets/_Project/Content/Characters/키.character3d.json #line:ln_g0a67ydk
+format: ked-character3d/1 — 2D의 ked-character/1처럼 판을 적는다 #line:ln_z3tr2qb7
+group: 체형 그룹 이름 — 공용 클립을 찾는 폴더 #line:ln_ggraxj9c
+outfits: 옷 이름 → 모델 키 — 옷을 생략하면 default #line:ln_ru22uiez
+face: 표정 세트 이름 — 블렌드셰이프 대응표(얼굴 단계) #line:ln_7n137up0
+eye: 눈높이(m, 마크 기준) — 시선 · 카메라 자동 채우기용 #line:ln_42pbya7a
+키만: 모델 · 클립 파일 경로는 적지 않는다 — Unity 쪽 목록이 키를 에셋에 잇는다 #line:ln_f3sxi6if
+모르는 칸: 넘어간다, 빠진 칸은 기본값 — 2D 인물 파일과 같은 규칙 #line:ln_67fk09f5
+===
+
+// 에피소드: 목록 — 키에서 에셋으로
+title: dsn_d_catalog
+---
+뜻: 대본 · 인물 정의는 키만 쓰고 Unity의 목록(ScriptableObject) 하나가 키를 에셋에 잇는다 #line:ln_awt72xp7
+모델 키: → 모델 프리팹(배우 컴포넌트가 붙은 것) #line:ln_24zfickj
+세트 키: → 세트 씬 #line:ln_8jphyy83
+클립: 폴더 규칙으로 찾는다 — 전용 chars/캐릭터키 → 그룹 groups/그룹 → 오류(파이프라인 명세 4절) #line:ln_x6rh90is
+없을 때: 오류로 알린다 — 다른 것으로 대신 틀지 않는다(ch02_anim_select) #line:ln_scjy5mgs
+로컬 모델: 목록이 git 제외 폴더의 에셋을 가리켜도 된다 — 없는 컴퓨터에서는 그 키가 없다고 알린다 #line:ln_s3z974k8
+===
+
+// 에피소드: 스테이지 프리팹
+title: dsn_d_stage
+---
+뿌리: 스테이지 컴포넌트 — 이름(세트 씬 안에서 유일) #line:ln_bu85b6in
+마크: 자식 Marks 아래 — 이름 · 위치 · 정면(+Z), 높이는 Y 그대로 #line:ln_gaj284sx
+카메라 자리: 자식 Cameras 아래 — 이름 · 위치(m) · 회전(도) · 렌즈 mm · 초점 거리 m · 조리개 f · 롤 #line:ln_3fu3wtmr
+기준: 모든 값은 스테이지 뿌리 기준 — 세트 원점도 배우도 아니다(ch02_cam_stage) #line:ln_bnvqc4mq
+센서: 36×24 프로젝트 고정 — 자리마다 적지 않는다(ch02_cam_values) #line:ln_qigh7zyd
+편집 도구: 카메라 자리를 골라 「이 자리로 보기」 · 견본 배우를 마크에 세워 보기 — M1에 작게 #line:ln_i4g014gh
+===
+
+// 에피소드: 세트 씬
+title: dsn_d_set
+---
+이름: 세트 키 = 씬 이름 #line:ln_43yd2k27
+담는 것: 지형 · 소품 · 구운 조명 · 라이트 프로브 · 분위기 Volume · 스테이지 프리팹 하나 이상 #line:ln_wscnanha
+담지 않는 것: 카메라 · 오디오 리스너 · 대사창 · 배우 #line:ln_ibnzw44y
+빌드: 빌드 설정의 씬 목록에 넣는다 — 이름으로 Additive 로드 #line:ln_03kw6vkc
+===

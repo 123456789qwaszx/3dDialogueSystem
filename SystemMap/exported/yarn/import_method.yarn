@@ -1,0 +1,31 @@
+// 장면: 1 기준과 방법 (method)
+
+// 에피소드: 기준
+title: imp_m_base
+---
+저장소: ked-presentation-runtime(공개) · 브랜치 dev #line:ln_566v99a3
+커밋: 5ff6f04 — 플레이어 v0.5.1 뒤(12-13 확인) #line:ln_hsvnu4qq
+Unity: 같은 판 6000.3.16f1 — 패키지 판도 맞춘다(TMP · UI · Input System) #line:ln_xzpr38u8
+입력: runtime이 옛 입력(Input.GetKey)을 쓴다 — Active Input Handling을 Both로(ch00_now_fix) #line:ln_eykhegeu
+===
+
+// 에피소드: 방법 (제안)
+title: imp_m_how
+---
+1 통째로: 2절의 것과 2D Stage · Editor를 원본 경로 · .meta 그대로 복사 #line:ln_qjwxkc4w
+2 초록: 컴파일과 반입한 EditMode 시험이 초록인지 — 여기가 출발점 #line:ln_usf8ptde
+3 끊기: 4절의 ⑤ 단계를 하나씩 — 단계마다 초록 #line:ln_g8uehjtt
+4 걷기: 마지막에 2D Stage · 2D 브리지 · Editor · 2D 시험을 걷는다 #line:ln_m7hh84vq
+까닭: 시험이 단계마다 지켜 준다 — 처음부터 2D를 빼면 깨진 컴파일을 큰 한 번에 고쳐야 한다 #line:ln_dg2h3ajb
+바뀜: 이음매 ⑤-4의 「들이지 않는다」를 「들였다가 마지막에 걷는다」로 — 확인받을 것 #line:ln_uga6hqp4
+2D 화면: 2D 견본 씬 · 그림은 들이지 않는다 — 초록은 EditMode로만 본다 #line:ln_yvhfnas7
+===
+
+// 에피소드: 규칙
+title: imp_m_rules
+---
+경로: 제안 — 원본 경로 그대로, 판 기록과 견주기 쉽게 #line:ln_h7s26kw1
+meta: .meta를 함께 — GUID가 같아야 프리셋 · 에셋 참조가 산다 #line:ln_3g2c1ndt
+고침: 반입한 파일을 고치면 판 기록(6절)에 한 줄 #line:ln_w5bdn4bg
+따라가기: runtime의 뒤 고침은 필요한 것만 손으로 — 자동으로 따라가지 않는다(이음매 ①의 대가) #line:ln_uq24zs6t
+===

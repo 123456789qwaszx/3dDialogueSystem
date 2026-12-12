@@ -1,0 +1,586 @@
+{
+  "ChapterId": "import",
+  "DisplayName": "반입 명세 — runtime에서 가져오기",
+  "StartEpisodeId": "imp_toc",
+  "Stats": [],
+  "Nodes": [
+    {
+      "EpisodeId": "imp_toc",
+      "Title": "반입 명세 목차",
+      "IndexText": "",
+      "DialogueEntryId": "imp_toc",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_m_base",
+          "ChoiceLabel": "1 기준과 방법",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "imp_t_base",
+          "ChoiceLabel": "2 가져오는 것",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "imp_s_never",
+          "ChoiceLabel": "3 들이지 않는 것",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "imp_c_users",
+          "ChoiceLabel": "4 끊는 곳 — 이음매 ⑤",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "imp_k_steps",
+          "ChoiceLabel": "5 확인",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "imp_r_form",
+          "ChoiceLabel": "6 판 기록",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "toc",
+      "Position": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "imp_m_base",
+      "Title": "기준",
+      "IndexText": "",
+      "DialogueEntryId": "imp_m_base",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_m_how",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "method",
+      "Position": {
+        "X": 240,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "imp_m_how",
+      "Title": "방법 (제안)",
+      "IndexText": "",
+      "DialogueEntryId": "imp_m_how",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_m_rules",
+          "ChoiceLabel": "다음 — 규칙",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "imp_c_users",
+          "ChoiceLabel": "관련 — 4 끊는 곳",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "method",
+      "Position": {
+        "X": 240,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "imp_m_rules",
+      "Title": "규칙",
+      "IndexText": "",
+      "DialogueEntryId": "imp_m_rules",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_t_base",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "method",
+      "Position": {
+        "X": 240,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "imp_t_base",
+      "Title": "바닥 어셈블리 — 그대로",
+      "IndexText": "",
+      "DialogueEntryId": "imp_t_base",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_t_playback",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "take",
+      "Position": {
+        "X": 480,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "imp_t_playback",
+      "Title": "Playback — 통째로 들인 뒤 끊는다",
+      "IndexText": "",
+      "DialogueEntryId": "imp_t_playback",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_t_shared",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "take",
+      "Position": {
+        "X": 480,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "imp_t_shared",
+      "Title": "Stage에서 공용으로 떼어 올 것",
+      "IndexText": "",
+      "DialogueEntryId": "imp_t_shared",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_t_host",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "take",
+      "Position": {
+        "X": 480,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "imp_t_host",
+      "Title": "호스트 — 들여서 고친다",
+      "IndexText": "",
+      "DialogueEntryId": "imp_t_host",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_t_tests",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "take",
+      "Position": {
+        "X": 480,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "imp_t_tests",
+      "Title": "시험 — 들인다",
+      "IndexText": "",
+      "DialogueEntryId": "imp_t_tests",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_s_never",
+          "ChoiceLabel": "다음 — 처음부터 들이지 않는 것",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        },
+        {
+          "TargetEpisodeId": "imp_k_steps",
+          "ChoiceLabel": "관련 — 5 확인",
+          "Auto": false,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "take",
+      "Position": {
+        "X": 480,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "imp_s_never",
+      "Title": "처음부터 들이지 않는 것",
+      "IndexText": "",
+      "DialogueEntryId": "imp_s_never",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_s_later",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "skip",
+      "Position": {
+        "X": 720,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "imp_s_later",
+      "Title": "들였다가 마지막에 걷는 것",
+      "IndexText": "",
+      "DialogueEntryId": "imp_s_later",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_c_users",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "skip",
+      "Position": {
+        "X": 720,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "imp_c_users",
+      "Title": "Playback이 2D Stage를 쓰는 곳 (12-13에 셈)",
+      "IndexText": "",
+      "DialogueEntryId": "imp_c_users",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_c_s1",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "cut",
+      "Position": {
+        "X": 960,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "imp_c_s1",
+      "Title": "⑤-1 공용 떼기",
+      "IndexText": "",
+      "DialogueEntryId": "imp_c_s1",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_c_s2",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "cut",
+      "Position": {
+        "X": 960,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "imp_c_s2",
+      "Title": "⑤-2 명령의 입구",
+      "IndexText": "",
+      "DialogueEntryId": "imp_c_s2",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_c_s3",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "cut",
+      "Position": {
+        "X": 960,
+        "Y": 320
+      }
+    },
+    {
+      "EpisodeId": "imp_c_s3",
+      "Title": "⑤-3 장면 수명",
+      "IndexText": "",
+      "DialogueEntryId": "imp_c_s3",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_c_s5",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "cut",
+      "Position": {
+        "X": 960,
+        "Y": 480
+      }
+    },
+    {
+      "EpisodeId": "imp_c_s5",
+      "Title": "⑤-5 초상 · 스탠드",
+      "IndexText": "",
+      "DialogueEntryId": "imp_c_s5",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_c_s4",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "cut",
+      "Position": {
+        "X": 960,
+        "Y": 640
+      }
+    },
+    {
+      "EpisodeId": "imp_c_s4",
+      "Title": "⑤-4 2D 걷기 — 마지막",
+      "IndexText": "",
+      "DialogueEntryId": "imp_c_s4",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_k_steps",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "cut",
+      "Position": {
+        "X": 960,
+        "Y": 800
+      }
+    },
+    {
+      "EpisodeId": "imp_k_steps",
+      "Title": "단계마다",
+      "IndexText": "",
+      "DialogueEntryId": "imp_k_steps",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_k_final",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "check",
+      "Position": {
+        "X": 1200,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "imp_k_final",
+      "Title": "끝났을 때",
+      "IndexText": "",
+      "DialogueEntryId": "imp_k_final",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_r_form",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "check",
+      "Position": {
+        "X": 1200,
+        "Y": 160
+      }
+    },
+    {
+      "EpisodeId": "imp_r_form",
+      "Title": "판 기록의 꼴",
+      "IndexText": "",
+      "DialogueEntryId": "imp_r_form",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "imp_r_follow",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "record",
+      "Position": {
+        "X": 1440,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "imp_r_follow",
+      "Title": "runtime 뒤 고침 따라가기",
+      "IndexText": "",
+      "DialogueEntryId": "imp_r_follow",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "record",
+      "Position": {
+        "X": 1440,
+        "Y": 160
+      }
+    }
+  ]
+}

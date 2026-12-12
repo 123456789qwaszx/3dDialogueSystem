@@ -1,0 +1,17 @@
+// 장면: 6 판 기록 (record)
+
+// 에피소드: 판 기록의 꼴
+title: imp_r_form
+---
+자리: 이 장면에 적는다 — 반입할 때마다 카드 하나, docs 파일을 두지 않는다 #line:ln_fb7qjx88
+칸: 날짜 · 저장소 · 브랜치 · 커밋 · 가져온 경로 · 고친 파일과 까닭 #line:ln_c9n9pfrk
+첫 반입: 아직 — 반입하는 날 카드를 더한다 #line:ln_gi52zwpm
+===
+
+// 에피소드: runtime 뒤 고침 따라가기
+title: imp_r_follow
+---
+원칙: 필요할 때만, 손으로 — 자동으로 따라가지 않는다 #line:ln_1kvkhmaz
+볼 때: 재생 · 진행 · 실행기의 버그 고침이면 본다 #line:ln_hakbszie
+기록: 가져온 커밋과 고친 파일을 판 기록에 한 줄 #line:ln_cf9khdfu
+===

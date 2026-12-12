@@ -1,0 +1,173 @@
+{
+  "ChapterId": "map",
+  "DisplayName": "문서 지도 — 처음 읽을 것",
+  "StartEpisodeId": "map_what",
+  "Stats": [],
+  "Nodes": [
+    {
+      "EpisodeId": "map_what",
+      "Title": "이 맵이 담는 것",
+      "IndexText": "",
+      "DialogueEntryId": "map_what",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "map_order",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "guide",
+      "Position": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "map_order",
+      "Title": "읽는 차례",
+      "IndexText": "",
+      "DialogueEntryId": "map_order",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "map_principles",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "guide",
+      "Position": {
+        "X": 240,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "map_principles",
+      "Title": "쓰는 원칙",
+      "IndexText": "",
+      "DialogueEntryId": "map_principles",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "map_marks",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "guide",
+      "Position": {
+        "X": 480,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "map_marks",
+      "Title": "표시말 — 항목 칸에 쓰는 말",
+      "IndexText": "",
+      "DialogueEntryId": "map_marks",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "map_links",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "guide",
+      "Position": {
+        "X": 720,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "map_links",
+      "Title": "선택지 · 장면 · 글자",
+      "IndexText": "",
+      "DialogueEntryId": "map_links",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "map_board",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "guide",
+      "Position": {
+        "X": 960,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "map_board",
+      "Title": "판",
+      "IndexText": "",
+      "DialogueEntryId": "map_board",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [
+        {
+          "TargetEpisodeId": "map_status",
+          "ChoiceLabel": "",
+          "Auto": true,
+          "VisibleConditions": [],
+          "Conditions": [],
+          "LockedReasonText": "",
+          "StatChanges": []
+        }
+      ],
+      "EventKey": "",
+      "SceneId": "guide",
+      "Position": {
+        "X": 1200,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "map_status",
+      "Title": "지금 어디까지 (12-13)",
+      "IndexText": "",
+      "DialogueEntryId": "map_status",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "guide",
+      "Position": {
+        "X": 1440,
+        "Y": 0
+      }
+    }
+  ]
+}
