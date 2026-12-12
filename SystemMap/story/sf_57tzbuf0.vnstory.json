@@ -2488,8 +2488,8 @@
                 "text": "출발점 = 앞 줄의 끝 값(끝 값이 정해진다)"
               },
               "ln_4p62jagh": {
-                "speaker": "스파이크 뒤",
-                "text": "위상을 0으로 돌릴 때 0.2초 블렌드로 튐이 안 보이는지(스파이크 1)"
+                "speaker": "확인(12-13)",
+                "text": "스파이크 1 — 블렌드가 끝난 뒤의 화면이 순서대로와 시크에서 같았다(차이 0)"
               },
               "ln_m4sx0fex": {
                 "speaker": "고침",
@@ -2552,7 +2552,7 @@
               },
               "ln_w6dmzw77": {
                 "speaker": "허용 오차",
-                "text": "제안 — 위치 1mm · 회전 0.1도, 스파이크 1에서 잰 값으로 확정"
+                "text": "정함(12-13) — 위치 1mm · 회전 0.1도, 스파이크 1의 실제 차이는 0"
               },
               "ln_nbp96kmj": {
                 "speaker": "자리",
@@ -2800,7 +2800,7 @@
             "entries": {
               "ln_abzb7s48": {
                 "speaker": "1 결정성",
-                "text": "수동 평가한 PlayableGraph가 같은 줄 · 같은 시간에 같은 포즈를 낸다 — 걸린 곳: 계약 3 · 7절"
+                "text": "통과(12-13) — 수동 평가한 PlayableGraph가 같은 줄 · 같은 시간에 같은 포즈를 낸다, 걸린 곳: 계약 3 · 7절"
               },
               "ln_mt5842w2": {
                 "speaker": "2 모델",
@@ -2812,7 +2812,7 @@
               },
               "ln_mf6x8q5w": {
                 "speaker": "4 초점",
-                "text": "상주 씬 Volume의 피사계 심도를 줄마다 써도 된다 — 걸린 곳: focus 명령 · 카메라 자리"
+                "text": "통과(12-13) — 상주 씬 Volume의 피사계 심도를 줄마다 써도 된다, 걸린 곳: focus 명령 · 카메라 자리"
               },
               "ln_ezm8pzqv": {
                 "speaker": "차례",
@@ -2863,6 +2863,22 @@
           {
             "id": "ln_9urkz213",
             "revision": 1
+          },
+          {
+            "id": "ln_nec7bk40",
+            "revision": 1
+          },
+          {
+            "id": "ln_9gt6p1jn",
+            "revision": 1
+          },
+          {
+            "id": "ln_jx8vk4fs",
+            "revision": 1
+          },
+          {
+            "id": "ln_nbebfchn",
+            "revision": 1
           }
         ],
         "locales": [
@@ -2888,6 +2904,22 @@
               "ln_9urkz213": {
                 "speaker": "실패하면",
                 "text": "오차가 크면 평가 차례와 압축을 본다, 튐이 보이면 블렌드 길이나 위상 규칙을 다시 정한다"
+              },
+              "ln_nec7bk40": {
+                "speaker": "결과(12-13)",
+                "text": "막대 인형(본 41개) · 시험 30 · 비교 150회 · 블렌드 0.2초 · 위상 줄마다 0 — 가장 큰 차이 위치 0.0000mm · 회전 0.0000도, 통과"
+              },
+              "ln_9gt6p1jn": {
+                "speaker": "판단",
+                "text": "소유자(12-13) — 충분함, 스파이크 1을 닫는다"
+              },
+              "ln_jx8vk4fs": {
+                "speaker": "하지 않은 것",
+                "text": "위상 이어 가기로 차이가 잡히는지 보는 대조 · Mixamo 모델로 튐 보기 — 필요하면 같은 씬에서 단추 하나"
+              },
+              "ln_nbebfchn": {
+                "speaker": "자리",
+                "text": "3dDialogueSystem Assets/_Spikes/Spike1 — 메뉴 Spikes, 1 결정성 씬 만들기"
               }
             }
           }
@@ -3084,6 +3116,14 @@
           {
             "id": "ln_daz5ccnf",
             "revision": 1
+          },
+          {
+            "id": "ln_jw7abzzw",
+            "revision": 1
+          },
+          {
+            "id": "ln_1zrkii9y",
+            "revision": 1
           }
         ],
         "locales": [
@@ -3109,6 +3149,14 @@
               "ln_daz5ccnf": {
                 "speaker": "실패하면",
                 "text": "카메라에 붙은 Volume을 쓰거나 Gaussian으로"
+              },
+              "ln_jw7abzzw": {
+                "speaker": "판단",
+                "text": "소유자(12-13) — 통과, 충분함, 스파이크 4를 닫는다(숫자는 적지 않았다)"
+              },
+              "ln_1zrkii9y": {
+                "speaker": "자리",
+                "text": "3dDialogueSystem Assets/_Spikes/Spike4 — 메뉴 Spikes, 4 초점 씬 만들기"
               }
             }
           }
@@ -3742,11 +3790,11 @@
               },
               "ln_p8e177ic": {
                 "speaker": "포즈 루프 위상",
-                "text": "정함(12-13) — 줄마다 0, 튐은 스파이크 1에서 확인"
+                "text": "정함(12-13) — 줄마다 0, 스파이크 1 통과"
               },
               "ln_fuac419p": {
                 "speaker": "허용 오차",
-                "text": "스파이크 1"
+                "text": "정함(12-13) — 1mm · 0.1도(스파이크 1)"
               }
             }
           }
