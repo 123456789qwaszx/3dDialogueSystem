@@ -8,8 +8,8 @@
       "kind": "dialogue",
       "name": "ch03_sample_story",
       "layout": {
-        "x": 6473.88,
-        "y": 444.9,
+        "x": 7062,
+        "y": 445,
         "width": 320,
         "writingHeight": 157,
         "fitHeight": true,
@@ -67,8 +67,8 @@
       "kind": "dialogue",
       "name": "ch03_test_edit",
       "layout": {
-        "x": 6473.88,
-        "y": 838.9,
+        "x": 7062,
+        "y": 839,
         "width": 320,
         "fitHeight": true,
         "pinnedToBase": true,
@@ -109,8 +109,8 @@
       "kind": "dialogue",
       "name": "ch03_test_play",
       "layout": {
-        "x": 6473.88,
-        "y": 1163.9,
+        "x": 7062,
+        "y": 1164,
         "width": 320,
         "writingHeight": 115,
         "fitHeight": true,
@@ -160,8 +160,8 @@
       "kind": "dialogue",
       "name": "ch03_later_list",
       "layout": {
-        "x": 6473.88,
-        "y": 1515.9,
+        "x": 7062,
+        "y": 1516,
         "width": 320,
         "writingHeight": 115,
         "fitHeight": true,

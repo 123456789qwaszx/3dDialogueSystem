@@ -430,6 +430,62 @@
           "y": 0,
           "title": "구동 · 나중 (C8 · C9)",
           "sceneId": "camera"
+        },
+        {
+          "episodeId": "ch02_space_set",
+          "x": 5720,
+          "y": 0,
+          "title": "세트와 상주 씬 (S2)",
+          "sceneId": "space_actor"
+        },
+        {
+          "episodeId": "ch02_space_coords",
+          "x": 5940,
+          "y": 0,
+          "title": "좌표와 마크 (S1 · S3 · S4)",
+          "sceneId": "space_actor"
+        },
+        {
+          "episodeId": "ch02_space_move",
+          "x": 6160,
+          "y": 0,
+          "title": "이동과 장면 경계 (S5 · S6)",
+          "sceneId": "space_actor"
+        },
+        {
+          "episodeId": "ch02_actor_names",
+          "x": 6380,
+          "y": 0,
+          "title": "이름 셋 (P1)",
+          "sceneId": "space_actor"
+        },
+        {
+          "episodeId": "ch02_actor_def",
+          "x": 6600,
+          "y": 0,
+          "title": "인물 정의 (P2)",
+          "sceneId": "space_actor"
+        },
+        {
+          "episodeId": "ch02_actor_cast",
+          "x": 6820,
+          "y": 0,
+          "title": "캐스팅 (P3 · P6)",
+          "sceneId": "space_actor"
+        },
+        {
+          "episodeId": "ch02_actor_rules",
+          "x": 7040,
+          "y": 0,
+          "title": "이름 규칙 (P4 · P5)",
+          "sceneId": "space_actor"
+        },
+        {
+          "episodeId": "ch02_input",
+          "x": 7260,
+          "y": 0,
+          "title": "입력 (정함)",
+          "sceneId": "space_actor"
         }
       ],
       "sceneNotes": [
@@ -464,6 +520,10 @@
         {
           "sceneId": "camera",
           "name": "카메라 (정함 12-13)"
+        },
+        {
+          "sceneId": "space_actor",
+          "name": "공간 규약 · 배우 (정함 12-13)"
         }
       ]
     },

@@ -8,8 +8,8 @@
       "kind": "dialogue",
       "name": "ch02_reuse_runtime",
       "layout": {
-        "x": 5267.59,
-        "y": 770.69,
+        "x": 3612,
+        "y": 445,
         "width": 320,
         "writingHeight": 262,
         "fitHeight": true,
@@ -83,8 +83,8 @@
       "kind": "dialogue",
       "name": "ch02_seam_stage",
       "layout": {
-        "x": 5267.59,
-        "y": 1269.69,
+        "x": 3612,
+        "y": 944,
         "width": 320,
         "writingHeight": 178,
         "fitHeight": true,
@@ -142,8 +142,8 @@
       "kind": "dialogue",
       "name": "ch02_seam_bridge",
       "layout": {
-        "x": 5267.59,
-        "y": 1684.69,
+        "x": 3612,
+        "y": 1359,
         "width": 320,
         "writingHeight": 115,
         "fitHeight": true,
@@ -193,10 +193,10 @@
       "kind": "dialogue",
       "name": "ch02_stage_set",
       "layout": {
-        "x": 5677.59,
-        "y": 2036.69,
+        "x": 4022,
+        "y": 1711,
         "width": 320,
-        "writingHeight": 94,
+        "writingHeight": 115,
         "fitHeight": true,
         "pinnedToBase": true,
         "pinnedWidthOnly": true,
@@ -221,7 +221,7 @@
             "entries": {
               "ln_8we3a8zj": {
                 "speaker": "세트",
-                "text": "장면마다 씬 또는 프리팹 하나"
+                "text": "Additive 씬 — 진행의 장면 경계에서 바꾼다(공간 규약 S2)"
               },
               "ln_uwgwbacp": {
                 "speaker": "마크",
@@ -244,10 +244,10 @@
       "kind": "dialogue",
       "name": "ch02_stage_actor",
       "layout": {
-        "x": 5267.59,
-        "y": 2367.69,
+        "x": 3612,
+        "y": 2063,
         "width": 320,
-        "writingHeight": 115,
+        "writingHeight": 157,
         "fitHeight": true,
         "pinnedToBase": true,
         "pinnedWidthOnly": true,
@@ -311,8 +311,8 @@
       "kind": "dialogue",
       "name": "ch02_stage_camera",
       "layout": {
-        "x": 5677.59,
-        "y": 2367.69,
+        "x": 4022,
+        "y": 2063,
         "width": 320,
         "writingHeight": 157,
         "fitHeight": true,
@@ -378,8 +378,8 @@
       "kind": "dialogue",
       "name": "ch02_stage_screen",
       "layout": {
-        "x": 6087.59,
-        "y": 2367.69,
+        "x": 4432,
+        "y": 2063,
         "width": 320,
         "fitHeight": true,
         "pinnedToBase": true,
@@ -428,8 +428,8 @@
       "kind": "dialogue",
       "name": "ch02_command_vocab",
       "layout": {
-        "x": 5267.59,
-        "y": 2761.69,
+        "x": 3612,
+        "y": 2457,
         "width": 320,
         "writingHeight": 157,
         "fitHeight": true,
@@ -487,8 +487,8 @@
       "kind": "dialogue",
       "name": "ch02_seek_compress",
       "layout": {
-        "x": 5267.59,
-        "y": 3155.69,
+        "x": 3612,
+        "y": 2851,
         "width": 320,
         "writingHeight": 199,
         "fitHeight": true,
@@ -570,8 +570,8 @@
       "kind": "dialogue",
       "name": "ch02_ui_dialogue",
       "layout": {
-        "x": 5267.59,
-        "y": 3591.69,
+        "x": 3612,
+        "y": 3287,
         "width": 320,
         "writingHeight": 157,
         "fitHeight": true,
@@ -637,10 +637,14 @@
       "kind": "dialogue",
       "name": "ch02_anim_drive",
       "layout": {
-        "x": 5267.59,
-        "y": 3908.69,
+        "x": 5047,
+        "y": 3681,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -692,10 +696,14 @@
       "kind": "dialogue",
       "name": "ch02_anim_rig",
       "layout": {
-        "x": 5267.59,
-        "y": 4122.6900000000005,
+        "x": 3612,
+        "y": 4075,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 346,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -787,10 +795,14 @@
       "kind": "dialogue",
       "name": "ch02_anim_bodytype",
       "layout": {
-        "x": 5267.59,
-        "y": 4476.6900000000005,
+        "x": 4022,
+        "y": 4075,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -842,10 +854,14 @@
       "kind": "dialogue",
       "name": "ch02_anim_select",
       "layout": {
-        "x": 5267.59,
-        "y": 4690.6900000000005,
+        "x": 4432,
+        "y": 4075,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 199,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -913,10 +929,14 @@
       "kind": "dialogue",
       "name": "ch02_anim_kinds",
       "layout": {
-        "x": 5267.59,
-        "y": 4960.6900000000005,
+        "x": 4842,
+        "y": 4075,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 199,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -984,10 +1004,14 @@
       "kind": "dialogue",
       "name": "ch02_anim_time",
       "layout": {
-        "x": 5267.59,
-        "y": 5230.6900000000005,
+        "x": 5252,
+        "y": 4075,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 178,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1047,10 +1071,14 @@
       "kind": "dialogue",
       "name": "ch02_anim_secondary",
       "layout": {
-        "x": 5267.59,
-        "y": 5472.6900000000005,
+        "x": 5662,
+        "y": 4075,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 115,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1102,10 +1130,14 @@
       "kind": "dialogue",
       "name": "ch02_anim_export",
       "layout": {
-        "x": 5267.59,
-        "y": 5686.6900000000005,
+        "x": 6072,
+        "y": 4075,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 241,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1181,10 +1213,14 @@
       "kind": "dialogue",
       "name": "ch02_anim_m1",
       "layout": {
-        "x": 5267.59,
-        "y": 5984.6900000000005,
+        "x": 6482,
+        "y": 4075,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1236,10 +1272,14 @@
       "kind": "dialogue",
       "name": "ch02_cam_stage",
       "layout": {
-        "x": 5267.59,
-        "y": 6344.6900000000005,
+        "x": 4637,
+        "y": 4658,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 241,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1307,10 +1347,14 @@
       "kind": "dialogue",
       "name": "ch02_cam_names",
       "layout": {
-        "x": 5267.59,
-        "y": 6614.6900000000005,
+        "x": 3612,
+        "y": 5136,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 136,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1362,10 +1406,14 @@
       "kind": "dialogue",
       "name": "ch02_cam_values",
       "layout": {
-        "x": 5267.59,
-        "y": 6828.6900000000005,
+        "x": 4022,
+        "y": 5136,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 199,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1433,10 +1481,14 @@
       "kind": "dialogue",
       "name": "ch02_cam_transition",
       "layout": {
-        "x": 5267.59,
-        "y": 7098.6900000000005,
+        "x": 4432,
+        "y": 5136,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 241,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1496,10 +1548,14 @@
       "kind": "dialogue",
       "name": "ch02_cam_seek",
       "layout": {
-        "x": 5267.59,
-        "y": 7340.6900000000005,
+        "x": 4842,
+        "y": 5136,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1559,10 +1615,14 @@
       "kind": "dialogue",
       "name": "ch02_cam_aspect",
       "layout": {
-        "x": 5267.59,
-        "y": 7582.6900000000005,
+        "x": 5252,
+        "y": 5136,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 94,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1606,10 +1666,14 @@
       "kind": "dialogue",
       "name": "ch02_cam_drive",
       "layout": {
-        "x": 5267.59,
-        "y": 7768.6900000000005,
+        "x": 5662,
+        "y": 5136,
         "width": 320,
-        "fitHeight": true
+        "writingHeight": 178,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
       },
       "script": {
         "primaryLocale": "ko-KR",
@@ -1657,6 +1721,550 @@
         ]
       },
       "episodeMark": "ch02_cam_drive",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_isc5wvqy",
+      "kind": "dialogue",
+      "name": "ch02_space_set",
+      "layout": {
+        "x": 4842,
+        "y": 5614,
+        "width": 320,
+        "writingHeight": 304,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_req0ighd",
+            "revision": 1
+          },
+          {
+            "id": "ln_qrwu8tnc",
+            "revision": 1
+          },
+          {
+            "id": "ln_b504tfw8",
+            "revision": 1
+          },
+          {
+            "id": "ln_79fhqxzf",
+            "revision": 1
+          },
+          {
+            "id": "ln_t31cxu3y",
+            "revision": 1
+          },
+          {
+            "id": "ln_jka08451",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_req0ighd": {
+                "speaker": "세트",
+                "text": "Additive 씬 — 구운 조명 · 프로브 · 분위기 Volume을 씬이 가진다"
+              },
+              "ln_qrwu8tnc": {
+                "speaker": "스테이지",
+                "text": "세트 씬 안의 프리팹 인스턴스, 대화 장소마다 하나 이상"
+              },
+              "ln_b504tfw8": {
+                "speaker": "바꾸는 때",
+                "text": "진행의 장면(SceneId) 경계 — 줄 시크 중에 세트를 다시 불러오지 않는다"
+              },
+              "ln_79fhqxzf": {
+                "speaker": "불러오기",
+                "text": "비동기 — 다 열릴 때까지 재생이 기다린다"
+              },
+              "ln_t31cxu3y": {
+                "speaker": "상주 씬",
+                "text": "디렉터 · 대사창 UI · 카메라 · 오디오 · 초점 Volume — 세트 씬에는 카메라를 두지 않는다"
+              },
+              "ln_jka08451": {
+                "speaker": "초점",
+                "text": "줄마다 바뀌는 피사계 심도는 상주 씬의 우선순위 높은 Volume에 StageCamera가 쓴다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_space_set",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ughwrmhb",
+      "kind": "dialogue",
+      "name": "ch02_space_coords",
+      "layout": {
+        "x": 3612,
+        "y": 6157,
+        "width": 320,
+        "writingHeight": 262,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_miyrw9e9",
+            "revision": 1
+          },
+          {
+            "id": "ln_yimywwd6",
+            "revision": 1
+          },
+          {
+            "id": "ln_b1e829q3",
+            "revision": 1
+          },
+          {
+            "id": "ln_z0xgt53q",
+            "revision": 1
+          },
+          {
+            "id": "ln_iza229xp",
+            "revision": 1
+          },
+          {
+            "id": "ln_vpj0mgse",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_miyrw9e9": {
+                "speaker": "단위와 축",
+                "text": "1 = 1m · Y가 위 · 정면 +Z"
+              },
+              "ln_yimywwd6": {
+                "speaker": "기준",
+                "text": "마크 · 카메라 자리 모두 스테이지 루트 기준"
+              },
+              "ln_b1e829q3": {
+                "speaker": "몸 방향",
+                "text": "마크의 정면 — 스테이지를 만들 때 마크를 서로 마주 보게 놓는다"
+              },
+              "ln_z0xgt53q": {
+                "speaker": "시선",
+                "text": "고개와 눈만 상대를 본다 — 대상은 배우 이름"
+              },
+              "ln_iza229xp": {
+                "speaker": "높이",
+                "text": "마크의 Y 그대로 — 바닥 물리 · 레이캐스트 없음"
+              },
+              "ln_vpj0mgse": {
+                "speaker": "고침",
+                "text": "앞서 말한 「상대를 향한 몸 회전」은 무대를 읽으므로 걷었다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_space_coords",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_7i18sknc",
+      "kind": "dialogue",
+      "name": "ch02_space_move",
+      "layout": {
+        "x": 4022,
+        "y": 6157,
+        "width": 320,
+        "writingHeight": 178,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_e78g2y9r",
+            "revision": 1
+          },
+          {
+            "id": "ln_09khbb9f",
+            "revision": 1
+          },
+          {
+            "id": "ln_ndintn7y",
+            "revision": 1
+          },
+          {
+            "id": "ln_n50rer3g",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_e78g2y9r": {
+                "speaker": "이동",
+                "text": "마크에서 마크로만 — 직선 · 길이(프레임) · 이징"
+              },
+              "ln_09khbb9f": {
+                "speaker": "걷기",
+                "text": "클립 재생 속도를 거리 ÷ 시간에 맞춘다"
+              },
+              "ln_ndintn7y": {
+                "speaker": "M1",
+                "text": "이동 없이 마크에 서기만"
+              },
+              "ln_n50rer3g": {
+                "speaker": "장면 경계",
+                "text": "열 때 세트 · 스테이지 · 캐스팅, 닫을 때 런타임이 비운다 — 끝 정리는 대본에 적지 않는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_space_move",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_5aashxvj",
+      "kind": "dialogue",
+      "name": "ch02_actor_names",
+      "layout": {
+        "x": 4432,
+        "y": 6157,
+        "width": 320,
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_8wnfx1dy",
+            "revision": 1
+          },
+          {
+            "id": "ln_ihtyejmq",
+            "revision": 1
+          },
+          {
+            "id": "ln_pafjk0st",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_8wnfx1dy": {
+                "speaker": "화자 이름",
+                "text": "대사창에 보이는 글자 — 예: 미티, 의아해하는 호위대"
+              },
+              "ln_ihtyejmq": {
+                "speaker": "캐릭터 키",
+                "text": "어떤 사람인가 — Story Director 화자의 캐릭터 키 그대로"
+              },
+              "ln_pafjk0st": {
+                "speaker": "배우 이름",
+                "text": "이 장면 무대 위의 한 사람 — 명령은 모두 배우 이름을 가리킨다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_actor_names",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_p16jgdfv",
+      "kind": "dialogue",
+      "name": "ch02_actor_def",
+      "layout": {
+        "x": 4842,
+        "y": 6157,
+        "width": 320,
+        "writingHeight": 157,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_nupqjtwh",
+            "revision": 1
+          },
+          {
+            "id": "ln_y3umwe4t",
+            "revision": 1
+          },
+          {
+            "id": "ln_7w7x7miz",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_nupqjtwh": {
+                "speaker": "자리",
+                "text": "캐릭터 키마다 JSON 하나 — 2D 인물 파일과 같은 방식, 툴도 읽는다"
+              },
+              "ln_y3umwe4t": {
+                "speaker": "담는 것",
+                "text": "체형 그룹 · 옷마다 모델 키 · 전용 클립 위치 · 표정 세트 · 눈높이"
+              },
+              "ln_7w7x7miz": {
+                "speaker": "모델",
+                "text": "인물 정의에는 키만, Unity 쪽 목록이 그 키를 프리팹에 잇는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_actor_def",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_qjvbbpcq",
+      "kind": "dialogue",
+      "name": "ch02_actor_cast",
+      "layout": {
+        "x": 5252,
+        "y": 6157,
+        "width": 320,
+        "writingHeight": 199,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_2h6v6va5",
+            "revision": 1
+          },
+          {
+            "id": "ln_kxhq5y4x",
+            "revision": 1
+          },
+          {
+            "id": "ln_1198b03q",
+            "revision": 1
+          },
+          {
+            "id": "ln_t91ji0p6",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_2h6v6va5": {
+                "speaker": "때",
+                "text": "장면 머리 — 첫 줄의 앞 앵커(in)"
+              },
+              "ln_kxhq5y4x": {
+                "speaker": "꼴",
+                "text": "at in set riverside · at in stage campfire_a · at in cast miti miti default · at in mark miti talk_a"
+              },
+              "ln_1198b03q": {
+                "speaker": "cast",
+                "text": "cast 배우 캐릭터키 옷 — 배우 이름을 생략하면 캐릭터 키와 같다"
+              },
+              "ln_t91ji0p6": {
+                "speaker": "등장 · 퇴장",
+                "text": "장면 중간은 enter · exit(페이드 또는 걸어 들어오기)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_actor_cast",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_f94u407k",
+      "kind": "dialogue",
+      "name": "ch02_actor_rules",
+      "layout": {
+        "x": 5662,
+        "y": 6157,
+        "width": 320,
+        "writingHeight": 241,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_vds8j2uu",
+            "revision": 1
+          },
+          {
+            "id": "ln_3973hhth",
+            "revision": 1
+          },
+          {
+            "id": "ln_3y351icx",
+            "revision": 1
+          },
+          {
+            "id": "ln_1020s9f1",
+            "revision": 1
+          },
+          {
+            "id": "ln_ss1sfpv9",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_vds8j2uu": {
+                "speaker": "같은 캐릭터 둘",
+                "text": "어느 배우 이름도 캐릭터 키와 같게 짓지 않는다 — miti_a · miti_b"
+              },
+              "ln_3973hhth": {
+                "speaker": "찾기",
+                "text": "배우 이름 그대로만 — 캐릭터 키로 돌아가는 대비 찾기 없음, 없는 이름은 오류"
+              },
+              "ln_3y351icx": {
+                "speaker": "까닭",
+                "text": "2D에서 chaton · chaton_b로 지었더니 chaton의 표정 · 이동이 chaton_b로 갔다"
+              },
+              "ln_1020s9f1": {
+                "speaker": "단역",
+                "text": "캐릭터 키 하나에 번호 — guard_1 · guard_2, 화자 이름표만 바꾼다"
+              },
+              "ln_ss1sfpv9": {
+                "speaker": "화자 → 배우",
+                "text": "그 키로 세운 배우가 딱 하나일 때만 자동으로 잇는다 — 아니면 화자 배우 없음"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_actor_rules",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_24ngq7ua",
+      "kind": "dialogue",
+      "name": "ch02_input",
+      "layout": {
+        "x": 6072,
+        "y": 6157,
+        "width": 320,
+        "writingHeight": 115,
+        "fitHeight": true,
+        "pinnedToBase": true,
+        "pinnedWidthOnly": true,
+        "unpinnedWidth": 320
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_9kapzvn6",
+            "revision": 1
+          },
+          {
+            "id": "ln_2mhmj3p3",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_9kapzvn6": {
+                "speaker": "진행 입력",
+                "text": "Active Input Handling을 Both로 — runtime의 옛 Input.GetKey를 그대로 쓴다"
+              },
+              "ln_2mhmj3p3": {
+                "speaker": "나중",
+                "text": "Input System으로 옮기는 일은 runtime 원본에서"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_input",
       "lines": [],
       "writerBase": {
         "font": "",

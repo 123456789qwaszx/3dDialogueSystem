@@ -1,0 +1,74 @@
+// 장면: 공간 규약 · 배우 (정함 12-13) (space_actor)
+
+// 에피소드: 세트와 상주 씬 (S2)
+title: ch02_space_set
+---
+세트: Additive 씬 — 구운 조명 · 프로브 · 분위기 Volume을 씬이 가진다 #line:ln_req0ighd
+스테이지: 세트 씬 안의 프리팹 인스턴스, 대화 장소마다 하나 이상 #line:ln_qrwu8tnc
+바꾸는 때: 진행의 장면(SceneId) 경계 — 줄 시크 중에 세트를 다시 불러오지 않는다 #line:ln_b504tfw8
+불러오기: 비동기 — 다 열릴 때까지 재생이 기다린다 #line:ln_79fhqxzf
+상주 씬: 디렉터 · 대사창 UI · 카메라 · 오디오 · 초점 Volume — 세트 씬에는 카메라를 두지 않는다 #line:ln_t31cxu3y
+초점: 줄마다 바뀌는 피사계 심도는 상주 씬의 우선순위 높은 Volume에 StageCamera가 쓴다 #line:ln_jka08451
+===
+
+// 에피소드: 좌표와 마크 (S1 · S3 · S4)
+title: ch02_space_coords
+---
+단위와 축: 1 = 1m · Y가 위 · 정면 +Z #line:ln_miyrw9e9
+기준: 마크 · 카메라 자리 모두 스테이지 루트 기준 #line:ln_yimywwd6
+몸 방향: 마크의 정면 — 스테이지를 만들 때 마크를 서로 마주 보게 놓는다 #line:ln_b1e829q3
+시선: 고개와 눈만 상대를 본다 — 대상은 배우 이름 #line:ln_z0xgt53q
+높이: 마크의 Y 그대로 — 바닥 물리 · 레이캐스트 없음 #line:ln_iza229xp
+고침: 앞서 말한 「상대를 향한 몸 회전」은 무대를 읽으므로 걷었다 #line:ln_vpj0mgse
+===
+
+// 에피소드: 이동과 장면 경계 (S5 · S6)
+title: ch02_space_move
+---
+이동: 마크에서 마크로만 — 직선 · 길이(프레임) · 이징 #line:ln_e78g2y9r
+걷기: 클립 재생 속도를 거리 ÷ 시간에 맞춘다 #line:ln_09khbb9f
+M1: 이동 없이 마크에 서기만 #line:ln_ndintn7y
+장면 경계: 열 때 세트 · 스테이지 · 캐스팅, 닫을 때 런타임이 비운다 — 끝 정리는 대본에 적지 않는다 #line:ln_n50rer3g
+===
+
+// 에피소드: 이름 셋 (P1)
+title: ch02_actor_names
+---
+화자 이름: 대사창에 보이는 글자 — 예: 미티, 의아해하는 호위대 #line:ln_8wnfx1dy
+캐릭터 키: 어떤 사람인가 — Story Director 화자의 캐릭터 키 그대로 #line:ln_ihtyejmq
+배우 이름: 이 장면 무대 위의 한 사람 — 명령은 모두 배우 이름을 가리킨다 #line:ln_pafjk0st
+===
+
+// 에피소드: 인물 정의 (P2)
+title: ch02_actor_def
+---
+자리: 캐릭터 키마다 JSON 하나 — 2D 인물 파일과 같은 방식, 툴도 읽는다 #line:ln_nupqjtwh
+담는 것: 체형 그룹 · 옷마다 모델 키 · 전용 클립 위치 · 표정 세트 · 눈높이 #line:ln_y3umwe4t
+모델: 인물 정의에는 키만, Unity 쪽 목록이 그 키를 프리팹에 잇는다 #line:ln_7w7x7miz
+===
+
+// 에피소드: 캐스팅 (P3 · P6)
+title: ch02_actor_cast
+---
+때: 장면 머리 — 첫 줄의 앞 앵커(in) #line:ln_2h6v6va5
+꼴: at in set riverside · at in stage campfire_a · at in cast miti miti default · at in mark miti talk_a #line:ln_kxhq5y4x
+cast: cast 배우 캐릭터키 옷 — 배우 이름을 생략하면 캐릭터 키와 같다 #line:ln_1198b03q
+등장 · 퇴장: 장면 중간은 enter · exit(페이드 또는 걸어 들어오기) #line:ln_t91ji0p6
+===
+
+// 에피소드: 이름 규칙 (P4 · P5)
+title: ch02_actor_rules
+---
+같은 캐릭터 둘: 어느 배우 이름도 캐릭터 키와 같게 짓지 않는다 — miti_a · miti_b #line:ln_vds8j2uu
+찾기: 배우 이름 그대로만 — 캐릭터 키로 돌아가는 대비 찾기 없음, 없는 이름은 오류 #line:ln_3973hhth
+까닭: 2D에서 chaton · chaton_b로 지었더니 chaton의 표정 · 이동이 chaton_b로 갔다 #line:ln_3y351icx
+단역: 캐릭터 키 하나에 번호 — guard_1 · guard_2, 화자 이름표만 바꾼다 #line:ln_1020s9f1
+화자 → 배우: 그 키로 세운 배우가 딱 하나일 때만 자동으로 잇는다 — 아니면 화자 배우 없음 #line:ln_ss1sfpv9
+===
+
+// 에피소드: 입력 (정함)
+title: ch02_input
+---
+진행 입력: Active Input Handling을 Both로 — runtime의 옛 Input.GetKey를 그대로 쓴다 #line:ln_9kapzvn6
+나중: Input System으로 옮기는 일은 runtime 원본에서 #line:ln_2mhmj3p3
+===

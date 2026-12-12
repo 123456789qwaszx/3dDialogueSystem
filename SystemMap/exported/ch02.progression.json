@@ -393,6 +393,126 @@
         "X": 5500,
         "Y": 0
       }
+    },
+    {
+      "EpisodeId": "ch02_space_set",
+      "Title": "세트와 상주 씬 (S2)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_space_set",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "space_actor",
+      "Position": {
+        "X": 5720,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_space_coords",
+      "Title": "좌표와 마크 (S1 · S3 · S4)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_space_coords",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "space_actor",
+      "Position": {
+        "X": 5940,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_space_move",
+      "Title": "이동과 장면 경계 (S5 · S6)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_space_move",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "space_actor",
+      "Position": {
+        "X": 6160,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_actor_names",
+      "Title": "이름 셋 (P1)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_actor_names",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "space_actor",
+      "Position": {
+        "X": 6380,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_actor_def",
+      "Title": "인물 정의 (P2)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_actor_def",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "space_actor",
+      "Position": {
+        "X": 6600,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_actor_cast",
+      "Title": "캐스팅 (P3 · P6)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_actor_cast",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "space_actor",
+      "Position": {
+        "X": 6820,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_actor_rules",
+      "Title": "이름 규칙 (P4 · P5)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_actor_rules",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "space_actor",
+      "Position": {
+        "X": 7040,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_input",
+      "Title": "입력 (정함)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_input",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "space_actor",
+      "Position": {
+        "X": 7260,
+        "Y": 0
+      }
     }
   ]
 }
