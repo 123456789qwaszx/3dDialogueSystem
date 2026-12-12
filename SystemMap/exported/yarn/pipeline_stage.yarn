@@ -18,7 +18,8 @@ title: pip_st_names
 스테이지: 장소_글자 — 예 campfire_a #line:ln_7brcbpwa
 마크: talk_a · talk_b … — 스테이지 안에서 유일 #line:ln_fedf78wb
 카메라 자리: 마크.크기 — talk_a.close · talk_a.default · talk_a.wide, 둘을 묶으면 two_shot · ots_talk_a(talk_a를 어깨 너머로 잡는다) #line:ln_8pzv5vez
-배우 이름으로: 제안 — 대본의 miti.close는 miti가 선 마크(talk_a)의 talk_a.close로 바꿔 찾는다(ch02_cam_names의 예는 배우 이름이었다) #line:ln_ztpmek1m
+배우 이름으로: 정함(12-13) — 대본의 miti.close는 miti가 선 마크(talk_a)의 talk_a.close로 풀어 찾는다, ots_miti도 같다 #line:ln_ztpmek1m
+겹침: 마크 이름과 배우 이름이 같으면 오류 — 마크는 talk_a처럼 배우 이름이 될 수 없는 꼴로(정함 12-13) #line:ln_prpm0zby
 ===
 
 // 에피소드: 카메라 자리 값 고르기

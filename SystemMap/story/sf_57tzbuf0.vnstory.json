@@ -52,7 +52,7 @@
               },
               "ln_c4h04ac5": {
                 "speaker": "상태",
-                "text": "초안(12-13) — 「제안」 · 「정할 것」을 확인받는다, 「스파이크 뒤」는 9절의 결과로 확정"
+                "text": "초안(12-13) — 추천 넷을 정함(12-13), 남은 「제안」 · 「정할 것」은 12절, 「스파이크 뒤」는 9절의 결과로 확정"
               }
             }
           }
@@ -711,7 +711,7 @@
               },
               "ln_m0kk146s": {
                 "speaker": "바꾸는 때",
-                "text": "진행의 장면(SceneId) 경계의 set 명령 — 줄 시크 중에는 다시 불러오지 않는다"
+                "text": "진행의 장면(SceneId) 경계의 set_open 명령 — 줄 시크 중에는 다시 불러오지 않는다"
               },
               "ln_817mafie": {
                 "speaker": "배우",
@@ -1090,7 +1090,7 @@
             "entries": {
               "ln_6frzx3yc": {
                 "speaker": "장면 열기",
-                "text": "배우 · 카메라 지정 · 초점 · 덮개를 비운다 — 세트는 그대로(세트는 장면 머리의 set이 바꾼다)"
+                "text": "배우 · 카메라 지정 · 초점 · 덮개를 비운다 — 세트는 그대로(세트는 장면 머리의 set_open이 바꾼다)"
               },
               "ln_4ab3t67a": {
                 "speaker": "중립",
@@ -1102,7 +1102,7 @@
               },
               "ln_mwazhs0r": {
                 "speaker": "세트",
-                "text": "세트를 바꾸는 것은 set 명령뿐 — 같은 세트면 다시 열지 않는다, 그래서 되감기가 세트를 다시 열지 않는다"
+                "text": "세트를 바꾸는 것은 set_open 명령뿐 — 같은 세트면 다시 열지 않는다, 그래서 되감기가 세트를 다시 열지 않는다"
               },
               "ln_z3h4bdaw": {
                 "speaker": "대기",
@@ -1520,7 +1520,7 @@
                 "text": "끝 값"
               },
               "ln_uj8dm04e": {
-                "speaker": "set",
+                "speaker": "set_open",
                 "text": "압축해도 연다 — 다 열릴 때까지 기다린다(스파이크 3)"
               }
             }
@@ -1658,7 +1658,7 @@
                 "text": "첫 줄의 앞 앵커 in(ch02_actor_cast)"
               },
               "ln_6uuce0in": {
-                "speaker": "set 세트키",
+                "speaker": "set_open 세트키",
                 "text": "세트 씬을 연다 — 같으면 그대로, 다 열릴 때까지 재생 대기"
               },
               "ln_p5m3spd4": {
@@ -1675,11 +1675,11 @@
               },
               "ln_zz2bqsae": {
                 "speaker": "예",
-                "text": "at in set riverside · at in stage campfire_a · at in cast miti miti · at in mark miti talk_a"
+                "text": "at in set_open riverside · at in stage campfire_a · at in cast miti miti · at in mark miti talk_a"
               },
               "ln_13f8shp1": {
-                "speaker": "정할 것",
-                "text": "set은 Yarn의 set 문과 이름이 같다 — at 안이라 읽기는 된다(at은 첫 칸만 Yarn 문인지 본다, 12-13 확인), 사람이 헷갈리면 이름을 바꾼다"
+                "speaker": "정함(12-13)",
+                "text": "세트 명령은 set_open — set은 Yarn의 set 문과 헷갈린다(런타임 읽기는 됐다 — at은 첫 칸만 Yarn 문인지 본다)"
               }
             }
           }
@@ -1765,8 +1765,8 @@
                 "text": "at start act miti trans_stand_to_hands_hip · at a act terara gest_nod_add"
               },
               "ln_vd18u5pe": {
-                "speaker": "정할 것",
-                "text": "대본에 클립 이름을 다 쓰나(pose_hands_hip_loop) — ch02_anim_select의 예는 _loop를 뺐다"
+                "speaker": "정함(12-13)",
+                "text": "대본에 클립 이름을 다 쓴다 — 파일 이름과 같다, 예 act miti pose_hands_hip_loop(ch02_anim_select의 옛 예는 바뀜)"
               }
             }
           }
@@ -1815,6 +1815,10 @@
             "revision": 1
           },
           {
+            "id": "ln_zjqbpvuw",
+            "revision": 1
+          },
+          {
             "id": "ln_dyjwnw47",
             "revision": 1
           },
@@ -1845,7 +1849,11 @@
               },
               "ln_04rf670f": {
                 "speaker": "자리 이름",
-                "text": "제안 — 프리팹에는 마크 기준으로 저장하고 대본에서는 배우 이름으로도 부른다(파이프라인 명세 6절)"
+                "text": "정함(12-13) — 프리팹에는 마크 기준(talk_a.close)으로 저장, 대본은 배우 이름(miti.close)으로도 부르고 그 배우가 선 마크로 풀어 찾는다(파이프라인 명세 6절)"
+              },
+              "ln_zjqbpvuw": {
+                "speaker": "겹침",
+                "text": "마크 이름과 배우 이름이 같으면 오류 — miti.close가 늘 하나로 풀리게(정함 12-13)"
               },
               "ln_dyjwnw47": {
                 "speaker": "예",
@@ -2465,7 +2473,7 @@
               },
               "ln_wg12umgd": {
                 "speaker": "포즈 루프 위상",
-                "text": "제안 — 줄이 바뀌면 0, 앞 줄에서 이어 가지 않는다(이어 가면 기다린 시간이 화면에 남는다)"
+                "text": "정함(12-13) — 줄이 바뀌면 0, 앞 줄에서 이어 가지 않는다(이어 가면 기다린 시간이 화면에 남는다)"
               },
               "ln_jp7gvk9g": {
                 "speaker": "줄 머리 몸 블렌드",
@@ -2611,7 +2619,7 @@
               },
               "ln_u03at2kd": {
                 "speaker": "루프 위상 이어 가기",
-                "text": "버림(제안) — 기다린 시간이 화면에 남아 같은 화면이 깨진다(7절)"
+                "text": "버림(정함 12-13) — 기다린 시간이 화면에 남아 같은 화면이 깨진다(7절)"
               }
             }
           }
@@ -2737,7 +2745,7 @@
               },
               "ln_f0ub1p1b": {
                 "speaker": "처음부터 2D를 빼고 반입",
-                "text": "버림(제안) — 깨진 컴파일을 큰 한 번에 고쳐야 한다, 통째로 들여 초록에서 시작한다(반입 명세 1절)"
+                "text": "버림(정함 12-13) — 깨진 컴파일을 큰 한 번에 고쳐야 한다, 통째로 들여 초록에서 시작한다(반입 명세 1절)"
               }
             }
           }
@@ -3013,7 +3021,7 @@
             "entries": {
               "ln_2gf4w4sn": {
                 "speaker": "질문",
-                "text": "장면 머리의 set이 비동기로 씬을 여는 동안 재생을 세우고, 그 사이 되감기 · 정지가 와도 깨지지 않나"
+                "text": "장면 머리의 set_open이 비동기로 씬을 여는 동안 재생을 세우고, 그 사이 되감기 · 정지가 와도 깨지지 않나"
               },
               "ln_364wf9zc": {
                 "speaker": "만들 것",
@@ -3242,7 +3250,7 @@
               },
               "ln_jkdvsvnx": {
                 "speaker": "장면 경계",
-                "text": "장면을 닫으면 배우 · 카메라 지정 · 덮개가 비고, 세트는 남거나 다음 set으로 바뀐다"
+                "text": "장면을 닫으면 배우 · 카메라 지정 · 덮개가 비고, 세트는 남거나 다음 set_open으로 바뀐다"
               },
               "ln_7ywy7s0d": {
                 "speaker": "세트 대기",
@@ -3584,7 +3592,7 @@
               },
               "ln_w6arjv1a": {
                 "speaker": "반입 방법",
-                "text": "제안 — 통째로 들여 초록 → 끊기 → 마지막에 2D 걷기(이음매 ⑤-4를 바꾼다)"
+                "text": "정함(12-13) — 통째로 들여 초록 → 끊기 → 마지막에 2D 걷기(이음매 ⑤-4를 바꿨다)"
               },
               "ln_5j25s709": {
                 "speaker": "선택지 상자",
@@ -3647,11 +3655,11 @@
             "entries": {
               "ln_hp4szse6": {
                 "speaker": "set의 이름",
-                "text": "Yarn의 set 문과 같다"
+                "text": "정함(12-13) — set_open"
               },
               "ln_wff05gr5": {
                 "speaker": "클립 이름",
-                "text": "대본에 _loop까지 쓰나"
+                "text": "정함(12-13) — 대본에 다 쓴다"
               },
               "ln_viyvv6q3": {
                 "speaker": "몸 블렌드 생략값",
@@ -3659,7 +3667,7 @@
               },
               "ln_8vr0m1j2": {
                 "speaker": "카메라",
-                "text": "조정값의 꼴 · 자리 이름을 마크 기준으로 저장하고 배우 이름으로 부르기(제안)"
+                "text": "조정값의 꼴은 정할 것 · 자리 이름은 정함(12-13) — 마크 기준 저장, 배우 이름으로도 부른다"
               },
               "ln_8xz1h6ka": {
                 "speaker": "화면 덮개",
@@ -3734,7 +3742,7 @@
               },
               "ln_p8e177ic": {
                 "speaker": "포즈 루프 위상",
-                "text": "제안 — 줄마다 0(스파이크 1)"
+                "text": "정함(12-13) — 줄마다 0, 튐은 스파이크 1에서 확인"
               },
               "ln_fuac419p": {
                 "speaker": "허용 오차",

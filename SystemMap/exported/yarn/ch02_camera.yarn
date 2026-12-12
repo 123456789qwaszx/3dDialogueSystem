@@ -16,6 +16,7 @@ title: ch02_cam_names
 크기별: 배우 자리마다 close · default · wide — 예: miti.close #line:ln_kc6fjhaw
 관계: two_shot · ots_miti처럼 두 사람을 묶는 것 #line:ln_t9xppq84
 수: 대화 장면 하나에 대여섯 개면 대개 충분 #line:ln_974fu09w
+바뀜(12-13): 프리팹에는 마크 기준으로 저장(talk_a.close) — 대본은 배우 이름(miti.close)으로도 부르고 그 배우가 선 마크로 풀어 찾는다, 마크 이름과 배우 이름이 겹치면 오류 #line:ln_id3gu5iw
 ===
 
 // 에피소드: 값과 단위 (C2 · C3 · C4)

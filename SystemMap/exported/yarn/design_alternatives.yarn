@@ -6,7 +6,7 @@ title: dsn_alt_anim
 Animator 상태 머신: 버림 — 전이의 내부 상태 때문에 줄 시크가 번거롭다 → Playables 직접(ch02_anim_drive) #line:ln_stdus53g
 Timeline만으로: 공들일 줄의 덮어쓰기로만 — 줄마다 타임라인을 만들면 대본이 연출을 잃는다 #line:ln_ns7539pj
 Humanoid 리타깃: 버림 — 체형 차가 크면 손이 닿는 동작이 어긋난다 → Generic + 표준 스켈레톤 + Maya에서 체형 그룹별로(ch02_anim_rig) #line:ln_qp8xdfye
-루프 위상 이어 가기: 버림(제안) — 기다린 시간이 화면에 남아 같은 화면이 깨진다(7절) #line:ln_u03at2kd
+루프 위상 이어 가기: 버림(정함 12-13) — 기다린 시간이 화면에 남아 같은 화면이 깨진다(7절) #line:ln_u03at2kd
 ===
 
 // 에피소드: 카메라 · 공간
@@ -24,5 +24,5 @@ title: dsn_alt_structure
 runtime 원본에서 끊기: 처음 정했다가 바뀜(12-13) — 원본을 건드리지 않고 복사 반입 뒤 여기서 끊는다(ch02_seamd_where) #line:ln_txtybjhj
 2D와 한 프로젝트: 버림 — 3D를 따로 키운다 #line:ln_gk079fpt
 Yarn Spinner 다시 쓰기: 버림 — runtime이 대본을 직접 읽는 길을 그대로 반입한다 #line:ln_0w5k8pgi
-처음부터 2D를 빼고 반입: 버림(제안) — 깨진 컴파일을 큰 한 번에 고쳐야 한다, 통째로 들여 초록에서 시작한다(반입 명세 1절) #line:ln_f0ub1p1b
+처음부터 2D를 빼고 반입: 버림(정함 12-13) — 깨진 컴파일을 큰 한 번에 고쳐야 한다, 통째로 들여 초록에서 시작한다(반입 명세 1절) #line:ln_f0ub1p1b
 ===

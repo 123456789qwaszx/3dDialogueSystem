@@ -28,6 +28,6 @@ title: dsn_ov_scenes
 ---
 상주 씬: 디렉터(재생 조립) · 대사창 UI · 카메라 하나 · 오디오 · 초점 Volume · 배우 뿌리 — 끝까지 남는다 #line:ln_2z2bp6ir
 세트 씬: Additive — 세트 키 하나에 씬 하나, 조명 · 프로브 · 분위기 Volume · 스테이지 프리팹, 카메라 없음(ch02_space_set) #line:ln_hb2skxt9
-바꾸는 때: 진행의 장면(SceneId) 경계의 set 명령 — 줄 시크 중에는 다시 불러오지 않는다 #line:ln_m0kk146s
+바꾸는 때: 진행의 장면(SceneId) 경계의 set_open 명령 — 줄 시크 중에는 다시 불러오지 않는다 #line:ln_m0kk146s
 배우: 상주 씬의 배우 뿌리 아래에 세우고 마크의 월드 자리에 놓는다 — 세트를 바꿔도 배우는 무대가 관리한다 #line:ln_817mafie
 ===

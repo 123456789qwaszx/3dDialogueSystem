@@ -4,12 +4,12 @@
 title: dsn_d_head
 ---
 자리: 첫 줄의 앞 앵커 in(ch02_actor_cast) #line:ln_a0pwqqvp
-set 세트키: 세트 씬을 연다 — 같으면 그대로, 다 열릴 때까지 재생 대기 #line:ln_6uuce0in
+set_open 세트키: 세트 씬을 연다 — 같으면 그대로, 다 열릴 때까지 재생 대기 #line:ln_6uuce0in
 stage 스테이지: 이번 장면의 스테이지 프리팹(세트 씬 안의 이름) — 마크와 카메라 자리를 여기서 찾는다 #line:ln_p5m3spd4
 cast 배우 캐릭터키 옷: 배우를 세운다 — 인자가 하나면 배우 = 캐릭터 키, 옷 생략값 default #line:ln_1e8328qg
 mark 배우 마크: 배우를 그 마크에 바로 놓는다 — 몸 방향은 마크의 정면 #line:ln_ii98emdh
-예: at in set riverside · at in stage campfire_a · at in cast miti miti · at in mark miti talk_a #line:ln_zz2bqsae
-정할 것: set은 Yarn의 set 문과 이름이 같다 — at 안이라 읽기는 된다(at은 첫 칸만 Yarn 문인지 본다, 12-13 확인), 사람이 헷갈리면 이름을 바꾼다 #line:ln_13f8shp1
+예: at in set_open riverside · at in stage campfire_a · at in cast miti miti · at in mark miti talk_a #line:ln_zz2bqsae
+정함(12-13): 세트 명령은 set_open — set은 Yarn의 set 문과 헷갈린다(런타임 읽기는 됐다 — at은 첫 칸만 Yarn 문인지 본다) #line:ln_13f8shp1
 ===
 
 // 에피소드: 명령 표 — 배우 (M1)
@@ -21,7 +21,7 @@ face 배우 표정 길이: 표정 세트의 이름 — 남는다, M1은 받기�
 look 배우 대상 길이: 고개 · 눈이 대상 배우를 본다, off로 끈다 — M1 뒤 #line:ln_uu52r805
 enter · exit: 장면 중간의 등장 · 퇴장 — M1 뒤 #line:ln_19irnf4r
 예: at start act miti trans_stand_to_hands_hip · at a act terara gest_nod_add #line:ln_17davyhj
-정할 것: 대본에 클립 이름을 다 쓰나(pose_hands_hip_loop) — ch02_anim_select의 예는 _loop를 뺐다 #line:ln_vd18u5pe
+정함(12-13): 대본에 클립 이름을 다 쓴다 — 파일 이름과 같다, 예 act miti pose_hands_hip_loop(ch02_anim_select의 옛 예는 바뀜) #line:ln_vd18u5pe
 ===
 
 // 에피소드: 명령 표 — 카메라 (M1)
@@ -31,7 +31,8 @@ cam 자리: 그 카메라 자리로 컷 — 줄 머리의 기본 #line:ln_xrwmhi
 cam 자리 blend 길이 이징: 앞 값에서 그 자리로 블렌드 — 위치 직선 · 회전 구면 · 렌즈 · 초점 함께(ch02_cam_transition) #line:ln_91nm57z8
 cam_move 자리 길이 이징: 말 도중 앵커에서 이동 — 출발은 지금 값 #line:ln_ssqttvka
 focus 거리 조리개 길이: 피사계 심도를 덮어쓴다 — 생략하면 카메라 자리의 값 #line:ln_qyfmrtbp
-자리 이름: 제안 — 프리팹에는 마크 기준으로 저장하고 대본에서는 배우 이름으로도 부른다(파이프라인 명세 6절) #line:ln_04rf670f
+자리 이름: 정함(12-13) — 프리팹에는 마크 기준(talk_a.close)으로 저장, 대본은 배우 이름(miti.close)으로도 부르고 그 배우가 선 마크로 풀어 찾는다(파이프라인 명세 6절) #line:ln_04rf670f
+겹침: 마크 이름과 배우 이름이 같으면 오류 — miti.close가 늘 하나로 풀리게(정함 12-13) #line:ln_zjqbpvuw
 예: at start cam ots_miti · at start cam two_shot blend 20fr inout · at a cam_move miti.close 45fr out #line:ln_dyjwnw47
 정할 것: 조정값의 꼴 — 옆으로 조금 · 렌즈만 바꾸기 #line:ln_hjwd1ix6
 ===

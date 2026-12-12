@@ -927,8 +927,8 @@
                 "text": "파일 이름 = 클립 이름, 파일 하나에 클립 하나"
               },
               "ln_46i8bh38": {
-                "speaker": "정할 것",
-                "text": "대본에 _loop · _add까지 쓰나(설계서 12절)"
+                "speaker": "정함(12-13)",
+                "text": "대본에는 머리말 · 꼬리까지 다 쓴다 — 파일 이름과 같게, 찾기 규칙이 따로 없다"
               }
             }
           }
@@ -1062,7 +1062,7 @@
               },
               "ln_8r1anyhx": {
                 "speaker": "포즈 루프",
-                "text": "첫 프레임 = 끝 프레임"
+                "text": "첫 프레임 = 끝 프레임, 움직임은 작게 — 줄마다 위상 0으로 돌아가므로(정함 12-13, 설계서 7절)"
               },
               "ln_6xipsjdj": {
                 "speaker": "전환",
@@ -1354,6 +1354,10 @@
           {
             "id": "ln_ztpmek1m",
             "revision": 1
+          },
+          {
+            "id": "ln_prpm0zby",
+            "revision": 1
           }
         ],
         "locales": [
@@ -1378,7 +1382,11 @@
               },
               "ln_ztpmek1m": {
                 "speaker": "배우 이름으로",
-                "text": "제안 — 대본의 miti.close는 miti가 선 마크(talk_a)의 talk_a.close로 바꿔 찾는다(ch02_cam_names의 예는 배우 이름이었다)"
+                "text": "정함(12-13) — 대본의 miti.close는 miti가 선 마크(talk_a)의 talk_a.close로 풀어 찾는다, ots_miti도 같다"
+              },
+              "ln_prpm0zby": {
+                "speaker": "겹침",
+                "text": "마크 이름과 배우 이름이 같으면 오류 — 마크는 talk_a처럼 배우 이름이 될 수 없는 꼴로(정함 12-13)"
               }
             }
           }

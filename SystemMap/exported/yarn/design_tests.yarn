@@ -16,7 +16,7 @@ title: dsn_test_edit
 title: dsn_test_play
 ---
 같은 화면: 견본 대본에서 줄마다 순서대로와 바로 시크를 견준다(7절) #line:ln_ni8t7g0d
-장면 경계: 장면을 닫으면 배우 · 카메라 지정 · 덮개가 비고, 세트는 남거나 다음 set으로 바뀐다 #line:ln_jkdvsvnx
+장면 경계: 장면을 닫으면 배우 · 카메라 지정 · 덮개가 비고, 세트는 남거나 다음 set_open으로 바뀐다 #line:ln_jkdvsvnx
 세트 대기: 여는 중 정지 · 되감기(스파이크 3을 시험으로) #line:ln_7ywy7s0d
 저장: 저장한 줄에서 불러와 같은 화면 #line:ln_jxey6khq
 ===

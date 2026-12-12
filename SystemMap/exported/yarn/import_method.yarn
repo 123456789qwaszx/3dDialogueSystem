@@ -9,7 +9,7 @@ Unity: 같은 판 6000.3.16f1 — 패키지 판도 맞춘다(TMP · UI · Input 
 입력: runtime이 옛 입력(Input.GetKey)을 쓴다 — Active Input Handling을 Both로(ch00_now_fix) #line:ln_eykhegeu
 ===
 
-// 에피소드: 방법 (제안)
+// 에피소드: 방법 (정함 12-13)
 title: imp_m_how
 ---
 1 통째로: 2절의 것과 2D Stage · Editor를 원본 경로 · .meta 그대로 복사 #line:ln_qjwxkc4w
@@ -17,7 +17,7 @@ title: imp_m_how
 3 끊기: 4절의 ⑤ 단계를 하나씩 — 단계마다 초록 #line:ln_g8uehjtt
 4 걷기: 마지막에 2D Stage · 2D 브리지 · Editor · 2D 시험을 걷는다 #line:ln_m7hh84vq
 까닭: 시험이 단계마다 지켜 준다 — 처음부터 2D를 빼면 깨진 컴파일을 큰 한 번에 고쳐야 한다 #line:ln_dg2h3ajb
-바뀜: 이음매 ⑤-4의 「들이지 않는다」를 「들였다가 마지막에 걷는다」로 — 확인받을 것 #line:ln_uga6hqp4
+정함(12-13): 이음매 ⑤-4의 「들이지 않는다」를 「들였다가 마지막에 걷는다」로 바꿨다(ch02_seamd_s4) #line:ln_uga6hqp4
 2D 화면: 2D 견본 씬 · 그림은 들이지 않는다 — 초록은 EditMode로만 본다 #line:ln_yvhfnas7
 ===
 

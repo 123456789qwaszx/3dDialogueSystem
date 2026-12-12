@@ -64,7 +64,7 @@ title: map_board
 title: map_status
 ---
 끝: 결정 다섯 — 애니메이션 방식 · 카메라 · 공간 규약과 배우 · 캐릭터 · 이음매 #line:ln_6aw8y4e2
-이번: 설계서 · 반입 명세 · 파이프라인 명세 초안 — 「제안」과 「정할 것」을 확인받는다 #line:ln_cadj11c9
+이번: 설계서 · 반입 명세 · 파이프라인 명세 초안 — 넷을 정함(12-13): 반입 차례 · 포즈 루프 위상 · 카메라 자리 이름 · set_open과 클립 이름, 남은 것은 설계서 12절 #line:ln_cadj11c9
 다음: 스파이크 넷(설계서 9절) → 그 결과로 계약 확정 → 반입 시작 #line:ln_pp0zzmdp
 옛 메모: ch02의 reuse · seam · stage · command · seek · ui 장면은 결정 전의 메모다 — 어긋나면 설계서와 결정 장면을 따른다 #line:ln_rrnx9v50
 ===

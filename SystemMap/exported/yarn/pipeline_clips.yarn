@@ -8,7 +8,7 @@ title: pip_cl_names
 전환: trans_A_to_B — 예 trans_stand_to_hands_hip #line:ln_4n634k31
 몸짓: gest_내용_add — 예 gest_nod_add #line:ln_e6ez9ric
 파일: 파일 이름 = 클립 이름, 파일 하나에 클립 하나 #line:ln_bbk232cb
-정할 것: 대본에 _loop · _add까지 쓰나(설계서 12절) #line:ln_46i8bh38
+정함(12-13): 대본에는 머리말 · 꼬리까지 다 쓴다 — 파일 이름과 같게, 찾기 규칙이 따로 없다 #line:ln_46i8bh38
 ===
 
 // 에피소드: 폴더와 찾기
@@ -25,7 +25,7 @@ title: pip_cl_maya
 ---
 장면: 그 체형 그룹의 기준 캐릭터에 키를 준다 #line:ln_yjgy796a
 프레임: 30fps — Maya 시간 단위를 ntsc(30fps)로 #line:ln_9y7xpjk7
-포즈 루프: 첫 프레임 = 끝 프레임 #line:ln_8r1anyhx
+포즈 루프: 첫 프레임 = 끝 프레임, 움직임은 작게 — 줄마다 위상 0으로 돌아가므로(정함 12-13, 설계서 7절) #line:ln_8r1anyhx
 전환: 끝 프레임 = 도착 포즈 루프의 첫 프레임 #line:ln_6xipsjdj
 몸짓: 프레임 0에 기준 포즈, 그 뒤 움직임 — Unity가 차이만 쓴다 #line:ln_6quj8hbw
 굽기: 컨트롤 리그를 조인트에 굽고 조인트만 FBX로 — 스케일 키 없음 #line:ln_6w4buckp
