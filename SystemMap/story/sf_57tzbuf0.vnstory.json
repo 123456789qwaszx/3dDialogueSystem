@@ -257,7 +257,7 @@
               },
               "ln_n6tiirq8": {
                 "speaker": "모델",
-                "text": "공개 모델은 개인 연습용 · 로컬 전용 · git 제외(Assets/_LocalModels/)"
+                "text": "남이 만든 모델은 개인 연습용 · 로컬 전용 · git 제외(Assets/_LocalModels/) — MMD는 쓰지 않는다(12-13)"
               },
               "ln_g55gj5xz": {
                 "speaker": "확인",
@@ -2725,6 +2725,10 @@
           {
             "id": "ln_f0ub1p1b",
             "revision": 1
+          },
+          {
+            "id": "ln_rvcs50hj",
+            "revision": 1
           }
         ],
         "locales": [
@@ -2746,6 +2750,10 @@
               "ln_f0ub1p1b": {
                 "speaker": "처음부터 2D를 빼고 반입",
                 "text": "버림(정함 12-13) — 깨진 컴파일을 큰 한 번에 고쳐야 한다, 통째로 들여 초록에서 시작한다(반입 명세 1절)"
+              },
+              "ln_rvcs50hj": {
+                "speaker": "MMD 공식 모델",
+                "text": "버림(12-13 소유자) — 스튜디오가 쓰지 않고 게임용이 아니다, 걷었다"
               }
             }
           }
@@ -2804,7 +2812,7 @@
               },
               "ln_mt5842w2": {
                 "speaker": "2 모델",
-                "text": "MMD → Blender → FBX를 Generic으로 들여도 본 · 스키닝 · 모핑이 깨지지 않는다 — 걸린 곳: 파이프라인 명세"
+                "text": "다음(12-13) — 유니티짱 1.4.0을 표준 스켈레톤으로 맞춰 Generic으로 들일 수 있나 — 걸린 곳: 파이프라인 명세"
               },
               "ln_d9vh6uxx": {
                 "speaker": "3 세트 대기",
@@ -2816,7 +2824,7 @@
               },
               "ln_ezm8pzqv": {
                 "speaker": "차례",
-                "text": "1 · 4는 Mixamo로, 3은 재생 없이, 2는 후보 모델 하나로 — 서로 기다리지 않는다"
+                "text": "1 · 4는 Mixamo로(통과), 3은 재생 없이, 2는 유니티짱으로"
               }
             }
           }
@@ -2948,27 +2956,35 @@
         "sourceRevision": 0,
         "lines": [
           {
-            "id": "ln_ci17ufuh",
+            "id": "ln_tytenrmd",
             "revision": 1
           },
           {
-            "id": "ln_iw2gf9i0",
+            "id": "ln_b1hfd6rv",
             "revision": 1
           },
           {
-            "id": "ln_31sgw2jg",
+            "id": "ln_7tjsb3zs",
             "revision": 1
           },
           {
-            "id": "ln_m7dfbvuu",
+            "id": "ln_txqpgmfm",
             "revision": 1
           },
           {
-            "id": "ln_f9smus3e",
+            "id": "ln_thher8gz",
             "revision": 1
           },
           {
-            "id": "ln_sj96tt7r",
+            "id": "ln_9x6vv5tr",
+            "revision": 1
+          },
+          {
+            "id": "ln_scta6d7f",
+            "revision": 1
+          },
+          {
+            "id": "ln_c75x88b3",
             "revision": 1
           }
         ],
@@ -2976,29 +2992,37 @@
           {
             "locale": "ko-KR",
             "entries": {
-              "ln_ci17ufuh": {
+              "ln_tytenrmd": {
                 "speaker": "질문",
-                "text": "공개 MMD 모델 하나를 표준 스켈레톤 FBX로 바꿔 Generic으로 들일 수 있나"
+                "text": "게임용 모델 하나를 표준 스켈레톤 이름 · 계층 · 축으로 맞춰 Generic으로 들일 수 있나"
               },
-              "ln_iw2gf9i0": {
+              "ln_b1hfd6rv": {
+                "speaker": "바뀜(12-13)",
+                "text": "MMD를 걷었다 — 스튜디오가 쓰지 않고, 뜯어 보니 게임용이 아니다(소유자)"
+              },
+              "ln_7tjsb3zs": {
+                "speaker": "모델",
+                "text": "정함(12-13) — 유니티짱 3D 모델 데이터 1.4.0, 공식 사이트판(Asset Store판 1.2.2는 2020년에 멈췄다) · UCL 3.0"
+              },
+              "ln_txqpgmfm": {
+                "speaker": "보고서",
+                "text": "메뉴 Spikes, 2 모델 보고서 — 계층 · 스키닝 본 · 블렌드셰이프 · 재질 · 임포트 설정 · 키를 Assets/_Spikes/Spike2/Reports에 적는다, 대응표 초안의 근거"
+              },
+              "ln_thher8gz": {
                 "speaker": "만들 것",
-                "text": "Blender(mmd_tools) 가져오기 · 정리 스크립트 첫판 · FBX · Unity 임포트 · 본을 손으로 돌려 포즈 하나"
+                "text": "Maya에서 이름 · 계층 맞추기 · FBX · Unity 임포트 · M1 이름의 클립 하나 받기"
               },
-              "ln_31sgw2jg": {
+              "ln_9x6vv5tr": {
                 "speaker": "재는 것",
-                "text": "본 수 · 이름 · 축 · 단위 · A 포즈 · 모핑 이름 · 재질 구성 · FBX 축과 배율 값"
+                "text": "본 수 · 이름 · 축 · 단위 · 바인드 포즈 · 블렌드셰이프 이름 · 재질 구성"
               },
-              "ln_m7dfbvuu": {
+              "ln_scta6d7f": {
                 "speaker": "통과",
-                "text": "Unity에서 깨진 스키닝 없이 서고 포즈 하나를 받는다"
+                "text": "Unity에서 깨진 스키닝 없이 서고 클립 하나를 받는다"
               },
-              "ln_f9smus3e": {
-                "speaker": "실패하면",
-                "text": "그 후보를 빼고 조건표에 까닭을 적는다 — 둘째 후보로"
-              },
-              "ln_sj96tt7r": {
+              "ln_c75x88b3": {
                 "speaker": "정하는 것",
-                "text": "파이프라인 명세의 「스파이크 뒤」 — 조인트 대응 · FBX 설정 · MMD 배율"
+                "text": "파이프라인 명세의 조인트 대응 · 내보내기 설정"
               }
             }
           }
@@ -3522,7 +3546,7 @@
             "entries": {
               "ln_7s9md34m": {
                 "speaker": "할 일",
-                "text": "후보 모델 고르기 → 정리 스크립트 → 표준 스켈레톤 → Maya 클립(M1과 같은 이름) → 체형 그룹 둘"
+                "text": "모델 출처 정하기 → Maya에서 표준 스켈레톤으로 맞추기 → Maya 클립(M1과 같은 이름) → 체형 그룹 둘"
               },
               "ln_ia2ffj7n": {
                 "speaker": "끝",
@@ -3770,6 +3794,10 @@
           {
             "id": "ln_fuac419p",
             "revision": 1
+          },
+          {
+            "id": "ln_ge6w5dug",
+            "revision": 1
           }
         ],
         "locales": [
@@ -3795,6 +3823,10 @@
               "ln_fuac419p": {
                 "speaker": "허용 오차",
                 "text": "정함(12-13) — 1mm · 0.1도(스파이크 1)"
+              },
+              "ln_ge6w5dug": {
+                "speaker": "모델 출처",
+                "text": "정함(12-13) — 첫 모델은 유니티짱 1.4.0, 두 번째 체형은 나중(후보 VRoid Studio)"
               }
             }
           }

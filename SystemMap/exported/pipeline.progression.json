@@ -244,7 +244,7 @@
     },
     {
       "EpisodeId": "pip_cv_script",
-      "Title": "정리 스크립트가 하는 일",
+      "Title": "맞추기 스크립트가 하는 일 (Maya)",
       "IndexText": "",
       "DialogueEntryId": "pip_cv_script",
       "VisibleConditions": [],
@@ -269,7 +269,7 @@
     },
     {
       "EpisodeId": "pip_cv_fbx",
-      "Title": "FBX 내보내기 설정 (스파이크 2 뒤 확정)",
+      "Title": "FBX 내보내기 설정 (Maya — 스파이크 2 뒤 확정)",
       "IndexText": "",
       "DialogueEntryId": "pip_cv_fbx",
       "VisibleConditions": [],

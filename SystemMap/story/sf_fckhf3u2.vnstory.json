@@ -323,6 +323,10 @@
           {
             "id": "ln_wd7pgxen",
             "revision": 1
+          },
+          {
+            "id": "ln_g5gnhp4t",
+            "revision": 1
           }
         ],
         "locales": [
@@ -336,6 +340,10 @@
               "ln_wd7pgxen": {
                 "speaker": "FBX",
                 "text": "공식 공개 MMD 모델을 Blender에서 표준 스켈레톤으로 바꿔 FBX로 — Generic으로 임포트(캐릭터 장면)"
+              },
+              "ln_g5gnhp4t": {
+                "speaker": "바뀜(12-13)",
+                "text": "MMD는 걷었다 — 스튜디오가 쓰지 않고 게임용이 아니다, 게임용 FBX 모델로(출처는 정할 것)"
               }
             }
           }

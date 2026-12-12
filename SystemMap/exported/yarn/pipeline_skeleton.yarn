@@ -4,7 +4,7 @@
 title: pip_sk_def
 ---
 뜻: 조인트 이름 · 계층 · 로컬 축을 모든 캐릭터가 같게, 뼈 길이만 다르게(ch02_anim_rig) #line:ln_64i4y4hj
-정의서: 대응표 하나 — 표준 이름과 MMD 본 이름의 짝, 이 표가 곧 표준 스켈레톤(ch02_char_skeleton) #line:ln_53peksgh
+정의서: 대응표 하나 — 표준 이름과 그 모델의 본 이름의 짝, 출처마다 하나 · 이 표가 곧 표준 스켈레톤(ch02_char_skeleton) #line:ln_53peksgh
 공용 범위: 몸통 · 팔 · 다리 · 손가락 · 머리 · 눈 — 흔들림 본은 캐릭터마다 자유 #line:ln_wakm8avi
 바인드: A 포즈(ch02_char_bind) #line:ln_8magkjai
 원점: 루트는 발 사이 바닥 · 정면 +Z #line:ln_zn6ugi17
@@ -13,38 +13,35 @@ title: pip_sk_def
 // 에피소드: 조인트 — 몸통 · 머리 (제안)
 title: pip_sk_body
 ---
-Root: 발 사이 바닥 — MMD 全ての親, 없으면 새로 만든다 #line:ln_fc4sr7pa
-Hips: 골반 — MMD 下半身, センター · グルーブ의 움직임을 여기로 합친다 #line:ln_7cz1ekbz
-Spine · Chest: MMD 上半身 · 上半身2 — 上半身을 Hips 아래로 옮긴다 #line:ln_hfkjetjh
-Neck · Head: MMD 首 · 頭 #line:ln_sttfzv0z
-Eye_L · Eye_R: MMD 左目 · 右目 #line:ln_q3zrc8xm
-스파이크 뒤: センター · グルーブ를 합치는 법과 上半身을 옮긴 뒤의 변형(스파이크 2) #line:ln_41dbsfyv
+Root: 발 사이 바닥 — 위치 0 · 회전 0, 모든 조인트의 부모 #line:ln_eh1q6qgg
+Hips: 골반 — 다리와 Spine의 부모 #line:ln_tujjcipw
+Spine · Chest: 허리 · 가슴 — Chest 아래에 Neck과 어깨 #line:ln_wvehc5w2
+Neck · Head: 목 · 머리 #line:ln_be0a4c79
+Eye_L · Eye_R: 눈 — 시선(M1 뒤) #line:ln_imfhbcsn
+출처마다: 그 모델의 본 이름과의 짝은 대응표에 — 출처를 정한 뒤 채운다 #line:ln_bzarerwp
 ===
 
 // 에피소드: 조인트 — 팔 · 다리 (제안)
 title: pip_sk_limbs
 ---
-팔: Shoulder · UpperArm · LowerArm · Hand에 _L · _R — MMD 左肩 · 左腕 · 左ひじ · 左手首 #line:ln_47xpcjz5
-다리: UpperLeg · LowerLeg · Foot · Toes에 _L · _R — MMD 左足 · 左ひざ · 左足首 · 左つま先 #line:ln_2agbkf97
-걷는 본: IK 본(足ＩＫ · つま先ＩＫ)과 보조 본(肩P 등) #line:ln_qmm31ze8
-D 본: 足D · ひざD · 足首D가 변형을 맡는 모델은 D 본을 남겨 표준 이름을 준다 — 스파이크 2에서 확인 #line:ln_khr6e067
-비틀림 본: 腕捩 · 手捩는 가중치를 부모로 합쳐 걷는다 — 손목이 거칠면 표준에 Twist를 더할지 정할 것 #line:ln_48tkc4d4
+팔: Shoulder · UpperArm · LowerArm · Hand에 _L · _R #line:ln_4z3s4pu6
+다리: UpperLeg · LowerLeg · Foot · Toes에 _L · _R #line:ln_ffn70bkg
+보조 본: IK · 보조 본은 표준에 넣지 않는다 — 클립은 변형 본에만 키를 준다 #line:ln_aejaasbx
+비틀림 본: 정할 것 — 팔뚝 · 손목 비틀림(Twist)을 표준에 넣을지, 넣지 않으면 가중치를 부모로 #line:ln_z1hmba2e
 ===
 
 // 에피소드: 조인트 — 손가락 (제안)
 title: pip_sk_fingers
 ---
-이름: Thumb1 ~ 3 · Index1 ~ 3 · Middle1 ~ 3 · Ring1 ~ 3 · Little1 ~ 3에 _L · _R #line:ln_d1y848z7
-MMD: 左親指０ ~ ２ · 左人指１ ~ ３ · 左中指１ ~ ３ · 左薬指１ ~ ３ · 左小指１ ~ ３ #line:ln_8n1t1211
-엄지: 親指０이 있는 모델과 없는 모델이 있다 — Thumb1에 무엇을 대응할지 스파이크 2에서 #line:ln_tev7r1zf
-이름 낱말: Unity Humanoid의 뼈 이름 낱말을 따른다 — Humanoid는 쓰지 않지만 사람이 읽기 쉽다 #line:ln_kdcx1zhb
+이름: Thumb1 ~ 3 · Index1 ~ 3 · Middle1 ~ 3 · Ring1 ~ 3 · Little1 ~ 3에 _L · _R #line:ln_ia495f4h
+이름 낱말: Unity Humanoid의 뼈 이름 낱말을 따른다 — Humanoid는 쓰지 않지만 사람이 읽기 쉽다 #line:ln_tisyd3qt
 ===
 
 // 에피소드: 축 · 단위
 title: pip_sk_axes
 ---
-단위: Maya cm · Blender와 Unity m — 임포트에서 m로, 스케일 키 없음 #line:ln_za6e25zy
-MMD 배율: 확인할 것 — mmd_tools로 가져올 때 MMD 단위를 m로 바꾸는 배율(흔히 0.08) #line:ln_hjmtvefj
+단위: Maya cm · Unity m — 임포트에서 m로, 스케일 키 없음 #line:ln_za6e25zy
+확인할 것: 모델의 키가 m로 맞게 들어오는지 — 출처를 정한 뒤 들이기 시험(스파이크 2)에서 #line:ln_hjmtvefj
 로컬 축: 정할 것 — 같은 이름의 조인트는 모든 캐릭터에서 축이 같아야 클립을 나눠 쓴다, 정리 스크립트가 맞춘다 #line:ln_2rf9tv6d
 좌우: 정할 것 — 대칭 축 규칙, Maya 미러와 맞춘다 #line:ln_uu8edb0r
 확인: Maya에서 두 캐릭터에 같은 회전값을 줘 같은 자세가 되는지(ch02_char_groups) #line:ln_70hq7yaq

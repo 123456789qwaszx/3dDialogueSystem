@@ -40,11 +40,11 @@
               },
               "ln_m6i0u30m": {
                 "speaker": "차례",
-                "text": "1 표준 스켈레톤 → 2 모델 변환 → 3 Unity 임포트 → 4 클립 → 5 표정 → 6 스테이지와 세트 → 7 폴더와 git"
+                "text": "1 표준 스켈레톤 → 2 모델 들이기 → 3 Unity 임포트 → 4 클립 → 5 표정 → 6 스테이지와 세트 → 7 폴더와 git"
               },
               "ln_6yp0f91h": {
                 "speaker": "상태",
-                "text": "초안(12-13) — 조인트 대응 · FBX 설정 · 배율은 스파이크 2 뒤 확정"
+                "text": "초안(12-13) — 첫 모델은 유니티짱(12-13), 들이기 시험 뒤 2절과 조인트 대응 · 내보내기 값을 채운다"
               }
             }
           }
@@ -103,7 +103,7 @@
               },
               "ln_53peksgh": {
                 "speaker": "정의서",
-                "text": "대응표 하나 — 표준 이름과 MMD 본 이름의 짝, 이 표가 곧 표준 스켈레톤(ch02_char_skeleton)"
+                "text": "대응표 하나 — 표준 이름과 그 모델의 본 이름의 짝, 출처마다 하나 · 이 표가 곧 표준 스켈레톤(ch02_char_skeleton)"
               },
               "ln_wakm8avi": {
                 "speaker": "공용 범위",
@@ -144,27 +144,27 @@
         "sourceRevision": 0,
         "lines": [
           {
-            "id": "ln_fc4sr7pa",
+            "id": "ln_eh1q6qgg",
             "revision": 1
           },
           {
-            "id": "ln_7cz1ekbz",
+            "id": "ln_tujjcipw",
             "revision": 1
           },
           {
-            "id": "ln_hfkjetjh",
+            "id": "ln_wvehc5w2",
             "revision": 1
           },
           {
-            "id": "ln_sttfzv0z",
+            "id": "ln_be0a4c79",
             "revision": 1
           },
           {
-            "id": "ln_q3zrc8xm",
+            "id": "ln_imfhbcsn",
             "revision": 1
           },
           {
-            "id": "ln_41dbsfyv",
+            "id": "ln_bzarerwp",
             "revision": 1
           }
         ],
@@ -172,29 +172,29 @@
           {
             "locale": "ko-KR",
             "entries": {
-              "ln_fc4sr7pa": {
+              "ln_eh1q6qgg": {
                 "speaker": "Root",
-                "text": "발 사이 바닥 — MMD 全ての親, 없으면 새로 만든다"
+                "text": "발 사이 바닥 — 위치 0 · 회전 0, 모든 조인트의 부모"
               },
-              "ln_7cz1ekbz": {
+              "ln_tujjcipw": {
                 "speaker": "Hips",
-                "text": "골반 — MMD 下半身, センター · グルーブ의 움직임을 여기로 합친다"
+                "text": "골반 — 다리와 Spine의 부모"
               },
-              "ln_hfkjetjh": {
+              "ln_wvehc5w2": {
                 "speaker": "Spine · Chest",
-                "text": "MMD 上半身 · 上半身2 — 上半身을 Hips 아래로 옮긴다"
+                "text": "허리 · 가슴 — Chest 아래에 Neck과 어깨"
               },
-              "ln_sttfzv0z": {
+              "ln_be0a4c79": {
                 "speaker": "Neck · Head",
-                "text": "MMD 首 · 頭"
+                "text": "목 · 머리"
               },
-              "ln_q3zrc8xm": {
+              "ln_imfhbcsn": {
                 "speaker": "Eye_L · Eye_R",
-                "text": "MMD 左目 · 右目"
+                "text": "눈 — 시선(M1 뒤)"
               },
-              "ln_41dbsfyv": {
-                "speaker": "스파이크 뒤",
-                "text": "センター · グルーブ를 합치는 법과 上半身을 옮긴 뒤의 변형(스파이크 2)"
+              "ln_bzarerwp": {
+                "speaker": "출처마다",
+                "text": "그 모델의 본 이름과의 짝은 대응표에 — 출처를 정한 뒤 채운다"
               }
             }
           }
@@ -223,23 +223,19 @@
         "sourceRevision": 0,
         "lines": [
           {
-            "id": "ln_47xpcjz5",
+            "id": "ln_4z3s4pu6",
             "revision": 1
           },
           {
-            "id": "ln_2agbkf97",
+            "id": "ln_ffn70bkg",
             "revision": 1
           },
           {
-            "id": "ln_qmm31ze8",
+            "id": "ln_aejaasbx",
             "revision": 1
           },
           {
-            "id": "ln_khr6e067",
-            "revision": 1
-          },
-          {
-            "id": "ln_48tkc4d4",
+            "id": "ln_z1hmba2e",
             "revision": 1
           }
         ],
@@ -247,25 +243,21 @@
           {
             "locale": "ko-KR",
             "entries": {
-              "ln_47xpcjz5": {
+              "ln_4z3s4pu6": {
                 "speaker": "팔",
-                "text": "Shoulder · UpperArm · LowerArm · Hand에 _L · _R — MMD 左肩 · 左腕 · 左ひじ · 左手首"
+                "text": "Shoulder · UpperArm · LowerArm · Hand에 _L · _R"
               },
-              "ln_2agbkf97": {
+              "ln_ffn70bkg": {
                 "speaker": "다리",
-                "text": "UpperLeg · LowerLeg · Foot · Toes에 _L · _R — MMD 左足 · 左ひざ · 左足首 · 左つま先"
+                "text": "UpperLeg · LowerLeg · Foot · Toes에 _L · _R"
               },
-              "ln_qmm31ze8": {
-                "speaker": "걷는 본",
-                "text": "IK 본(足ＩＫ · つま先ＩＫ)과 보조 본(肩P 등)"
+              "ln_aejaasbx": {
+                "speaker": "보조 본",
+                "text": "IK · 보조 본은 표준에 넣지 않는다 — 클립은 변형 본에만 키를 준다"
               },
-              "ln_khr6e067": {
-                "speaker": "D 본",
-                "text": "足D · ひざD · 足首D가 변형을 맡는 모델은 D 본을 남겨 표준 이름을 준다 — 스파이크 2에서 확인"
-              },
-              "ln_48tkc4d4": {
+              "ln_z1hmba2e": {
                 "speaker": "비틀림 본",
-                "text": "腕捩 · 手捩는 가중치를 부모로 합쳐 걷는다 — 손목이 거칠면 표준에 Twist를 더할지 정할 것"
+                "text": "정할 것 — 팔뚝 · 손목 비틀림(Twist)을 표준에 넣을지, 넣지 않으면 가중치를 부모로"
               }
             }
           }
@@ -294,19 +286,11 @@
         "sourceRevision": 0,
         "lines": [
           {
-            "id": "ln_d1y848z7",
+            "id": "ln_ia495f4h",
             "revision": 1
           },
           {
-            "id": "ln_8n1t1211",
-            "revision": 1
-          },
-          {
-            "id": "ln_tev7r1zf",
-            "revision": 1
-          },
-          {
-            "id": "ln_kdcx1zhb",
+            "id": "ln_tisyd3qt",
             "revision": 1
           }
         ],
@@ -314,19 +298,11 @@
           {
             "locale": "ko-KR",
             "entries": {
-              "ln_d1y848z7": {
+              "ln_ia495f4h": {
                 "speaker": "이름",
                 "text": "Thumb1 ~ 3 · Index1 ~ 3 · Middle1 ~ 3 · Ring1 ~ 3 · Little1 ~ 3에 _L · _R"
               },
-              "ln_8n1t1211": {
-                "speaker": "MMD",
-                "text": "左親指０ ~ ２ · 左人指１ ~ ３ · 左中指１ ~ ３ · 左薬指１ ~ ３ · 左小指１ ~ ３"
-              },
-              "ln_tev7r1zf": {
-                "speaker": "엄지",
-                "text": "親指０이 있는 모델과 없는 모델이 있다 — Thumb1에 무엇을 대응할지 스파이크 2에서"
-              },
-              "ln_kdcx1zhb": {
+              "ln_tisyd3qt": {
                 "speaker": "이름 낱말",
                 "text": "Unity Humanoid의 뼈 이름 낱말을 따른다 — Humanoid는 쓰지 않지만 사람이 읽기 쉽다"
               }
@@ -383,11 +359,11 @@
             "entries": {
               "ln_za6e25zy": {
                 "speaker": "단위",
-                "text": "Maya cm · Blender와 Unity m — 임포트에서 m로, 스케일 키 없음"
+                "text": "Maya cm · Unity m — 임포트에서 m로, 스케일 키 없음"
               },
               "ln_hjmtvefj": {
-                "speaker": "MMD 배율",
-                "text": "확인할 것 — mmd_tools로 가져올 때 MMD 단위를 m로 바꾸는 배율(흔히 0.08)"
+                "speaker": "확인할 것",
+                "text": "모델의 키가 m로 맞게 들어오는지 — 출처를 정한 뒤 들이기 시험(스파이크 2)에서"
               },
               "ln_2rf9tv6d": {
                 "speaker": "로컬 축",
@@ -428,31 +404,27 @@
         "sourceRevision": 0,
         "lines": [
           {
-            "id": "ln_wvz3em3r",
+            "id": "ln_xg1uq1rs",
             "revision": 1
           },
           {
-            "id": "ln_ujd87zu8",
+            "id": "ln_69dt9fq5",
             "revision": 1
           },
           {
-            "id": "ln_itdsky94",
+            "id": "ln_ua3ezm7f",
             "revision": 1
           },
           {
-            "id": "ln_2sg3fycm",
+            "id": "ln_725quegk",
             "revision": 1
           },
           {
-            "id": "ln_dw17zkmb",
+            "id": "ln_5msxx8m4",
             "revision": 1
           },
           {
-            "id": "ln_gpp0dszr",
-            "revision": 1
-          },
-          {
-            "id": "ln_5k8a2846",
+            "id": "ln_qpmujqeg",
             "revision": 1
           }
         ],
@@ -460,33 +432,29 @@
           {
             "locale": "ko-KR",
             "entries": {
-              "ln_wvz3em3r": {
-                "speaker": "1 조건",
-                "text": "후보의 규약을 조건표에 — 프로그램 · 개조 · 배포 · 상업 · 표현 제한(ch02_char_search)"
+              "ln_xg1uq1rs": {
+                "speaker": "1 출처",
+                "text": "정함(12-13) — 첫 모델은 유니티짱 1.4.0(Unity Technologies Japan의 게임용 공식 모델), 두 번째 체형은 나중(후보 VRoid Studio)"
               },
-              "ln_ujd87zu8": {
-                "speaker": "2 가져오기",
-                "text": "Blender + mmd_tools로 PMX"
+              "ln_69dt9fq5": {
+                "speaker": "2 확인",
+                "text": "메시 · 스켈레톤 · 블렌드셰이프 · 바인드 포즈 · 단위 · 정면"
               },
-              "ln_itdsky94": {
-                "speaker": "3 정리",
-                "text": "정리 스크립트 하나 — 변형 본만 · 이름 대응 · 계층 고침 · 흔들림 본 따로 · 루트와 원점"
+              "ln_ua3ezm7f": {
+                "speaker": "3 맞추기",
+                "text": "Maya에서 표준 스켈레톤의 이름 · 계층 · 축으로 — 소유자의 도구"
               },
-              "ln_2sg3fycm": {
-                "speaker": "4 보고서",
-                "text": "본 목록이 대응표와 같은지 · A 포즈인지 · 정면 +Z인지 — 스크립트가 보고서를 낸다"
-              },
-              "ln_dw17zkmb": {
-                "speaker": "5 내보내기",
+              "ln_725quegk": {
+                "speaker": "4 내보내기",
                 "text": "FBX — 이 절의 설정 카드"
               },
-              "ln_gpp0dszr": {
-                "speaker": "6 들이기",
-                "text": "Assets/_LocalModels/모델키/ — git에 올리지 않는다"
+              "ln_5msxx8m4": {
+                "speaker": "5 들이기",
+                "text": "남이 만든 모델은 Assets/_LocalModels/모델키/, 직접 만든 것은 Content — git 규칙은 7절"
               },
-              "ln_5k8a2846": {
+              "ln_qpmujqeg": {
                 "speaker": "손으로 하지 않는다",
-                "text": "모델마다 같은 스크립트 — 고칠 것은 스크립트를 고친다"
+                "text": "모델마다 같은 Maya 스크립트 — 고칠 것은 스크립트를 고친다(출처를 정한 뒤 만든다)"
               }
             }
           }
@@ -515,27 +483,23 @@
         "sourceRevision": 0,
         "lines": [
           {
-            "id": "ln_ztdhhihf",
+            "id": "ln_dseth6gx",
             "revision": 1
           },
           {
-            "id": "ln_eye9ss8w",
+            "id": "ln_p5vd9i6g",
             "revision": 1
           },
           {
-            "id": "ln_jh3iisk7",
+            "id": "ln_16arx0x9",
             "revision": 1
           },
           {
-            "id": "ln_5n64uikf",
+            "id": "ln_yaskhy50",
             "revision": 1
           },
           {
-            "id": "ln_r8itmg75",
-            "revision": 1
-          },
-          {
-            "id": "ln_hzdqd3iy",
+            "id": "ln_8qwenvr7",
             "revision": 1
           }
         ],
@@ -543,29 +507,25 @@
           {
             "locale": "ko-KR",
             "entries": {
-              "ln_ztdhhihf": {
+              "ln_dseth6gx": {
                 "speaker": "본",
-                "text": "IK · 보조 본 걷기 · 비틀림 가중치 합치기 · 표준 이름으로 바꾸기 · 계층 고치기"
+                "text": "보조 본 걷기 · 표준 이름으로 바꾸기 · 계층 고치기"
               },
-              "ln_eye9ss8w": {
+              "ln_p5vd9i6g": {
                 "speaker": "흔들림 본",
                 "text": "머리카락 · 치마 · 장식 — 표준 밖 이름 그대로, 표준 조인트 아래에 남긴다"
               },
-              "ln_jh3iisk7": {
-                "speaker": "모핑",
+              "ln_16arx0x9": {
+                "speaker": "블렌드셰이프",
                 "text": "이름 목록을 보고서에 — 표정 대응표는 얼굴 단계(5절)"
               },
-              "ln_5n64uikf": {
-                "speaker": "재질",
-                "text": "그대로 — 셰이더는 얼굴 단계"
-              },
-              "ln_r8itmg75": {
+              "ln_yaskhy50": {
                 "speaker": "보고서",
-                "text": "본 수 · 걷은 본 · 짝이 없는 표준 조인트 · 모핑 목록 · 키(m)"
+                "text": "본 수 · 걷은 본 · 짝이 없는 표준 조인트 · 블렌드셰이프 목록 · 키(m)"
               },
-              "ln_hzdqd3iy": {
+              "ln_8qwenvr7": {
                 "speaker": "정할 것",
-                "text": "스크립트를 둘 자리 — 제안: 이 저장소의 Tools/blender"
+                "text": "스크립트를 둘 자리 — 제안: 이 저장소의 Tools/maya"
               }
             }
           }
@@ -594,23 +554,23 @@
         "sourceRevision": 0,
         "lines": [
           {
-            "id": "ln_9qm08z8i",
+            "id": "ln_2t0n4gi7",
             "revision": 1
           },
           {
-            "id": "ln_kum7wgeq",
+            "id": "ln_ngh7gkd9",
             "revision": 1
           },
           {
-            "id": "ln_7kxmn1r9",
+            "id": "ln_zq996pbq",
             "revision": 1
           },
           {
-            "id": "ln_93q5r5u3",
+            "id": "ln_dxqhqszd",
             "revision": 1
           },
           {
-            "id": "ln_h4svj9iv",
+            "id": "ln_e5uzz755",
             "revision": 1
           }
         ],
@@ -618,25 +578,25 @@
           {
             "locale": "ko-KR",
             "entries": {
-              "ln_9qm08z8i": {
+              "ln_2t0n4gi7": {
                 "speaker": "축",
-                "text": "Unity에서 정면 +Z · 위 +Y가 되게 — Blender의 Forward · Up 값은 스파이크에서 정한다"
+                "text": "Unity에서 정면 +Z · 위 +Y — Maya의 Y 위 · 정면 +Z 그대로"
               },
-              "ln_kum7wgeq": {
-                "speaker": "배율",
-                "text": "Unity Scale Factor 1에서 키가 맞게 — Apply Scalings 값은 스파이크에서"
+              "ln_ngh7gkd9": {
+                "speaker": "단위",
+                "text": "cm로 내보내고 Unity의 Convert Units로 m"
               },
-              "ln_7kxmn1r9": {
-                "speaker": "Leaf Bones",
-                "text": "끈다 — 끝 본이 더 생기지 않게"
-              },
-              "ln_93q5r5u3": {
+              "ln_zq996pbq": {
                 "speaker": "캐릭터 FBX",
                 "text": "메시 + 스켈레톤 + 블렌드셰이프, 애니메이션 없음"
               },
-              "ln_h4svj9iv": {
+              "ln_dxqhqszd": {
                 "speaker": "애니메이션 FBX",
-                "text": "스켈레톤 + 구운 키, 클립 하나에 파일 하나 — Maya에서(4절)"
+                "text": "스켈레톤 + 구운 키, 클립 하나에 파일 하나(4절)"
+              },
+              "ln_e5uzz755": {
+                "speaker": "확인할 것",
+                "text": "이 값들은 들이기 시험(스파이크 2)에서 확정"
               }
             }
           }
@@ -1215,8 +1175,8 @@
                 "text": "정할 것 — 제안: neutral · smile · sad · angry · surprise · troubled · blink · mouth_a · mouth_i · mouth_u · mouth_e · mouth_o"
               },
               "ln_pjjgn0xi": {
-                "speaker": "MMD 예",
-                "text": "まばたき → blink · あ い う え お → mouth_ 다섯 · 笑い → smile — 모델마다 다를 수 있다"
+                "speaker": "예",
+                "text": "모델의 블렌드셰이프 이름은 출처마다 다르다 — 대응표가 표준 이름에 잇는다"
               },
               "ln_wvixhjnw": {
                 "speaker": "섞기",
@@ -1528,7 +1488,7 @@
               },
               "ln_2trbebk6": {
                 "speaker": "정할 것",
-                "text": "Blender 정리 스크립트 자리 · 견본 스토리 폴더(Story Director 프로젝트와 내보낸 진행 JSON · yarn) 자리"
+                "text": "Maya 맞추기 스크립트 자리 · 견본 스토리 폴더(Story Director 프로젝트와 내보낸 진행 JSON · yarn) 자리"
               }
             }
           }
@@ -1575,7 +1535,7 @@
             "entries": {
               "ln_3fhyrmtg": {
                 "speaker": "올리지 않는 것",
-                "text": "공개 모델과 그 파생(FBX · 텍스처 · 프리팹) — _LocalModels 안에만"
+                "text": "남이 만든 모델과 그 파생(FBX · 텍스처 · 프리팹) — _LocalModels 안에만"
               },
               "ln_9pe4iw9f": {
                 "speaker": "주의",

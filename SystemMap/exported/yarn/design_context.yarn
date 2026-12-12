@@ -25,7 +25,7 @@ title: dsn_ctx_limit
 ---
 엔진: Unity 6.3 LTS(6000.3.16f1) · URP 17.3 — runtime과 같은 판 #line:ln_8cv79gnd
 프로젝트: runtime과 완전히 별개 — 필요한 것만 복사 반입해 여기서 고친다(ch02_seamd_where) #line:ln_de7mrmvj
-모델: 공개 모델은 개인 연습용 · 로컬 전용 · git 제외(Assets/_LocalModels/) #line:ln_n6tiirq8
+모델: 남이 만든 모델은 개인 연습용 · 로컬 전용 · git 제외(Assets/_LocalModels/) — MMD는 쓰지 않는다(12-13) #line:ln_n6tiirq8
 확인: Unity 화면 확인은 소유자 컴퓨터에서 — Claude는 코드 · 시험 · 문서 #line:ln_g55gj5xz
 애니메이션: 소유자가 Maya로 — Unity 쪽은 이 설계와 파이프라인 명세가 정한 규칙만 따른다 #line:ln_n1b5eim5
 ===

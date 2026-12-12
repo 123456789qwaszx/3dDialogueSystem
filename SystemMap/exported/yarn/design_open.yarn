@@ -27,6 +27,7 @@ title: dsn_open_stage
 중립의 카메라: 검은 덮개 또는 스테이지 기본 자리 #line:ln_gkznhvw7
 배우 인스턴스: 제안 — 숨겨 다시 쓰기 #line:ln_gmdgx28r
 인물 정의 자리: 제안 — Content/Characters #line:ln_g4r8rpbc
-포즈 루프 위상: 정함(12-13) — 줄마다 0, 튐은 스파이크 1에서 확인 #line:ln_p8e177ic
-허용 오차: 스파이크 1 #line:ln_fuac419p
+포즈 루프 위상: 정함(12-13) — 줄마다 0, 스파이크 1 통과 #line:ln_p8e177ic
+허용 오차: 정함(12-13) — 1mm · 0.1도(스파이크 1) #line:ln_fuac419p
+모델 출처: 정함(12-13) — 첫 모델은 유니티짱 1.4.0, 두 번째 체형은 나중(후보 VRoid Studio) #line:ln_ge6w5dug
 ===

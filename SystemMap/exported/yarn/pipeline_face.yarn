@@ -5,7 +5,7 @@ title: pip_fc_set
 ---
 뜻: 대본은 표준 표정 이름만 쓴다 — 캐릭터마다 대응표가 이름을 그 모델의 블렌드셰이프 값으로 바꾼다 #line:ln_6peczqk4
 이름: 정할 것 — 제안: neutral · smile · sad · angry · surprise · troubled · blink · mouth_a · mouth_i · mouth_u · mouth_e · mouth_o #line:ln_prdd7t0k
-MMD 예: まばたき → blink · あ い う え お → mouth_ 다섯 · 笑い → smile — 모델마다 다를 수 있다 #line:ln_pjjgn0xi
+예: 모델의 블렌드셰이프 이름은 출처마다 다르다 — 대응표가 표준 이름에 잇는다 #line:ln_pjjgn0xi
 섞기: 표정 하나 = 블렌드셰이프 여럿의 값 — 대응표가 갖는다 #line:ln_wvixhjnw
 립싱크: mouth_ 다섯을 쓴다(uLipSync — 얼굴 단계) #line:ln_rwb398sw
 M1: Mixamo 캐릭터는 얼굴 블렌드셰이프가 대개 없다 — face는 받기만 하고 그리지 않는다 #line:ln_f9f4svtp

@@ -412,7 +412,7 @@
           "episodeId": "dsn_spike_2",
           "x": 2160,
           "y": 320,
-          "title": "스파이크 2 — 모델 변환",
+          "title": "스파이크 2 — 모델 들이기 (유니티짱)",
           "sceneId": "risks"
         },
         {
@@ -1259,14 +1259,14 @@
           "episodeId": "pip_cv_script",
           "x": 480,
           "y": 160,
-          "title": "정리 스크립트가 하는 일",
+          "title": "맞추기 스크립트가 하는 일 (Maya)",
           "sceneId": "convert"
         },
         {
           "episodeId": "pip_cv_fbx",
           "x": 480,
           "y": 320,
-          "title": "FBX 내보내기 설정 (스파이크 2 뒤 확정)",
+          "title": "FBX 내보내기 설정 (Maya — 스파이크 2 뒤 확정)",
           "sceneId": "convert"
         },
         {
@@ -1514,7 +1514,7 @@
         },
         {
           "sceneId": "convert",
-          "name": "2 모델 변환 — MMD에서 FBX로"
+          "name": "2 모델 들이기"
         },
         {
           "sceneId": "unity",
@@ -1581,7 +1581,7 @@
           "episodeId": "ch00_pkg_model",
           "x": 1100,
           "y": 0,
-          "title": "캐릭터 형식 (정함 — MMD → FBX)",
+          "title": "캐릭터 형식 (바뀜 12-13 — MMD 걷음)",
           "sceneId": "package"
         },
         {

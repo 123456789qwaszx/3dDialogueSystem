@@ -7,6 +7,8 @@ title: ch02_char_source
 보관: 로컬 전용, git에 올리지 않는다 — Assets/_LocalModels/를 .gitignore에 넣는다 #line:ln_jd0tm8bw
 고르기: 개조를 허용하는 모델부터 — 예: 원신은 개조 허용 · 2차 배포와 상업 이용 금지 #line:ln_4nq9b9fa
 확인: 쓸 수 있는 프로그램(MMD 전용인지) · 개조 범위는 후보마다 본다 #line:ln_0psydjt4
+바뀜(12-13): MMD 공식 모델은 걷었다 — 게임용이 아니다, 출처는 다시 정한다(설계서 12절) #line:ln_sz69rjxs
+정함(12-13): 첫 모델은 유니티짱 3D 모델 데이터 1.4.0 — Unity Technologies Japan의 게임용 공식 모델 · UCL 3.0 · 개인 2차 창작은 표기 필요 없음 #line:ln_ghnkedjg
 ===
 
 // 에피소드: 바인드 포즈 (B1)
@@ -16,6 +18,7 @@ title: ch02_char_bind
 까닭: MMD 후보 대부분이 A · 팔을 내린 대화 자세에서 어깨 변형이 깨끗하다 #line:ln_mwne55fu
 참고: Generic 클립은 바인드와 무관하게 같은 자세 — 바인드는 스키닝 품질과 HumanIK 기준에만 걸린다 #line:ln_vxvc298q
 HumanIK: 캐릭터라이즈할 때만 팔을 T로 돌려 둔다(실제 작업에서 확인할 것) #line:ln_n24iiszz
+바뀜(12-13): 까닭 중 MMD 쪽은 걷혔다 — A 포즈는 어깨 변형 까닭으로 그대로, 출처를 정할 때 다시 본다 #line:ln_0cm78skw
 ===
 
 // 에피소드: 표준 스켈레톤 만들기 (B6)
@@ -27,6 +30,7 @@ title: ch02_char_skeleton
 흔들림 본: 머리카락 · 치마는 따로 남긴다 #line:ln_znr5gps5
 내보내기: FBX로 Maya와 Unity에 #line:ln_10eedd2t
 도구: 모델마다 손으로 하지 않는다 — Blender 스크립트 하나 #line:ln_rd1gzemr
+바뀜(12-13): Blender · mmd_tools 단계는 걷었다 — 맞추기는 Maya에서, 대응표가 표준 스켈레톤 정의인 것은 그대로 #line:ln_emgg1h6z
 ===
 
 // 에피소드: 체형 그룹 (B2 · B3)
@@ -52,6 +56,7 @@ title: ch02_char_face
 셰이더: 얼굴 단계에서 고른다 — 기준은 MMD 재질(툰 램프 · 스피어 맵)을 옮길 수 있는가 #line:ln_1nqg5kh1
 표정: MMD 모핑 이름은 모델마다 다를 수 있다 — 표정 세트 대응표로 맞춘다 #line:ln_n5i373e6
 흔들림: MMD의 강체 · 조인트 물리는 넘어오지 않는다 — Unity에서 다시 잡는다 #line:ln_veuvgaff
+바뀜(12-13): MMD 재질 · 모핑 · 물리 이야기는 걷었다 — 셰이더 · 표정 · 흔들림은 고른 모델을 보고 얼굴 단계에서 #line:ln_wvhs24eh
 ===
 
 // 에피소드: 후보 탐색 (할 일)
@@ -61,4 +66,5 @@ title: ch02_char_search
 조건표: 프로그램 · 개조 · 배포 · 상업 · 표현 제한 — Unity에서 못 쓰면 뺀다 #line:ln_vie21vnm
 기술 확인: Blender로 가져와 본 · 모핑 · 바인드 자세 · 재질 구성을 적는다 #line:ln_3p2m3yp5
 고르기: 같은 체형 그룹이 될 둘을 얼굴 · 셰이더 단계의 견본으로 #line:ln_nmqp3ewm
+바뀜(12-13): MMD 후보 탐색은 걷었다 — 게임용 모델 출처를 다시 찾는다 #line:ln_e0bmvvgf
 ===

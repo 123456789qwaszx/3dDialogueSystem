@@ -8,13 +8,13 @@ title: pip_fd_tree
 견본: Assets/_Project/Samples — 견본 씬 · 견본 대본 #line:ln_sr0szq51
 내용: Assets/_Project/Content — Characters · Clips/groups · Clips/chars · Sets · Stages · Catalog #line:ln_j5xbii10
 로컬 모델: Assets/_LocalModels/모델키/ — 모델 프리팹도 여기, git 제외 #line:ln_v44vnj86
-정할 것: Blender 정리 스크립트 자리 · 견본 스토리 폴더(Story Director 프로젝트와 내보낸 진행 JSON · yarn) 자리 #line:ln_2trbebk6
+정할 것: Maya 맞추기 스크립트 자리 · 견본 스토리 폴더(Story Director 프로젝트와 내보낸 진행 JSON · yarn) 자리 #line:ln_2trbebk6
 ===
 
 // 에피소드: git
 title: pip_fd_git
 ---
-올리지 않는 것: 공개 모델과 그 파생(FBX · 텍스처 · 프리팹) — _LocalModels 안에만 #line:ln_3fhyrmtg
+올리지 않는 것: 남이 만든 모델과 그 파생(FBX · 텍스처 · 프리팹) — _LocalModels 안에만 #line:ln_3fhyrmtg
 주의: 목록 · 세트 씬이 로컬 모델을 가리키면 없는 컴퓨터에서 빠진 참조로 보인다 — 알림으로 다룬다 #line:ln_9pe4iw9f
 LFS: 올리는 FBX · 텍스처 · 음성만(ch00_proj_git) #line:ln_520ggyix
 ===

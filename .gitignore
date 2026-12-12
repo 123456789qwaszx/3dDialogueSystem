@@ -113,6 +113,6 @@ InitTestScene*.unity*
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
-# 공개 모델(MMD 등) — 로컬 전용, git에 올리지 않는다
+# 남이 만든 모델 — 로컬 전용, git에 올리지 않는다
 /[Aa]ssets/_LocalModels/
 /[Aa]ssets/_LocalModels.meta
