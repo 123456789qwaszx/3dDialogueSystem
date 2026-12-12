@@ -768,7 +768,7 @@
               },
               "ln_0pb3fqun": {
                 "speaker": "바인드 포즈",
-                "text": "T 포즈와 A 포즈 중 하나로 통일(정할 것)"
+                "text": "A 포즈로 통일(캐릭터 장면 B1)"
               },
               "ln_8ff84qac": {
                 "speaker": "원점과 방향",
@@ -827,7 +827,7 @@
             "entries": {
               "ln_chb03wy7": {
                 "speaker": "묶음",
-                "text": "키와 체형으로 3 ~ 4개 — 예: 큰 남 · 큰 여 · 중간 여 · 작은 여(캐스트를 보고 정할 것)"
+                "text": "후보를 고른 뒤 정한다 — 기준은 같은 클립에서 손이 같은 곳에 닿는가(캐릭터 장면)"
               },
               "ln_bdm55wm9": {
                 "speaker": "공유",
@@ -1245,7 +1245,7 @@
             "entries": {
               "ln_zz3r5641": {
                 "speaker": "범위",
-                "text": "체형 그룹 하나 · 캐릭터 둘"
+                "text": "Mixamo 캐릭터 둘 + Mixamo 애니메이션(캐릭터 장면 B4) — 아래 이름에 맞춰 쓴다"
               },
               "ln_ipd2iyj9": {
                 "speaker": "클립",
@@ -1253,7 +1253,7 @@
               },
               "ln_g4qg6fya": {
                 "speaker": "다음",
-                "text": "두 번째 체형을 넣으며 고르기 규칙(A10)을 확인"
+                "text": "표준 스켈레톤이 선 뒤 같은 이름의 클립을 Maya로 만들고, 두 번째 체형으로 고르기 규칙(A10)을 확인"
               }
             }
           }
@@ -2265,6 +2265,447 @@
         ]
       },
       "episodeMark": "ch02_input",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_g612abyd",
+      "kind": "dialogue",
+      "name": "ch02_char_source",
+      "layout": {
+        "x": 3612,
+        "y": 6579,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_zcdf9zve",
+            "revision": 1
+          },
+          {
+            "id": "ln_jd0tm8bw",
+            "revision": 1
+          },
+          {
+            "id": "ln_4nq9b9fa",
+            "revision": 1
+          },
+          {
+            "id": "ln_0psydjt4",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_zcdf9zve": {
+                "speaker": "출처",
+                "text": "게임사가 공개한 공식 모델(MMD · PMX) — 개인 연습용"
+              },
+              "ln_jd0tm8bw": {
+                "speaker": "보관",
+                "text": "로컬 전용, git에 올리지 않는다 — Assets/_LocalModels/를 .gitignore에 넣는다"
+              },
+              "ln_4nq9b9fa": {
+                "speaker": "고르기",
+                "text": "개조를 허용하는 모델부터 — 예: 원신은 개조 허용 · 2차 배포와 상업 이용 금지"
+              },
+              "ln_0psydjt4": {
+                "speaker": "확인",
+                "text": "쓸 수 있는 프로그램(MMD 전용인지) · 개조 범위는 후보마다 본다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_char_source",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ae258n5w",
+      "kind": "dialogue",
+      "name": "ch02_char_bind",
+      "layout": {
+        "x": 3612,
+        "y": 6821,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_pz9k093k",
+            "revision": 1
+          },
+          {
+            "id": "ln_mwne55fu",
+            "revision": 1
+          },
+          {
+            "id": "ln_vxvc298q",
+            "revision": 1
+          },
+          {
+            "id": "ln_n24iiszz",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_pz9k093k": {
+                "speaker": "정함",
+                "text": "A 포즈로 통일"
+              },
+              "ln_mwne55fu": {
+                "speaker": "까닭",
+                "text": "MMD 후보 대부분이 A · 팔을 내린 대화 자세에서 어깨 변형이 깨끗하다"
+              },
+              "ln_vxvc298q": {
+                "speaker": "참고",
+                "text": "Generic 클립은 바인드와 무관하게 같은 자세 — 바인드는 스키닝 품질과 HumanIK 기준에만 걸린다"
+              },
+              "ln_n24iiszz": {
+                "speaker": "HumanIK",
+                "text": "캐릭터라이즈할 때만 팔을 T로 돌려 둔다(실제 작업에서 확인할 것)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_char_bind",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_68gu42vd",
+      "kind": "dialogue",
+      "name": "ch02_char_skeleton",
+      "layout": {
+        "x": 3612,
+        "y": 7063,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_izrymusw",
+            "revision": 1
+          },
+          {
+            "id": "ln_6x7j14jr",
+            "revision": 1
+          },
+          {
+            "id": "ln_cmkw0gvk",
+            "revision": 1
+          },
+          {
+            "id": "ln_znr5gps5",
+            "revision": 1
+          },
+          {
+            "id": "ln_10eedd2t",
+            "revision": 1
+          },
+          {
+            "id": "ln_rd1gzemr",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_izrymusw": {
+                "speaker": "가져오기",
+                "text": "Blender(mmd_tools)로 PMX — MMD 단위를 m로 바꾸는 배율도 이때"
+              },
+              "ln_6x7j14jr": {
+                "speaker": "정리",
+                "text": "변형 본만 남기고 IK · 보조 본을 걷는다"
+              },
+              "ln_cmkw0gvk": {
+                "speaker": "이름",
+                "text": "대응표로 영문 표준 이름 — 이 대응표가 곧 표준 스켈레톤 정의"
+              },
+              "ln_znr5gps5": {
+                "speaker": "흔들림 본",
+                "text": "머리카락 · 치마는 따로 남긴다"
+              },
+              "ln_10eedd2t": {
+                "speaker": "내보내기",
+                "text": "FBX로 Maya와 Unity에"
+              },
+              "ln_rd1gzemr": {
+                "speaker": "도구",
+                "text": "모델마다 손으로 하지 않는다 — Blender 스크립트 하나"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_char_skeleton",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ewwut9w6",
+      "kind": "dialogue",
+      "name": "ch02_char_groups",
+      "layout": {
+        "x": 3612,
+        "y": 7361,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_w926jcpp",
+            "revision": 1
+          },
+          {
+            "id": "ln_w8rad3v9",
+            "revision": 1
+          },
+          {
+            "id": "ln_s0dhb8s0",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_w926jcpp": {
+                "speaker": "기준",
+                "text": "키가 아니라 같은 클립에서 손이 허리 · 가슴 · 얼굴에 그대로 닿는가"
+              },
+              "ln_w8rad3v9": {
+                "speaker": "확인법",
+                "text": "바인드 포즈를 Maya에 나란히 놓고 같은 회전값으로 포즈 하나를 줘 본다"
+              },
+              "ln_s0dhb8s0": {
+                "speaker": "목록",
+                "text": "후보를 고른 뒤 정한다 — M1은 하나"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_char_groups",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_v1rcet31",
+      "kind": "dialogue",
+      "name": "ch02_char_m1",
+      "layout": {
+        "x": 3612,
+        "y": 7575,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_nccrcs9t",
+            "revision": 1
+          },
+          {
+            "id": "ln_t77a1rs9",
+            "revision": 1
+          },
+          {
+            "id": "ln_iiz2fmfp",
+            "revision": 1
+          },
+          {
+            "id": "ln_e1y8zxfn",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_nccrcs9t": {
+                "speaker": "캐릭터",
+                "text": "Mixamo 캐릭터 둘 — 체형이 비슷한 둘"
+              },
+              "ln_t77a1rs9": {
+                "speaker": "애니메이션",
+                "text": "Mixamo에 있는 대기 · 말하기 · 끄덕임을 받아 쓴다 — Maya 작업 없음"
+              },
+              "ln_iiz2fmfp": {
+                "speaker": "버림",
+                "text": "Generic 클립은 조인트 경로에 묶여 표준 스켈레톤으로 옮겨지지 않는다 — M1 뒤에 버린다"
+              },
+              "ln_e1y8zxfn": {
+                "speaker": "Maya 키",
+                "text": "표준 스켈레톤이 선 뒤에 시작한다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_char_m1",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_sm4yqq4d",
+      "kind": "dialogue",
+      "name": "ch02_char_face",
+      "layout": {
+        "x": 3612,
+        "y": 7817,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_1nqg5kh1",
+            "revision": 1
+          },
+          {
+            "id": "ln_n5i373e6",
+            "revision": 1
+          },
+          {
+            "id": "ln_veuvgaff",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_1nqg5kh1": {
+                "speaker": "셰이더",
+                "text": "얼굴 단계에서 고른다 — 기준은 MMD 재질(툰 램프 · 스피어 맵)을 옮길 수 있는가"
+              },
+              "ln_n5i373e6": {
+                "speaker": "표정",
+                "text": "MMD 모핑 이름은 모델마다 다를 수 있다 — 표정 세트 대응표로 맞춘다"
+              },
+              "ln_veuvgaff": {
+                "speaker": "흔들림",
+                "text": "MMD의 강체 · 조인트 물리는 넘어오지 않는다 — Unity에서 다시 잡는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_char_face",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_c2mh2idu",
+      "kind": "dialogue",
+      "name": "ch02_char_search",
+      "layout": {
+        "x": 3612,
+        "y": 8031,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_wbxc2ye4",
+            "revision": 1
+          },
+          {
+            "id": "ln_vie21vnm",
+            "revision": 1
+          },
+          {
+            "id": "ln_3p2m3yp5",
+            "revision": 1
+          },
+          {
+            "id": "ln_nmqp3ewm",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_wbxc2ye4": {
+                "speaker": "목록",
+                "text": "게임 · 캐릭터 · 대략의 체형"
+              },
+              "ln_vie21vnm": {
+                "speaker": "조건표",
+                "text": "프로그램 · 개조 · 배포 · 상업 · 표현 제한 — Unity에서 못 쓰면 뺀다"
+              },
+              "ln_3p2m3yp5": {
+                "speaker": "기술 확인",
+                "text": "Blender로 가져와 본 · 모핑 · 바인드 자세 · 재질 구성을 적는다"
+              },
+              "ln_nmqp3ewm": {
+                "speaker": "고르기",
+                "text": "같은 체형 그룹이 될 둘을 얼굴 · 셰이더 단계의 견본으로"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_char_search",
       "lines": [],
       "writerBase": {
         "font": "",

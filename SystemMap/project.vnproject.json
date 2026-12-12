@@ -61,14 +61,14 @@
           "episodeId": "ch00_pkg_shader",
           "x": 880,
           "y": 0,
-          "title": "툰 셰이더 (고를 것)",
+          "title": "툰 셰이더 (얼굴 단계에서 고름)",
           "sceneId": "package"
         },
         {
           "episodeId": "ch00_pkg_model",
           "x": 1100,
           "y": 0,
-          "title": "캐릭터 형식 (고를 것)",
+          "title": "캐릭터 형식 (정함 — MMD → FBX)",
           "sceneId": "package"
         },
         {
@@ -486,6 +486,55 @@
           "y": 0,
           "title": "입력 (정함)",
           "sceneId": "space_actor"
+        },
+        {
+          "episodeId": "ch02_char_source",
+          "x": 7480,
+          "y": 0,
+          "title": "모델 출처 (B5)",
+          "sceneId": "character"
+        },
+        {
+          "episodeId": "ch02_char_bind",
+          "x": 7700,
+          "y": 0,
+          "title": "바인드 포즈 (B1)",
+          "sceneId": "character"
+        },
+        {
+          "episodeId": "ch02_char_skeleton",
+          "x": 7920,
+          "y": 0,
+          "title": "표준 스켈레톤 만들기 (B6)",
+          "sceneId": "character"
+        },
+        {
+          "episodeId": "ch02_char_groups",
+          "x": 8140,
+          "y": 0,
+          "title": "체형 그룹 (B2 · B3)",
+          "sceneId": "character"
+        },
+        {
+          "episodeId": "ch02_char_m1",
+          "x": 8360,
+          "y": 0,
+          "title": "M1 견본 (B4)",
+          "sceneId": "character"
+        },
+        {
+          "episodeId": "ch02_char_face",
+          "x": 8580,
+          "y": 0,
+          "title": "얼굴 · 셰이더 · 흔들림 (B7)",
+          "sceneId": "character"
+        },
+        {
+          "episodeId": "ch02_char_search",
+          "x": 8800,
+          "y": 0,
+          "title": "후보 탐색 (할 일)",
+          "sceneId": "character"
         }
       ],
       "sceneNotes": [
@@ -524,6 +573,10 @@
         {
           "sceneId": "space_actor",
           "name": "공간 규약 · 배우 (정함 12-13)"
+        },
+        {
+          "sceneId": "character",
+          "name": "캐릭터 (정함 12-13)"
         }
       ]
     },

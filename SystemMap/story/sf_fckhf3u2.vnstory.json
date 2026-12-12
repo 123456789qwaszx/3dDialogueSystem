@@ -335,7 +335,7 @@
               },
               "ln_wd7pgxen": {
                 "speaker": "FBX",
-                "text": "Maya에서 표준 스켈레톤으로 만든다 — Generic으로 임포트(ch02 애니메이션 방식)"
+                "text": "공식 공개 MMD 모델을 Blender에서 표준 스켈레톤으로 바꿔 FBX로 — Generic으로 임포트(캐릭터 장면)"
               }
             }
           }
@@ -900,7 +900,7 @@
             "entries": {
               "ln_1u07vjew": {
                 "speaker": "LFS",
-                "text": "FBX · 텍스처 · 음성을 LFS로 — .gitattributes 확인"
+                "text": "공개 모델은 git 제외 폴더(Assets/_LocalModels/)에만 — 올리는 FBX · 텍스처 · 음성만 LFS로"
               }
             }
           }
