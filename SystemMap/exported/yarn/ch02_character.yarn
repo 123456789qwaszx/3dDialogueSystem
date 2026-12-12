@@ -1,0 +1,64 @@
+// 장면: 캐릭터 (정함 12-13) (character)
+
+// 에피소드: 모델 출처 (B5)
+title: ch02_char_source
+---
+출처: 게임사가 공개한 공식 모델(MMD · PMX) — 개인 연습용 #line:ln_zcdf9zve
+보관: 로컬 전용, git에 올리지 않는다 — Assets/_LocalModels/를 .gitignore에 넣는다 #line:ln_jd0tm8bw
+고르기: 개조를 허용하는 모델부터 — 예: 원신은 개조 허용 · 2차 배포와 상업 이용 금지 #line:ln_4nq9b9fa
+확인: 쓸 수 있는 프로그램(MMD 전용인지) · 개조 범위는 후보마다 본다 #line:ln_0psydjt4
+===
+
+// 에피소드: 바인드 포즈 (B1)
+title: ch02_char_bind
+---
+정함: A 포즈로 통일 #line:ln_pz9k093k
+까닭: MMD 후보 대부분이 A · 팔을 내린 대화 자세에서 어깨 변형이 깨끗하다 #line:ln_mwne55fu
+참고: Generic 클립은 바인드와 무관하게 같은 자세 — 바인드는 스키닝 품질과 HumanIK 기준에만 걸린다 #line:ln_vxvc298q
+HumanIK: 캐릭터라이즈할 때만 팔을 T로 돌려 둔다(실제 작업에서 확인할 것) #line:ln_n24iiszz
+===
+
+// 에피소드: 표준 스켈레톤 만들기 (B6)
+title: ch02_char_skeleton
+---
+가져오기: Blender(mmd_tools)로 PMX — MMD 단위를 m로 바꾸는 배율도 이때 #line:ln_izrymusw
+정리: 변형 본만 남기고 IK · 보조 본을 걷는다 #line:ln_6x7j14jr
+이름: 대응표로 영문 표준 이름 — 이 대응표가 곧 표준 스켈레톤 정의 #line:ln_cmkw0gvk
+흔들림 본: 머리카락 · 치마는 따로 남긴다 #line:ln_znr5gps5
+내보내기: FBX로 Maya와 Unity에 #line:ln_10eedd2t
+도구: 모델마다 손으로 하지 않는다 — Blender 스크립트 하나 #line:ln_rd1gzemr
+===
+
+// 에피소드: 체형 그룹 (B2 · B3)
+title: ch02_char_groups
+---
+기준: 키가 아니라 같은 클립에서 손이 허리 · 가슴 · 얼굴에 그대로 닿는가 #line:ln_w926jcpp
+확인법: 바인드 포즈를 Maya에 나란히 놓고 같은 회전값으로 포즈 하나를 줘 본다 #line:ln_w8rad3v9
+목록: 후보를 고른 뒤 정한다 — M1은 하나 #line:ln_s0dhb8s0
+===
+
+// 에피소드: M1 견본 (B4)
+title: ch02_char_m1
+---
+캐릭터: Mixamo 캐릭터 둘 — 체형이 비슷한 둘 #line:ln_nccrcs9t
+애니메이션: Mixamo에 있는 대기 · 말하기 · 끄덕임을 받아 쓴다 — Maya 작업 없음 #line:ln_t77a1rs9
+버림: Generic 클립은 조인트 경로에 묶여 표준 스켈레톤으로 옮겨지지 않는다 — M1 뒤에 버린다 #line:ln_iiz2fmfp
+Maya 키: 표준 스켈레톤이 선 뒤에 시작한다 #line:ln_e1y8zxfn
+===
+
+// 에피소드: 얼굴 · 셰이더 · 흔들림 (B7)
+title: ch02_char_face
+---
+셰이더: 얼굴 단계에서 고른다 — 기준은 MMD 재질(툰 램프 · 스피어 맵)을 옮길 수 있는가 #line:ln_1nqg5kh1
+표정: MMD 모핑 이름은 모델마다 다를 수 있다 — 표정 세트 대응표로 맞춘다 #line:ln_n5i373e6
+흔들림: MMD의 강체 · 조인트 물리는 넘어오지 않는다 — Unity에서 다시 잡는다 #line:ln_veuvgaff
+===
+
+// 에피소드: 후보 탐색 (할 일)
+title: ch02_char_search
+---
+목록: 게임 · 캐릭터 · 대략의 체형 #line:ln_wbxc2ye4
+조건표: 프로그램 · 개조 · 배포 · 상업 · 표현 제한 — Unity에서 못 쓰면 뺀다 #line:ln_vie21vnm
+기술 확인: Blender로 가져와 본 · 모핑 · 바인드 자세 · 재질 구성을 적는다 #line:ln_3p2m3yp5
+고르기: 같은 체형 그룹이 될 둘을 얼굴 · 셰이더 단계의 견본으로 #line:ln_nmqp3ewm
+===

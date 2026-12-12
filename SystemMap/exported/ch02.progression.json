@@ -513,6 +513,261 @@
         "X": 7260,
         "Y": 0
       }
+    },
+    {
+      "EpisodeId": "ch02_char_source",
+      "Title": "모델 출처 (B5)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_char_source",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "character",
+      "Position": {
+        "X": 7480,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_char_bind",
+      "Title": "바인드 포즈 (B1)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_char_bind",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "character",
+      "Position": {
+        "X": 7700,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_char_skeleton",
+      "Title": "표준 스켈레톤 만들기 (B6)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_char_skeleton",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "character",
+      "Position": {
+        "X": 7920,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_char_groups",
+      "Title": "체형 그룹 (B2 · B3)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_char_groups",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "character",
+      "Position": {
+        "X": 8140,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_char_m1",
+      "Title": "M1 견본 (B4)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_char_m1",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "character",
+      "Position": {
+        "X": 8360,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_char_face",
+      "Title": "얼굴 · 셰이더 · 흔들림 (B7)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_char_face",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "character",
+      "Position": {
+        "X": 8580,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_char_search",
+      "Title": "후보 탐색 (할 일)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_char_search",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "character",
+      "Position": {
+        "X": 8800,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_where",
+      "Title": "어디서 끊나 (①)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_where",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 9020,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_line",
+      "Title": "경계선 (②)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_line",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 9240,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_follow",
+      "Title": "따라가기와 확인 (③ · ④)",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_follow",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 9460,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_tracks",
+      "Title": "진행 순서 — 두 갈래",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_tracks",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 9680,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_s1",
+      "Title": "⑤-1 공용 떼기",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_s1",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 9900,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_s2",
+      "Title": "⑤-2 명령의 입구",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_s2",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 10120,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_s3",
+      "Title": "⑤-3 장면 수명",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_s3",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 10340,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_s4",
+      "Title": "⑤-4 2D 어댑터 어셈블리",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_s4",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 10560,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_s5",
+      "Title": "⑤-5 초상 · 스탠드",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_s5",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 10780,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_seamd_s6",
+      "Title": "⑤-6 문서",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_seamd_s6",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "seam_decision",
+      "Position": {
+        "X": 11000,
+        "Y": 0
+      }
     }
   ]
 }

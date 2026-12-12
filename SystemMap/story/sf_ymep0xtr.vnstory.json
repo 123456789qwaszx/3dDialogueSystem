@@ -123,7 +123,7 @@
               },
               "ln_uaryrcvi": {
                 "speaker": "정할 것",
-                "text": "원본(runtime)에서 끊나, 이 프로젝트에서만 고치나"
+                "text": "정함 — runtime 원본에서 끊는다(이음매 장면)"
               }
             }
           }
@@ -174,7 +174,7 @@
               },
               "ln_5wdgp3gs": {
                 "speaker": "할 일",
-                "text": "재생 명령 표와 무대 명령 표를 가르고, 무대 표는 무대가 꽂는다"
+                "text": "무대 명령의 입구를 계약으로, 바로 실행하는 재생 명령은 Playback 쪽 표로(이음매 장면 ⑤-2)"
               }
             }
           }
@@ -2706,6 +2706,588 @@
         ]
       },
       "episodeMark": "ch02_char_search",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_meg0pfjd",
+      "kind": "dialogue",
+      "name": "ch02_seamd_where",
+      "layout": {
+        "x": 3612,
+        "y": 8391,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_njxdw5as",
+            "revision": 1
+          },
+          {
+            "id": "ln_g7uqu5q3",
+            "revision": 1
+          },
+          {
+            "id": "ln_wgpgvr41",
+            "revision": 1
+          },
+          {
+            "id": "ln_six1q212",
+            "revision": 1
+          },
+          {
+            "id": "ln_jh01d47p",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_njxdw5as": {
+                "speaker": "정함",
+                "text": "runtime 원본에서 — Playback이 Stage를 모르게 하고, 2D는 무대 계약의 구현 하나가 된다"
+              },
+              "ln_g7uqu5q3": {
+                "speaker": "까닭",
+                "text": "되감기 · 시크 · 저장을 한 벌로 지킨다 — 고치면 2D와 3D가 같이 좋아진다"
+              },
+              "ln_wgpgvr41": {
+                "speaker": "영향",
+                "text": "vn-workspace 포크는 멈춤(12-10) · 툴은 Core만 반입 — runtime 한 곳(작업 전에 확인할 것)"
+              },
+              "ln_six1q212": {
+                "speaker": "전례",
+                "text": "PLAN_stage-seam ①~④의 다음 단계 — ⑤ 재생이 무대를 모른다"
+              },
+              "ln_jh01d47p": {
+                "speaker": "잰 것",
+                "text": "Playback 파일 102개 중 2D 타입을 쓰는 곳 — CommandBridge 약 20개 · ScenePresentation · 공용 몇 개"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_where",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_bb2qfzns",
+      "kind": "dialogue",
+      "name": "ch02_seamd_line",
+      "layout": {
+        "x": 3612,
+        "y": 8661,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_nmp80byn",
+            "revision": 1
+          },
+          {
+            "id": "ln_gg8km7qj",
+            "revision": 1
+          },
+          {
+            "id": "ln_c2e4jp61",
+            "revision": 1
+          },
+          {
+            "id": "ln_ywyfa41p",
+            "revision": 1
+          },
+          {
+            "id": "ln_7a4je7uw",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_nmp80byn": {
+                "speaker": "Playback에 남김",
+                "text": "재생 루프 · 앵커 · 되감기 · 백로그 · 시크 · 대사창 · 입력"
+              },
+              "ln_gg8km7qj": {
+                "speaker": "공용으로",
+                "text": "시계(PlaybackClock) · 대기(WaitCommand) · 소리(Audio) — 2D 타입을 쓰지 않음을 확인했다"
+              },
+              "ln_c2e4jp61": {
+                "speaker": "무대 계약",
+                "text": "장면 열기 · 다시 달리기 전 중립 · 정지 정리 + 명령 표 꽂기"
+              },
+              "ln_ywyfa41p": {
+                "speaker": "2D 어댑터로",
+                "text": "CommandBridge의 2D 부분 · CommandRoleGate · 2D 대조 시험"
+              },
+              "ln_7a4je7uw": {
+                "speaker": "선택 기능으로",
+                "text": "대사창 초상 · 스탠드의 초상(PortraitStudio · PortraitResolver · ProjectPictures)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_line",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_28f5tq23",
+      "kind": "dialogue",
+      "name": "ch02_seamd_follow",
+      "layout": {
+        "x": 3612,
+        "y": 8931,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_x0sg7qp2",
+            "revision": 1
+          },
+          {
+            "id": "ln_zkd6s50k",
+            "revision": 1
+          },
+          {
+            "id": "ln_402g4xna",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_x0sg7qp2": {
+                "speaker": "반입",
+                "text": "복사 반입 + 판 기록(vendoring) — 다른 툴과 같은 길"
+              },
+              "ln_zkd6s50k": {
+                "speaker": "확인",
+                "text": "단계마다 소유자 Unity 확인 — 컴파일 · EditMode 시험 · 견본 씬의 전진 · 되감기 · 저장과 불러오기 · 백로그"
+              },
+              "ln_402g4xna": {
+                "speaker": "작게",
+                "text": "한 단계는 옮기기와 계약 세우기만 — 동작은 그대로"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_follow",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_nmp4jpq7",
+      "kind": "dialogue",
+      "name": "ch02_seamd_tracks",
+      "layout": {
+        "x": 3612,
+        "y": 9145,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_01jb54vb",
+            "revision": 1
+          },
+          {
+            "id": "ln_7xz598gv",
+            "revision": 1
+          },
+          {
+            "id": "ln_g8ahhij3",
+            "revision": 1
+          },
+          {
+            "id": "ln_p0eqw0hr",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_01jb54vb": {
+                "speaker": "갈래 1",
+                "text": "runtime에서 ⑤를 단계별로"
+              },
+              "ln_7xz598gv": {
+                "speaker": "갈래 2",
+                "text": "3dDialogueSystem에서 Playback 없이 되는 3D 무대 부품 — 배우 · 스테이지 · 카메라와 시험 씬"
+              },
+              "ln_g8ahhij3": {
+                "speaker": "부품 계약",
+                "text": "줄 번호와 줄 안 시간을 받으면 화면을 만든다"
+              },
+              "ln_p0eqw0hr": {
+                "speaker": "합류",
+                "text": "고친 Playback을 반입하고 3D 무대를 무대 계약에 꽂아 M1 재생"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_tracks",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_1vh5526c",
+      "kind": "dialogue",
+      "name": "ch02_seamd_s1",
+      "layout": {
+        "x": 3612,
+        "y": 9387,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_tckcaswq",
+            "revision": 1
+          },
+          {
+            "id": "ln_euzzte50",
+            "revision": 1
+          },
+          {
+            "id": "ln_j8dux9mn",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_tckcaswq": {
+                "speaker": "할 일",
+                "text": "PlaybackClock · WaitCommand · Audio를 Stage에서 새 공용 어셈블리로 옮긴다(이름은 정할 것)"
+              },
+              "ln_euzzte50": {
+                "speaker": "참조",
+                "text": "Stage와 Playback이 공용을 참조"
+              },
+              "ln_j8dux9mn": {
+                "speaker": "주의",
+                "text": ".meta와 함께 옮겨 GUID를 지킨다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_s1",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_t1i901fj",
+      "kind": "dialogue",
+      "name": "ch02_seamd_s2",
+      "layout": {
+        "x": 3612,
+        "y": 9601,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_tsbhecsb",
+            "revision": 1
+          },
+          {
+            "id": "ln_kc7dz38m",
+            "revision": 1
+          },
+          {
+            "id": "ln_2hc6fm85",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_tsbhecsb": {
+                "speaker": "지금",
+                "text": "EpisodeScriptRunner가 StageCommandBridge를 직접 받고, InlineCommandTrack이 TryParseInline을 부른다"
+              },
+              "ln_kc7dz38m": {
+                "speaker": "할 일",
+                "text": "무대 명령의 입구를 계약 하나로 — TryParseInline(명령 · 원문 · 스펙 목록)"
+              },
+              "ln_2hc6fm85": {
+                "speaker": "재생 명령",
+                "text": "바로 실행하는 surface_layout · surface_reset은 Playback 쪽 표로 떼어 낸다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_s2",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_qh5s35dd",
+      "kind": "dialogue",
+      "name": "ch02_seamd_s3",
+      "layout": {
+        "x": 3612,
+        "y": 9815,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_bca9vxns",
+            "revision": 1
+          },
+          {
+            "id": "ln_0q12wpk0",
+            "revision": 1
+          },
+          {
+            "id": "ln_weupjfg6",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_bca9vxns": {
+                "speaker": "지금",
+                "text": "ScenePresentation의 BeginScene · PrepareReplay · StopAsync가 2D 시스템을 직접 비우고 되돌린다"
+              },
+              "ln_0q12wpk0": {
+                "speaker": "할 일",
+                "text": "2D 부분을 무대 계약(장면 열기 · 중립 · 정지)의 2D 구현으로 옮긴다"
+              },
+              "ln_weupjfg6": {
+                "speaker": "남김",
+                "text": "시크 상태 · 화면 전환 · 대사창 · BGM · 스코프 · 에피소드 재생 · 되감기 기록 · 소리 멈춤"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_s3",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_th2cimts",
+      "kind": "dialogue",
+      "name": "ch02_seamd_s4",
+      "layout": {
+        "x": 3612,
+        "y": 10029,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_5n84bx7k",
+            "revision": 1
+          },
+          {
+            "id": "ln_w5z9a27b",
+            "revision": 1
+          },
+          {
+            "id": "ln_krnifvyh",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_5n84bx7k": {
+                "speaker": "할 일",
+                "text": "StageCommandBridge(2D 부분) · CommandRoleGate · 2D 장면 수명 · 2D 대조 시험을 새 어셈블리로"
+              },
+              "ln_w5z9a27b": {
+                "speaker": "참조",
+                "text": "2D 어댑터 → Playback · Stage · 공용 · Core · 실행기"
+              },
+              "ln_krnifvyh": {
+                "speaker": "조립",
+                "text": "견본의 SampleBootstrap이 2D 어댑터를 꽂는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_s4",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_t06jhhbt",
+      "kind": "dialogue",
+      "name": "ch02_seamd_s5",
+      "layout": {
+        "x": 3612,
+        "y": 10243,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_h9eh90u5",
+            "revision": 1
+          },
+          {
+            "id": "ln_0n46im1y",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_h9eh90u5": {
+                "speaker": "할 일",
+                "text": "대사창 초상과 스탠드의 초상을 계약으로 — 없으면 초상 칸을 비운다"
+              },
+              "ln_0n46im1y": {
+                "speaker": "끝",
+                "text": "Playback 어셈블리의 참조에서 Stage가 빠진다 — 참조 0을 EditMode 시험으로 지킨다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_s5",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_4e96xe6m",
+      "kind": "dialogue",
+      "name": "ch02_seamd_s6",
+      "layout": {
+        "x": 3612,
+        "y": 10429,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_kv2h19bh",
+            "revision": 1
+          },
+          {
+            "id": "ln_wxsyt31g",
+            "revision": 1
+          },
+          {
+            "id": "ln_4s7ghz6c",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_kv2h19bh": {
+                "speaker": "계획서",
+                "text": "runtime docs에 ⑤의 계획과 결과(PLAN_stage-seam에 잇거나 새 문서 — 정할 것)"
+              },
+              "ln_wxsyt31g": {
+                "speaker": "README",
+                "text": "의존 방향 그림을 고친다"
+              },
+              "ln_4s7ghz6c": {
+                "speaker": "반입 안내",
+                "text": "3D 프로젝트가 가져갈 어셈블리 목록"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seamd_s6",
       "lines": [],
       "writerBase": {
         "font": "",

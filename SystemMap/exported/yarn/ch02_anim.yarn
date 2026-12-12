@@ -16,7 +16,7 @@ title: ch02_anim_rig
 리타깃: 필요하면 Maya(HumanIK)에서 체형 그룹으로 옮기고 다듬어 굽는다 #line:ln_bksikbb0
 표준 스켈레톤: 조인트 이름 · 계층 · 로컬 축을 전 캐릭터가 같게, 뼈 길이만 다르게 #line:ln_nc1z7mxq
 공용 범위: 몸통 · 팔 · 다리 · 손가락 · 머리 · 눈 — 흔들림 본은 캐릭터마다 자유 #line:ln_4da75ibk
-바인드 포즈: T 포즈와 A 포즈 중 하나로 통일(정할 것) #line:ln_0pb3fqun
+바인드 포즈: A 포즈로 통일(캐릭터 장면 B1) #line:ln_0pb3fqun
 원점과 방향: 루트는 발 사이 바닥, 정면 +Z #line:ln_8ff84qac
 단위: Maya는 cm, Unity 임포트에서 m로 · 스케일 키 없음 #line:ln_ce3pyfr1
 ===
@@ -24,7 +24,7 @@ title: ch02_anim_rig
 // 에피소드: 체형 그룹 (A9)
 title: ch02_anim_bodytype
 ---
-묶음: 키와 체형으로 3 ~ 4개 — 예: 큰 남 · 큰 여 · 중간 여 · 작은 여(캐스트를 보고 정할 것) #line:ln_chb03wy7
+묶음: 후보를 고른 뒤 정한다 — 기준은 같은 클립에서 손이 같은 곳에 닿는가(캐릭터 장면) #line:ln_chb03wy7
 공유: 같은 그룹 캐릭터끼리 공용 클립을 나눠 쓴다 #line:ln_bdm55wm9
 전용: 캐릭터의 개성이 드러나는 동작만 그 캐릭터 것으로 #line:ln_61wpqqgz
 ===
@@ -80,7 +80,7 @@ title: ch02_anim_export
 // 에피소드: M1 최소 클립
 title: ch02_anim_m1
 ---
-범위: 체형 그룹 하나 · 캐릭터 둘 #line:ln_zz3r5641
+범위: Mixamo 캐릭터 둘 + Mixamo 애니메이션(캐릭터 장면 B4) — 아래 이름에 맞춰 쓴다 #line:ln_zz3r5641
 클립: pose_stand_loop · pose_talk_loop · trans_stand_to_hands_hip · pose_hands_hip_loop · gest_nod_add #line:ln_ipd2iyj9
-다음: 두 번째 체형을 넣으며 고르기 규칙(A10)을 확인 #line:ln_g4qg6fya
+다음: 표준 스켈레톤이 선 뒤 같은 이름의 클립을 Maya로 만들고, 두 번째 체형으로 고르기 규칙(A10)을 확인 #line:ln_g4qg6fya
 ===

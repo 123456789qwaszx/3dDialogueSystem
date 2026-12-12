@@ -66,7 +66,7 @@
     },
     {
       "EpisodeId": "ch00_pkg_shader",
-      "Title": "툰 셰이더 (고를 것)",
+      "Title": "툰 셰이더 (얼굴 단계에서 고름)",
       "IndexText": "",
       "DialogueEntryId": "ch00_pkg_shader",
       "VisibleConditions": [],
@@ -81,7 +81,7 @@
     },
     {
       "EpisodeId": "ch00_pkg_model",
-      "Title": "캐릭터 형식 (고를 것)",
+      "Title": "캐릭터 형식 (정함 — MMD → FBX)",
       "IndexText": "",
       "DialogueEntryId": "ch00_pkg_model",
       "VisibleConditions": [],

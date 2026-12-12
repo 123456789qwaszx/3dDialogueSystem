@@ -535,6 +535,76 @@
           "y": 0,
           "title": "후보 탐색 (할 일)",
           "sceneId": "character"
+        },
+        {
+          "episodeId": "ch02_seamd_where",
+          "x": 9020,
+          "y": 0,
+          "title": "어디서 끊나 (①)",
+          "sceneId": "seam_decision"
+        },
+        {
+          "episodeId": "ch02_seamd_line",
+          "x": 9240,
+          "y": 0,
+          "title": "경계선 (②)",
+          "sceneId": "seam_decision"
+        },
+        {
+          "episodeId": "ch02_seamd_follow",
+          "x": 9460,
+          "y": 0,
+          "title": "따라가기와 확인 (③ · ④)",
+          "sceneId": "seam_decision"
+        },
+        {
+          "episodeId": "ch02_seamd_tracks",
+          "x": 9680,
+          "y": 0,
+          "title": "진행 순서 — 두 갈래",
+          "sceneId": "seam_decision"
+        },
+        {
+          "episodeId": "ch02_seamd_s1",
+          "x": 9900,
+          "y": 0,
+          "title": "⑤-1 공용 떼기",
+          "sceneId": "seam_decision"
+        },
+        {
+          "episodeId": "ch02_seamd_s2",
+          "x": 10120,
+          "y": 0,
+          "title": "⑤-2 명령의 입구",
+          "sceneId": "seam_decision"
+        },
+        {
+          "episodeId": "ch02_seamd_s3",
+          "x": 10340,
+          "y": 0,
+          "title": "⑤-3 장면 수명",
+          "sceneId": "seam_decision"
+        },
+        {
+          "episodeId": "ch02_seamd_s4",
+          "x": 10560,
+          "y": 0,
+          "title": "⑤-4 2D 어댑터 어셈블리",
+          "sceneId": "seam_decision"
+        },
+        {
+          "episodeId": "ch02_seamd_s5",
+          "x": 10780,
+          "y": 0,
+          "title": "⑤-5 초상 · 스탠드",
+          "sceneId": "seam_decision"
+        },
+        {
+          "episodeId": "ch02_seamd_s6",
+          "x": 11000,
+          "y": 0,
+          "title": "⑤-6 문서",
+          "sceneId": "seam_decision"
         }
       ],
       "sceneNotes": [
@@ -577,6 +647,10 @@
         {
           "sceneId": "character",
           "name": "캐릭터 (정함 12-13)"
+        },
+        {
+          "sceneId": "seam_decision",
+          "name": "이음매 (정함 12-13)"
         }
       ]
     },

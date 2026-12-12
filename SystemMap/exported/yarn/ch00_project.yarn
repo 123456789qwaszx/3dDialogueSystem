@@ -10,5 +10,5 @@ title: ch00_proj_folder
 // 에피소드: Git
 title: ch00_proj_git
 ---
-LFS: FBX · 텍스처 · 음성을 LFS로 — .gitattributes 확인 #line:ln_1u07vjew
+LFS: 공개 모델은 git 제외 폴더(Assets/_LocalModels/)에만 — 올리는 FBX · 텍스처 · 음성만 LFS로 #line:ln_1u07vjew
 ===
