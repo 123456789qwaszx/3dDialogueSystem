@@ -1,0 +1,14 @@
+// 장면: 시험 (test)
+
+// 에피소드: EditMode
+title: ch03_test_edit
+---
+명세: 3D 명세 표와 파서 표가 맞나 #line:ln_itddawza
+===
+
+// 에피소드: PlayMode
+title: ch03_test_play
+---
+같은 화면: 순서대로 온 N줄 = N줄로 시크한 화면(주요 본 · 카메라 Transform) #line:ln_uvi33cw2
+자리: runtime의 StageEquivalenceHarness가 하던 일 #line:ln_kcswxx3v
+===

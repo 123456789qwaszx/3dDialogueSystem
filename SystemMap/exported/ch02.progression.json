@@ -1,0 +1,53 @@
+{
+  "ChapterId": "ch02",
+  "DisplayName": "새 챕터",
+  "StartEpisodeId": "ch02_scene01_new01",
+  "Stats": [],
+  "Nodes": [
+    {
+      "EpisodeId": "ch02_scene01_new01",
+      "Title": "새 에피소드",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_scene01_new01",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "scene01",
+      "Position": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch02_scene01_new02",
+      "Title": "새 에피소드",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_scene01_new02",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "scene01",
+      "Position": {
+        "X": 220,
+        "Y": 72.25
+      }
+    },
+    {
+      "EpisodeId": "ch02_scene02_new01",
+      "Title": "새 에피소드",
+      "IndexText": "",
+      "DialogueEntryId": "ch02_scene02_new01",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "scene02",
+      "Position": {
+        "X": 440,
+        "Y": 132.18
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "ChapterId": "ch01",
+  "DisplayName": "화면 — 무엇이 보이나",
+  "StartEpisodeId": "ch01_shot_two",
+  "Stats": [],
+  "Nodes": [
+    {
+      "EpisodeId": "ch01_shot_two",
+      "Title": "투샷 (화면 1)",
+      "IndexText": "",
+      "DialogueEntryId": "ch01_shot_two",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "shot",
+      "Position": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch01_shot_ots",
+      "Title": "어깨 너머 (화면 2 · 3)",
+      "IndexText": "",
+      "DialogueEntryId": "ch01_shot_ots",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "shot",
+      "Position": {
+        "X": 220,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch01_shot_cut",
+      "Title": "컷과 줄",
+      "IndexText": "",
+      "DialogueEntryId": "ch01_shot_cut",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "shot",
+      "Position": {
+        "X": 440,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch01_ui_text",
+      "Title": "이름과 대사",
+      "IndexText": "",
+      "DialogueEntryId": "ch01_ui_text",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "ui",
+      "Position": {
+        "X": 660,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch01_ui_buttons",
+      "Title": "단추",
+      "IndexText": "",
+      "DialogueEntryId": "ch01_ui_buttons",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "ui",
+      "Position": {
+        "X": 880,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch01_actor_body",
+      "Title": "몸과 얼굴",
+      "IndexText": "",
+      "DialogueEntryId": "ch01_actor_body",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "actor",
+      "Position": {
+        "X": 1100,
+        "Y": 0
+      }
+    },
+    {
+      "EpisodeId": "ch01_actor_set",
+      "Title": "세트와 빛",
+      "IndexText": "",
+      "DialogueEntryId": "ch01_actor_set",
+      "VisibleConditions": [],
+      "UnlockConditions": [],
+      "NextOptions": [],
+      "EventKey": "",
+      "SceneId": "actor",
+      "Position": {
+        "X": 1320,
+        "Y": 0
+      }
+    }
+  ]
+}

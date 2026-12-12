@@ -1,0 +1,597 @@
+{
+  "formatVersion": 3,
+  "fileId": "sf_ymep0xtr",
+  "name": "ch02",
+  "nodes": [
+    {
+      "id": "nd_1zmpq9iy",
+      "kind": "dialogue",
+      "name": "ch02_reuse_runtime",
+      "layout": {
+        "x": 850,
+        "y": 260,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_mymb58j5",
+            "revision": 1
+          },
+          {
+            "id": "ln_zc0qwb6s",
+            "revision": 1
+          },
+          {
+            "id": "ln_fppahc5t",
+            "revision": 1
+          },
+          {
+            "id": "ln_f329pjs1",
+            "revision": 1
+          },
+          {
+            "id": "ln_30c0t2uq",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_mymb58j5": {
+                "speaker": "진행",
+                "text": "Ked.Progression — 챕터 · 장면 · 에피소드, 순수 C#"
+              },
+              "ln_zc0qwb6s": {
+                "speaker": "실행기",
+                "text": "Ked.CommandExecutor — 커맨드 수명 · 압축 여부(ICommandPacePolicy)"
+              },
+              "ln_fppahc5t": {
+                "speaker": "대본 읽기",
+                "text": "Core/Script(EpisodeScriptReader) · Core/Tokens · Ease"
+              },
+              "ln_f329pjs1": {
+                "speaker": "재생",
+                "text": "Playback — 줄 루프 · 앵커 · 전진 · 스킵 · 되감기 · 백로그 · 대사창"
+              },
+              "ln_30c0t2uq": {
+                "speaker": "들이지 않는 것",
+                "text": "2D Stage · Core/Reduce(2D 정지 프레임)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_reuse_runtime",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_mkcetj8y",
+      "kind": "dialogue",
+      "name": "ch02_seam_stage",
+      "layout": {
+        "x": 850,
+        "y": 550,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_2a9girct",
+            "revision": 1
+          },
+          {
+            "id": "ln_arpnup55",
+            "revision": 1
+          },
+          {
+            "id": "ln_uaryrcvi",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_2a9girct": {
+                "speaker": "지금",
+                "text": "ScenePresentation이 2D 시스템을 직접 받는다 — 샷 응답 · 화면 효과 · 무대 리그 · 어둡게 · 무대 틀 · PresentationStage"
+              },
+              "ln_arpnup55": {
+                "speaker": "할 일",
+                "text": "무대 계약 하나로 묶는다 — 장면 열기 · 다시 달리기 전 중립 · 정지 정리"
+              },
+              "ln_uaryrcvi": {
+                "speaker": "정할 것",
+                "text": "원본(runtime)에서 끊나, 이 프로젝트에서만 고치나"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seam_stage",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ur3iet1b",
+      "kind": "dialogue",
+      "name": "ch02_seam_bridge",
+      "layout": {
+        "x": 850,
+        "y": 724,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_egr7jtzf",
+            "revision": 1
+          },
+          {
+            "id": "ln_5wdgp3gs",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_egr7jtzf": {
+                "speaker": "지금",
+                "text": "CommandBridge 표에 재생 명령(box_* · surface_*)과 무대 명령이 섞여 있다"
+              },
+              "ln_5wdgp3gs": {
+                "speaker": "할 일",
+                "text": "재생 명령 표와 무대 명령 표를 가르고, 무대 표는 무대가 꽂는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seam_bridge",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_fvw8y4c8",
+      "kind": "dialogue",
+      "name": "ch02_stage_set",
+      "layout": {
+        "x": 850,
+        "y": 930,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_8we3a8zj",
+            "revision": 1
+          },
+          {
+            "id": "ln_uwgwbacp",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_8we3a8zj": {
+                "speaker": "세트",
+                "text": "장면마다 씬 또는 프리팹 하나"
+              },
+              "ln_uwgwbacp": {
+                "speaker": "마크",
+                "text": "이름 붙은 자리(Transform) — 대본은 마크 이름만 쓴다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_stage_set",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_sgd28nh0",
+      "kind": "dialogue",
+      "name": "ch02_stage_actor",
+      "layout": {
+        "x": 850,
+        "y": 1076,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_veacau7c",
+            "revision": 1
+          },
+          {
+            "id": "ln_kib4s5xp",
+            "revision": 1
+          },
+          {
+            "id": "ln_9qnti582",
+            "revision": 1
+          },
+          {
+            "id": "ln_miu3jwjt",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_veacau7c": {
+                "speaker": "리그",
+                "text": "Humanoid"
+              },
+              "ln_kib4s5xp": {
+                "speaker": "몸",
+                "text": "PlayableGraph — 시작 클립에서 루프로"
+              },
+              "ln_9qnti582": {
+                "speaker": "시간",
+                "text": "가중치 · 클립 시간은 줄 안 시간의 함수"
+              },
+              "ln_miu3jwjt": {
+                "speaker": "나중",
+                "text": "표정(블렌드셰이프) · 시선 · 립싱크"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_stage_actor",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_d4xgcfzr",
+      "kind": "dialogue",
+      "name": "ch02_stage_camera",
+      "layout": {
+        "x": 850,
+        "y": 1278,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_jpagjvpt",
+            "revision": 1
+          },
+          {
+            "id": "ln_2z2jbghj",
+            "revision": 1
+          },
+          {
+            "id": "ln_hyih2gch",
+            "revision": 1
+          },
+          {
+            "id": "ln_j7r9qyb9",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_jpagjvpt": {
+                "speaker": "값",
+                "text": "마크 기준의 적힌 값(위치 · 회전 · 렌즈) — 무대를 읽지 않는다"
+              },
+              "ln_2z2jbghj": {
+                "speaker": "의도",
+                "text": "「어깨 너머」 같은 것은 툴의 보조 버튼이 계산해 적는다(place와 같은 결정)"
+              },
+              "ln_hyih2gch": {
+                "speaker": "전환",
+                "text": "컷 · 블렌드"
+              },
+              "ln_j7r9qyb9": {
+                "speaker": "심도",
+                "text": "초점 거리를 적힌 값으로"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_stage_camera",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_6t778dg5",
+      "kind": "dialogue",
+      "name": "ch02_stage_screen",
+      "layout": {
+        "x": 850,
+        "y": 1480,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_8x77gzwk",
+            "revision": 1
+          },
+          {
+            "id": "ln_u5rhpiz2",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_8x77gzwk": {
+                "speaker": "화면",
+                "text": "페이드 · 어둡게 — UI 덮개"
+              },
+              "ln_u5rhpiz2": {
+                "speaker": "소리",
+                "text": "runtime의 Audio를 옮긴다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_stage_screen",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_ai29cihs",
+      "kind": "dialogue",
+      "name": "ch02_command_vocab",
+      "layout": {
+        "x": 850,
+        "y": 1686,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_68uzaa9u",
+            "revision": 1
+          },
+          {
+            "id": "ln_vn52qf9w",
+            "revision": 1
+          },
+          {
+            "id": "ln_7u0wm32v",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_68uzaa9u": {
+                "speaker": "꼴",
+                "text": "at 앵커 꼴 그대로(꺾쇠 두 겹으로 감싼 at 이름 명령)"
+              },
+              "ln_vn52qf9w": {
+                "speaker": "최소 어휘",
+                "text": "세트 · 배우 세우기 · 마크에 놓기 · 연기 · 카메라 · 페이드 · 소리"
+              },
+              "ln_7u0wm32v": {
+                "speaker": "명세 표",
+                "text": "종류 + 인자 칸 — 처음부터 둔다(툴이 읽는다)"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_command_vocab",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_83cembku",
+      "kind": "dialogue",
+      "name": "ch02_seek_compress",
+      "layout": {
+        "x": 850,
+        "y": 1920,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_yqn2jxh9",
+            "revision": 1
+          },
+          {
+            "id": "ln_5dm9bpkz",
+            "revision": 1
+          },
+          {
+            "id": "ln_yatt52t5",
+            "revision": 1
+          },
+          {
+            "id": "ln_tpm726uw",
+            "revision": 1
+          },
+          {
+            "id": "ln_dusj3xuc",
+            "revision": 1
+          },
+          {
+            "id": "ln_r6wjm6f3",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_yqn2jxh9": {
+                "speaker": "방식",
+                "text": "되감기는 단위의 루트부터 압축 실행으로 다시 달린다(PrepareReplay → 표적 줄까지 시크)"
+              },
+              "ln_5dm9bpkz": {
+                "speaker": "카메라",
+                "text": "끝 값으로 바로"
+              },
+              "ln_yatt52t5": {
+                "speaker": "이동",
+                "text": "끝 마크에 바로"
+              },
+              "ln_tpm726uw": {
+                "speaker": "연기",
+                "text": "시작 클립을 건너뛰고 루프의 정한 위상에"
+              },
+              "ln_dusj3xuc": {
+                "speaker": "블렌드",
+                "text": "시크 중에는 끈다"
+              },
+              "ln_r6wjm6f3": {
+                "speaker": "중립",
+                "text": "다시 달리기 전에 무엇을 비우나 정한다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_seek_compress",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    },
+    {
+      "id": "nd_4ptqdpa9",
+      "kind": "dialogue",
+      "name": "ch02_ui_dialogue",
+      "layout": {
+        "x": 850,
+        "y": 2238,
+        "width": 320,
+        "fitHeight": true
+      },
+      "script": {
+        "primaryLocale": "ko-KR",
+        "sourceRevision": 0,
+        "lines": [
+          {
+            "id": "ln_ru02xmw2",
+            "revision": 1
+          },
+          {
+            "id": "ln_yn2xm70i",
+            "revision": 1
+          },
+          {
+            "id": "ln_675xikqn",
+            "revision": 1
+          },
+          {
+            "id": "ln_59gpevq5",
+            "revision": 1
+          }
+        ],
+        "locales": [
+          {
+            "locale": "ko-KR",
+            "entries": {
+              "ln_ru02xmw2": {
+                "speaker": "가져오기",
+                "text": "DialoguePresenter(UGUI)를 3D 카메라 위 덮개로"
+              },
+              "ln_yn2xm70i": {
+                "speaker": "꼴",
+                "text": "판 없는 가운데 이름 · 대사(ch01 대화 UI)"
+              },
+              "ln_675xikqn": {
+                "speaker": "단추",
+                "text": "UI 숨기기 · 기록 · AUTO · SKIP — 재생에 있는 것과 잇는다"
+              },
+              "ln_59gpevq5": {
+                "speaker": "뺀다",
+                "text": "대사창 초상은 처음엔 쓰지 않는다"
+              }
+            }
+          }
+        ]
+      },
+      "episodeMark": "ch02_ui_dialogue",
+      "lines": [],
+      "writerBase": {
+        "font": "",
+        "size": 15,
+        "lineSpacing": 140
+      }
+    }
+  ]
+}

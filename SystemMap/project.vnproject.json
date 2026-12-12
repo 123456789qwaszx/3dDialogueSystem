@@ -1,0 +1,399 @@
+{
+  "formatVersion": 5,
+  "title": "3D 대화 시스템",
+  "startNode": "nd_nvmdrwai",
+  "files": [
+    {
+      "id": "sf_fckhf3u2",
+      "name": "ch00",
+      "path": "story/sf_fckhf3u2.vnstory.json"
+    },
+    {
+      "id": "sf_3dgix5mr",
+      "name": "ch01",
+      "path": "story/sf_3dgix5mr.vnstory.json"
+    },
+    {
+      "id": "sf_ymep0xtr",
+      "name": "ch02",
+      "path": "story/sf_ymep0xtr.vnstory.json"
+    },
+    {
+      "id": "sf_wgwb768q",
+      "name": "ch03",
+      "path": "story/sf_wgwb768q.vnstory.json"
+    }
+  ],
+  "chapters": [
+    {
+      "chapterId": "ch00",
+      "displayName": "준비 — 패키지와 세팅",
+      "episodes": [
+        {
+          "episodeId": "ch00_now_done",
+          "x": 0,
+          "y": 0,
+          "title": "이미 된 것 (파일로 확인)",
+          "sceneId": "now"
+        },
+        {
+          "episodeId": "ch00_now_fix",
+          "x": 220,
+          "y": 0,
+          "title": "바꿀 것",
+          "sceneId": "now"
+        },
+        {
+          "episodeId": "ch00_pkg_cinemachine",
+          "x": 440,
+          "y": 0,
+          "title": "Cinemachine 3.1",
+          "sceneId": "package"
+        },
+        {
+          "episodeId": "ch00_pkg_rigging",
+          "x": 660,
+          "y": 0,
+          "title": "Animation Rigging (나중)",
+          "sceneId": "package"
+        },
+        {
+          "episodeId": "ch00_pkg_shader",
+          "x": 880,
+          "y": 0,
+          "title": "툰 셰이더 (고를 것)",
+          "sceneId": "package"
+        },
+        {
+          "episodeId": "ch00_pkg_model",
+          "x": 1100,
+          "y": 0,
+          "title": "캐릭터 형식 (고를 것)",
+          "sceneId": "package"
+        },
+        {
+          "episodeId": "ch00_pkg_later",
+          "x": 1320,
+          "y": 0,
+          "title": "재생 뒤에",
+          "sceneId": "package"
+        },
+        {
+          "episodeId": "ch00_rt_assembly",
+          "x": 1540,
+          "y": 0,
+          "title": "어셈블리가 기대는 것",
+          "sceneId": "runtime"
+        },
+        {
+          "episodeId": "ch00_rt_vendor",
+          "x": 1760,
+          "y": 0,
+          "title": "들이는 법",
+          "sceneId": "runtime"
+        },
+        {
+          "episodeId": "ch00_render_camera",
+          "x": 1980,
+          "y": 0,
+          "title": "카메라 컴포넌트",
+          "sceneId": "render"
+        },
+        {
+          "episodeId": "ch00_render_volume",
+          "x": 2200,
+          "y": 0,
+          "title": "볼륨",
+          "sceneId": "render"
+        },
+        {
+          "episodeId": "ch00_render_aa",
+          "x": 2420,
+          "y": 0,
+          "title": "안티에일리어싱",
+          "sceneId": "render"
+        },
+        {
+          "episodeId": "ch00_anim_import",
+          "x": 2640,
+          "y": 0,
+          "title": "클립 임포트",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch00_anim_animator",
+          "x": 2860,
+          "y": 0,
+          "title": "Animator 컴포넌트",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch00_anim_mesh",
+          "x": 3080,
+          "y": 0,
+          "title": "메시",
+          "sceneId": "anim"
+        },
+        {
+          "episodeId": "ch00_proj_folder",
+          "x": 3300,
+          "y": 0,
+          "title": "폴더와 어셈블리",
+          "sceneId": "project"
+        },
+        {
+          "episodeId": "ch00_proj_git",
+          "x": 3520,
+          "y": 0,
+          "title": "Git",
+          "sceneId": "project"
+        }
+      ],
+      "sceneNotes": [
+        {
+          "sceneId": "now",
+          "name": "지금 프로젝트"
+        },
+        {
+          "sceneId": "package",
+          "name": "더할 패키지"
+        },
+        {
+          "sceneId": "runtime",
+          "name": "runtime 들이기"
+        },
+        {
+          "sceneId": "render",
+          "name": "렌더 · 카메라"
+        },
+        {
+          "sceneId": "anim",
+          "name": "애니메이션"
+        },
+        {
+          "sceneId": "project",
+          "name": "폴더 · 저장소"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch01",
+      "displayName": "화면 — 무엇이 보이나",
+      "episodes": [
+        {
+          "episodeId": "ch01_shot_two",
+          "x": 0,
+          "y": 0,
+          "title": "투샷 (화면 1)",
+          "sceneId": "shot"
+        },
+        {
+          "episodeId": "ch01_shot_ots",
+          "x": 220,
+          "y": 0,
+          "title": "어깨 너머 (화면 2 · 3)",
+          "sceneId": "shot"
+        },
+        {
+          "episodeId": "ch01_shot_cut",
+          "x": 440,
+          "y": 0,
+          "title": "컷과 줄",
+          "sceneId": "shot"
+        },
+        {
+          "episodeId": "ch01_ui_text",
+          "x": 660,
+          "y": 0,
+          "title": "이름과 대사",
+          "sceneId": "ui"
+        },
+        {
+          "episodeId": "ch01_ui_buttons",
+          "x": 880,
+          "y": 0,
+          "title": "단추",
+          "sceneId": "ui"
+        },
+        {
+          "episodeId": "ch01_actor_body",
+          "x": 1100,
+          "y": 0,
+          "title": "몸과 얼굴",
+          "sceneId": "actor"
+        },
+        {
+          "episodeId": "ch01_actor_set",
+          "x": 1320,
+          "y": 0,
+          "title": "세트와 빛",
+          "sceneId": "actor"
+        }
+      ],
+      "sceneNotes": [
+        {
+          "sceneId": "shot",
+          "name": "샷과 구도"
+        },
+        {
+          "sceneId": "ui",
+          "name": "대화 UI"
+        },
+        {
+          "sceneId": "actor",
+          "name": "배우와 세트"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch02",
+      "displayName": "재생 — 3D로 대본을 튼다",
+      "episodes": [
+        {
+          "episodeId": "ch02_reuse_runtime",
+          "x": 0,
+          "y": 0,
+          "title": "ked-presentation-runtime에서",
+          "sceneId": "reuse"
+        },
+        {
+          "episodeId": "ch02_seam_stage",
+          "x": 220,
+          "y": 0,
+          "title": "무대 계약",
+          "sceneId": "seam"
+        },
+        {
+          "episodeId": "ch02_seam_bridge",
+          "x": 440,
+          "y": 0,
+          "title": "커맨드 표",
+          "sceneId": "seam"
+        },
+        {
+          "episodeId": "ch02_stage_set",
+          "x": 660,
+          "y": 0,
+          "title": "세트와 마크",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "ch02_stage_actor",
+          "x": 880,
+          "y": 0,
+          "title": "배우",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "ch02_stage_camera",
+          "x": 1100,
+          "y": 0,
+          "title": "카메라",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "ch02_stage_screen",
+          "x": 1320,
+          "y": 0,
+          "title": "화면과 소리",
+          "sceneId": "stage"
+        },
+        {
+          "episodeId": "ch02_command_vocab",
+          "x": 1540,
+          "y": 0,
+          "title": "어휘와 명세 표",
+          "sceneId": "command"
+        },
+        {
+          "episodeId": "ch02_seek_compress",
+          "x": 1760,
+          "y": 0,
+          "title": "압축 실행",
+          "sceneId": "seek"
+        },
+        {
+          "episodeId": "ch02_ui_dialogue",
+          "x": 1980,
+          "y": 0,
+          "title": "대사창",
+          "sceneId": "ui"
+        }
+      ],
+      "sceneNotes": [
+        {
+          "sceneId": "reuse",
+          "name": "가져오는 것"
+        },
+        {
+          "sceneId": "seam",
+          "name": "재생과 무대의 이음매"
+        },
+        {
+          "sceneId": "stage",
+          "name": "3D 무대"
+        },
+        {
+          "sceneId": "command",
+          "name": "커맨드"
+        },
+        {
+          "sceneId": "seek",
+          "name": "되감기 · 스킵"
+        },
+        {
+          "sceneId": "ui",
+          "name": "대화 UI"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch03",
+      "displayName": "확인",
+      "episodes": [
+        {
+          "episodeId": "ch03_sample_story",
+          "x": 0,
+          "y": 0,
+          "title": "견본 대본",
+          "sceneId": "sample"
+        },
+        {
+          "episodeId": "ch03_test_edit",
+          "x": 220,
+          "y": 0,
+          "title": "EditMode",
+          "sceneId": "test"
+        },
+        {
+          "episodeId": "ch03_test_play",
+          "x": 440,
+          "y": 0,
+          "title": "PlayMode",
+          "sceneId": "test"
+        },
+        {
+          "episodeId": "ch03_later_list",
+          "x": 660,
+          "y": 0,
+          "title": "미뤄 둔 것",
+          "sceneId": "later"
+        }
+      ],
+      "sceneNotes": [
+        {
+          "sceneId": "sample",
+          "name": "견본"
+        },
+        {
+          "sceneId": "test",
+          "name": "시험"
+        },
+        {
+          "sceneId": "later",
+          "name": "재생 뒤"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+// 장면: 대화 UI (ui)
+
+// 에피소드: 이름과 대사
+title: ch01_ui_text
+---
+자리: 화면 아래 가운데, 대사창 판이 없다 — 글자에 그림자 #line:ln_iijaxqjw
+이름: 대사 위 가운데, 장식 선으로 가른다 #line:ln_0basq89i
+줄 수: 두 줄까지(화면 3) #line:ln_ewaz3sya
+진행 표시: 맨 아래 가운데 작은 표지 #line:ln_0sm0hju4
+===
+
+// 에피소드: 단추
+title: ch01_ui_buttons
+---
+왼쪽 위: UI 숨기기 · 둘째 단추(기록 또는 다시 보기 — 확인할 것) #line:ln_01u43dqf
+오른쪽 위: AUTO · SKIP #line:ln_sbvzd2kp
+===
