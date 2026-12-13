@@ -236,7 +236,7 @@
       },
       "script": {
         "primaryLocale": "ko-KR",
-        "sourceRevision": 0,
+        "sourceRevision": 1,
         "lines": [
           {
             "id": "ln_y4wn9n48",
@@ -244,7 +244,7 @@
           },
           {
             "id": "ln_5iu62e7w",
-            "revision": 1
+            "revision": 2
           },
           {
             "id": "ln_33bfcz5j",
@@ -277,7 +277,7 @@
               },
               "ln_5iu62e7w": {
                 "speaker": "제안",
-                "text": "Claude가 제안하고 아직 확인받지 않은 것"
+                "text": "아직 소유자가 확정하지 않은 안. 12월 14일 실행 계획도 제안으로 읽는다."
               },
               "ln_33bfcz5j": {
                 "speaker": "정할 것",
@@ -449,7 +449,7 @@
       },
       "script": {
         "primaryLocale": "ko-KR",
-        "sourceRevision": 0,
+        "sourceRevision": 1,
         "lines": [
           {
             "id": "ln_6aw8y4e2",
@@ -457,14 +457,18 @@
           },
           {
             "id": "ln_cadj11c9",
-            "revision": 1
+            "revision": 2
           },
           {
             "id": "ln_pp0zzmdp",
-            "revision": 1
+            "revision": 2
           },
           {
             "id": "ln_rrnx9v50",
+            "revision": 1
+          },
+          {
+            "id": "ln_df8fd42d",
             "revision": 1
           }
         ],
@@ -477,16 +481,20 @@
                 "text": "결정 다섯 — 애니메이션 방식 · 카메라 · 공간 규약과 배우 · 캐릭터 · 이음매"
               },
               "ln_cadj11c9": {
-                "speaker": "이번",
-                "text": "설계서 · 반입 명세 · 파이프라인 명세 초안 — 넷을 정함(12-13): 반입 차례 · 포즈 루프 위상 · 카메라 자리 이름 · set_open과 클립 이름, 남은 것은 설계서 12절"
+                "speaker": "현재",
+                "text": "스파이크 1은 시험 골격으로 수치 확인, 4는 초점 확인. 3은 M1 합류 전, 2는 M2 시작 때 진행한다."
               },
               "ln_pp0zzmdp": {
-                "speaker": "다음",
-                "text": "시스템 지도의 카드를 하나씩 검토(12-13) — 디렉터부터, 그 결과가 반입과 3D 무대 계약을 정한다 · 스파이크 3 결과 전 · 2는 M2로"
+                "speaker": "첫 작업",
+                "text": "system의 sys_director에서 한 줄의 시작과 넘김을 추적한다. 반입 범위는 검토 후 정한다."
               },
               "ln_rrnx9v50": {
                 "speaker": "옛 메모",
                 "text": "ch02의 reuse · seam · stage · command · seek · ui 장면은 결정 전의 메모다 — 어긋나면 설계서와 결정 장면을 따른다"
+              },
+              "ln_df8fd42d": {
+                "speaker": "실행안 12-14",
+                "text": "design의 11절에서 순서를 보고 10절에서 통과 기준을 확인한다. ch03_sample_story에는 촬영할 열 줄이 있다."
               }
             }
           }

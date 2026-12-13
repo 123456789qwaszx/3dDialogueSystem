@@ -78,6 +78,7 @@ act 몸짓: 없음 — 끝난 몸짓은 남지 않는다 #line:ln_p33cwkz2
 face · look: 끝 표정 · 대상을 본 끝 각도 #line:ln_rds1c4zn
 mark · 덮개 · focus: 끝 값 #line:ln_gbawmxrg
 set_open: 압축해도 연다 — 다 열릴 때까지 기다린다(스파이크 3) #line:ln_uj8dm04e
+제안: 다음 줄이 읽는 목표값은 이전 줄의 끝값으로 확정한다. 이전 명령의 늦은 완료가 현재 카메라나 배우를 다시 쓰지 않는지 sys_director에서 검증한다. #line:ln_081d2c0f
 ===
 
 // 에피소드: 계약 3 — 시계

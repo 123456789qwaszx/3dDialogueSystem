@@ -141,7 +141,7 @@
       },
       "script": {
         "primaryLocale": "ko-KR",
-        "sourceRevision": 0,
+        "sourceRevision": 1,
         "lines": [
           {
             "id": "ln_qjwxkc4w",
@@ -169,6 +169,10 @@
           },
           {
             "id": "ln_yvhfnas7",
+            "revision": 1
+          },
+          {
+            "id": "ln_048f2a2f",
             "revision": 1
           }
         ],
@@ -203,6 +207,10 @@
               "ln_yvhfnas7": {
                 "speaker": "2D 화면",
                 "text": "2D 견본 씬 · 그림은 들이지 않는다 — 초록은 EditMode로만 본다"
+              },
+              "ln_048f2a2f": {
+                "speaker": "판단 제안",
+                "text": "필요한 파일만으로 의존성이 닫히고 기존 시험이 유지되면 선별 반입한다. 분리가 어렵다면 임시 복사본에서 위 순서를 시험하고 빠진 참조와 비용을 비교한다."
               }
             }
           }

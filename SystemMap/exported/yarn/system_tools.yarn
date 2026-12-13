@@ -33,6 +33,6 @@ title: sys_tool_asset
 하는 일: 캐릭터 모델 · 리그 · 클립 · 표정 · 세트 · 스테이지를 만들고 규격에 맞춰 들인다 #line:ln_x182h4d5
 runtime에: 없다 — 2D 그림만 다룬다 #line:ln_zszi7mr0
 3D에 필요: 스켈레톤 · 이름 · 내보내기 규격(파이프라인 명세), 들일 때 규격 검사 #line:ln_03gf8jns
-제안: M1은 유니티짱을 받은 그대로 — 규격 작업은 M2 #line:ln_1j376pu1
+바뀜 12-14: 초기 유니티짱 제안은 M2로 옮긴다. M1은 ch02_char_m1에 맞춰 Mixamo 둘로 검증한다. #line:ln_1j376pu1
 결정: 검토 전 #line:ln_0gfjxv6f
 ===

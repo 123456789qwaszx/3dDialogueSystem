@@ -19,7 +19,7 @@
       },
       "script": {
         "primaryLocale": "ko-KR",
-        "sourceRevision": 0,
+        "sourceRevision": 1,
         "lines": [
           {
             "id": "ln_ey4knkhs",
@@ -31,6 +31,58 @@
           },
           {
             "id": "ln_p5g2633b",
+            "revision": 2
+          },
+          {
+            "id": "ln_be213baa",
+            "revision": 1
+          },
+          {
+            "id": "ln_11715b5f",
+            "revision": 1
+          },
+          {
+            "id": "ln_850d4099",
+            "revision": 1
+          },
+          {
+            "id": "ln_ad19d6da",
+            "revision": 1
+          },
+          {
+            "id": "ln_a19c9f9f",
+            "revision": 1
+          },
+          {
+            "id": "ln_c273ae8a",
+            "revision": 1
+          },
+          {
+            "id": "ln_f5e2fc05",
+            "revision": 1
+          },
+          {
+            "id": "ln_6a2dad43",
+            "revision": 1
+          },
+          {
+            "id": "ln_ddc21aee",
+            "revision": 1
+          },
+          {
+            "id": "ln_f06f0efb",
+            "revision": 1
+          },
+          {
+            "id": "ln_351a9006",
+            "revision": 1
+          },
+          {
+            "id": "ln_445a37bf",
+            "revision": 1
+          },
+          {
+            "id": "ln_36e35b4e",
             "revision": 1
           }
         ],
@@ -47,8 +99,60 @@
                 "text": "스토리 폴더의 진행 JSON → 「처음부터」"
               },
               "ln_p5g2633b": {
-                "speaker": "볼 것",
-                "text": "전진 · 빨리 넘기기 · 한 줄 되감기 · 지금 줄 다시 · 백로그 갈라지기 · 저장과 불러오기가 같은 화면"
+                "speaker": "확인",
+                "text": "재생 경로별 비교는 dsn_test_play, 시각 판정은 dsn_test_owner를 따른다. 아래는 촬영용 초안이며 실행 대본은 따로 만든다."
+              },
+              "ln_be213baa": {
+                "speaker": "의도",
+                "text": "떠나는 미티는 테라라가 붙잡아 주길 바란다. 테라라는 그걸 알면서도 우산 이야기만 한다."
+              },
+              "ln_11715b5f": {
+                "speaker": "준비",
+                "text": "마크 A에 미티, B에 테라라. 어깨 너머 샷은 화면에 보일 사람으로 표기한다. 두 카메라는 대화 축의 같은 쪽에 둔다."
+              },
+              "ln_850d4099": {
+                "speaker": "01 미티",
+                "text": "“나, 내일 첫차로 가.”  투샷. 미티는 서 있고 앞쪽의 테라라는 움직이지 않는다."
+              },
+              "ln_ad19d6da": {
+                "speaker": "02 테라라",
+                "text": "“응. 들었어.”  미티의 어깨 너머로 테라라를 본다. 들었어 직전에 gest_nod_add를 한 번 얹는다."
+              },
+              "ln_a19c9f9f": {
+                "speaker": "03 미티",
+                "text": "“……그게 다야?”  반대편 어깨 너머로 미티를 본다. 끄덕임이 남지 않아야 한다."
+              },
+              "ln_c273ae8a": {
+                "speaker": "04 테라라",
+                "text": "“내일 비 온대.”  미티를 계속 잡는다. 말하는 사람과 화면의 중심을 분리한다."
+              },
+              "ln_f5e2fc05": {
+                "speaker": "05 미티",
+                "text": "“지금 날씨 얘기가 하고 싶어?”  투샷으로 자른다. 미티가 trans_stand_to_hands_hip으로 자세를 바꾼다."
+              },
+              "ln_6a2dad43": {
+                "speaker": "06 테라라",
+                "text": "“너 우산 없잖아.”  테라라 쪽 어깨 너머 샷. 미티는 pose_hands_hip_loop를 유지한다."
+              },
+              "ln_ddc21aee": {
+                "speaker": "07 미티",
+                "text": "“그럼…… 역까지 같이 갈래?”  투샷에서 역까지 직전에 미티를 담는 어깨 너머 자리로 45fr 이동한다."
+              },
+              "ln_f06f0efb": {
+                "speaker": "08 테라라",
+                "text": "“몇 시인데.”  테라라를 잡고 초점을 눈높이의 얼굴에 맞춘다."
+              },
+              "ln_351a9006": {
+                "speaker": "09 미티",
+                "text": "“다섯 시 반.”  샷을 유지한다. 테라라의 반응을 기다린다."
+              },
+              "ln_445a37bf": {
+                "speaker": "10 테라라",
+                "text": "“다섯 시에 내려와.”  처음 투샷으로 돌아간다. 미티가 한 번 끄덕인다."
+              },
+              "ln_36e35b4e": {
+                "speaker": "두 번째 판",
+                "text": "같은 대사로 4줄과 9줄에서 화자를 보여준다. 두 판을 비교해 테라라가 마음을 내비치는 순간이 언제로 읽히는지 기록한다."
               }
             }
           }
@@ -120,7 +224,7 @@
       },
       "script": {
         "primaryLocale": "ko-KR",
-        "sourceRevision": 0,
+        "sourceRevision": 1,
         "lines": [
           {
             "id": "ln_uvi33cw2",
@@ -128,6 +232,10 @@
           },
           {
             "id": "ln_kcswxx3v",
+            "revision": 1
+          },
+          {
+            "id": "ln_cbf08bd8",
             "revision": 1
           }
         ],
@@ -142,6 +250,10 @@
               "ln_kcswxx3v": {
                 "speaker": "자리",
                 "text": "runtime의 StageEquivalenceHarness가 하던 일"
+              },
+              "ln_cbf08bd8": {
+                "speaker": "실행 순서",
+                "text": "세 줄로 끄덕임 중복부터 확인한다. 열 줄에서 dsn_det_check의 시점과 오차를 적용한 뒤 별도 갈림과 세트 대기를 시험한다."
               }
             }
           }

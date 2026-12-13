@@ -11,4 +11,5 @@ title: ch03_test_play
 ---
 같은 화면: 순서대로 온 N줄 = N줄로 시크한 화면(주요 본 · 카메라 Transform) #line:ln_uvi33cw2
 자리: runtime의 StageEquivalenceHarness가 하던 일 #line:ln_kcswxx3v
+실행 순서: 세 줄로 끄덕임 중복부터 확인한다. 열 줄에서 dsn_det_check의 시점과 오차를 적용한 뒤 별도 갈림과 세트 대기를 시험한다. #line:ln_cbf08bd8
 ===
